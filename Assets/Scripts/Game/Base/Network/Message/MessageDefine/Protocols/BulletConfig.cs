@@ -65,15 +65,15 @@ namespace BulletConfig {
   #region Enums
   public enum EBulletDirType {
     /// <summary>
-    ///Ä¬ÈÏ½ÇÉ«ÕıÇ°·½
+    ///é»˜è®¤è§’è‰²æ­£å‰æ–¹
     /// </summary>
     [pbr::OriginalName("Default")] Default = 0,
     /// <summary>
-    ///Ëø¶¨±êÖ¾Ëø¶¨·½Ïò
+    ///é”å®šæ ‡å¿—é”å®šæ–¹å‘
     /// </summary>
     [pbr::OriginalName("LookDir")] LookDir = 1,
     /// <summary>
-    ///µ±Ç×Ä¿±êËùÔÚ·½Ïò
+    ///å½“äº²ç›®æ ‡æ‰€åœ¨æ–¹å‘
     /// </summary>
     [pbr::OriginalName("TargetDir")] TargetDir = 2,
   }
@@ -176,7 +176,7 @@ namespace BulletConfig {
     public const int NameFieldNumber = 2;
     private string name_;
     /// <summary>
-    ///×Óµ¯Ãû
+    ///å­å¼¹å
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -203,7 +203,7 @@ namespace BulletConfig {
     public const int DirTypeFieldNumber = 3;
     private global::BulletConfig.EBulletDirType dirType_;
     /// <summary>
-    ///·½ÏòÀàĞÍ
+    ///æ–¹å‘ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -231,7 +231,7 @@ namespace BulletConfig {
     public const int EffectIdFieldNumber = 4;
     private uint effectId_;
     /// <summary>
-    ///×Óµ¯ÌØĞ§
+    ///å­å¼¹ç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -259,7 +259,7 @@ namespace BulletConfig {
     public const int EndWithCollisionFieldNumber = 5;
     private bool endWithCollision_;
     /// <summary>
-    ///ÊÇ·ñÓöµ½Åö×²½áÊø
+    ///æ˜¯å¦é‡åˆ°ç¢°æ’ç»“æŸ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -287,7 +287,7 @@ namespace BulletConfig {
     public const int EndEffectIdFieldNumber = 6;
     private uint endEffectId_;
     /// <summary>
-    ///×Óµ¯½áÊøÌØĞ§
+    ///å­å¼¹ç»“æŸç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -315,7 +315,7 @@ namespace BulletConfig {
     public const int BulletRangeValueFieldNumber = 7;
     private int bulletRangeValue_;
     /// <summary>
-    ///·ÉĞĞ·¶Î§
+    ///é£è¡ŒèŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -343,7 +343,7 @@ namespace BulletConfig {
     public const int BulletRediusValueFieldNumber = 8;
     private int bulletRediusValue_;
     /// <summary>
-    ///ÉËº¦°ë¾¶
+    ///ä¼¤å®³åŠå¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -371,7 +371,7 @@ namespace BulletConfig {
     public const int BulletSpeedValueFieldNumber = 9;
     private int bulletSpeedValue_;
     /// <summary>
-    ///Ë®Æ½³õËÙ¶È
+    ///æ°´å¹³åˆé€Ÿåº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -399,7 +399,7 @@ namespace BulletConfig {
     public const int SpecialBulletTimeFieldNumber = 10;
     private int specialBulletTime_;
     /// <summary>
-    ///ÌØÊâ×Óµ¯
+    ///ç‰¹æ®Šå­å¼¹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -427,7 +427,7 @@ namespace BulletConfig {
     public const int SuperAttackFieldNumber = 11;
     private int superAttack_;
     /// <summary>
-    ///³¬¼¶¿ø¼×¹¥»÷Öµ
+    ///è¶…çº§ç›”ç”²æ”»å‡»å€¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -455,7 +455,7 @@ namespace BulletConfig {
     public const int OutputRateFieldNumber = 12;
     private int outputRate_;
     /// <summary>
-    ///Êä³ö¼ä¸ô
+    ///è¾“å‡ºé—´éš”
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -483,7 +483,7 @@ namespace BulletConfig {
     public const int AutoTargetFieldNumber = 13;
     private bool autoTarget_;
     /// <summary>
-    ///×Ô¶¯Ñ¡ÔñÄ¿±ê£¬¹´Ñ¡Çé¿öÏÂ»áËø¶¨Ä¿±ê
+    ///è‡ªåŠ¨é€‰æ‹©ç›®æ ‡ï¼Œå‹¾é€‰æƒ…å†µä¸‹ä¼šé”å®šç›®æ ‡
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -511,7 +511,7 @@ namespace BulletConfig {
     public const int DirSpeedFieldNumber = 14;
     private int dirSpeed_;
     /// <summary>
-    ///·½ÏòÁéÃô¶È100¶È,±íÊ¾1¶ÈÃ¿Ö¡,Ëø¶¨Ä¿±êÊ±ĞèÒªÅäÖÃ
+    ///æ–¹å‘çµæ•åº¦100åº¦,è¡¨ç¤º1åº¦æ¯å¸§,é”å®šç›®æ ‡æ—¶éœ€è¦é…ç½®
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -539,7 +539,7 @@ namespace BulletConfig {
     public const int LockTargetFieldNumber = 15;
     private bool lockTarget_;
     /// <summary>
-    ///Ëø¶¨Ä¿±ê
+    ///é”å®šç›®æ ‡
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -567,7 +567,7 @@ namespace BulletConfig {
     public const int OnFloorFieldNumber = 16;
     private bool onFloor_;
     /// <summary>
-    ///Ìù×ÅµØ±í
+    ///è´´ç€åœ°è¡¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -595,7 +595,7 @@ namespace BulletConfig {
     public const int Is3DFieldNumber = 17;
     private bool is3D_;
     /// <summary>
-    ///ÊÇ·ñÂäµØ½áÊø£¬ÔİÊ±Ã»ÓĞ´¦Àí
+    ///æ˜¯å¦è½åœ°ç»“æŸï¼Œæš‚æ—¶æ²¡æœ‰å¤„ç†
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -623,7 +623,7 @@ namespace BulletConfig {
     public const int VerticalAccFieldNumber = 18;
     private int verticalAcc_;
     /// <summary>
-    ///´¹Ö±¼ÓËÙ¶È
+    ///å‚ç›´åŠ é€Ÿåº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -651,7 +651,7 @@ namespace BulletConfig {
     public const int HorizontalAccFieldNumber = 19;
     private int horizontalAcc_;
     /// <summary>
-    ///Ë®Æ½¼ÓËÙ¶È
+    ///æ°´å¹³åŠ é€Ÿåº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -679,7 +679,7 @@ namespace BulletConfig {
     public const int ForceLookForwardFieldNumber = 20;
     private bool forceLookForward_;
     /// <summary>
-    ///Ç¿ÖÆ³¯ÏòÔË¶¯·½Ïò
+    ///å¼ºåˆ¶æœå‘è¿åŠ¨æ–¹å‘
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -709,7 +709,7 @@ namespace BulletConfig {
         = pb::FieldCodec.ForMessage(170, global::SkillnewConfig.OutputItem.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.OutputItem> bulletOutputs_ = new pbc::RepeatedField<global::SkillnewConfig.OutputItem>();
     /// <summary>
-    ///×Óµ¯Êä³ö
+    ///å­å¼¹è¾“å‡º
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

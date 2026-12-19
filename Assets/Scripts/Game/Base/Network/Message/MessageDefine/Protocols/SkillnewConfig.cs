@@ -221,15 +221,15 @@ namespace SkillnewConfig {
   public enum EFrameEventType {
     [pbr::OriginalName("EventTypeNone")] EventTypeNone = 0,
     /// <summary>
-    ///×Óµ¯|·¢Éä
+    ///å­å¼¹|å‘å°„
     /// </summary>
     [pbr::OriginalName("SendBullet")] SendBullet = 1,
     /// <summary>
-    ///Ö±½ÓÉËº¦
+    ///ç›´æ¥ä¼¤å®³
     /// </summary>
     [pbr::OriginalName("DirectHurt")] DirectHurt = 2,
     /// <summary>
-    ///ÏİÚå
+    ///é™·é˜±
     /// </summary>
     [pbr::OriginalName("SetTrap")] SetTrap = 3,
     /// <summary>
@@ -237,271 +237,271 @@ namespace SkillnewConfig {
     /// </summary>
     [pbr::OriginalName("SetBuff")] SetBuff = 4,
     /// <summary>
-    ///ÏÔÊ¾ÌØĞ§
+    ///æ˜¾ç¤ºç‰¹æ•ˆ
     /// </summary>
     [pbr::OriginalName("Effect")] Effect = 5,
     /// <summary>
-    ///Îï¼ş
+    ///ç‰©ä»¶
     /// </summary>
     [pbr::OriginalName("MapItem")] MapItem = 6,
     /// <summary>
-    ///×Óµ¯|Æ½Å××Óµ¯
+    ///å­å¼¹|å¹³æŠ›å­å¼¹
     /// </summary>
     [pbr::OriginalName("ParabolaBullet")] ParabolaBullet = 7,
     /// <summary>
-    ///×Óµ¯|ÉÏÅ××Óµ¯
+    ///å­å¼¹|ä¸ŠæŠ›å­å¼¹
     /// </summary>
     [pbr::OriginalName("UpParabolaBullet")] UpParabolaBullet = 8,
     /// <summary>
-    ///ÏÔÊ¾Ô¤¾¯
+    ///æ˜¾ç¤ºé¢„è­¦
     /// </summary>
     [pbr::OriginalName("PickAlarm")] PickAlarm = 9,
     /// <summary>
-    ///ÉùÒô
+    ///å£°éŸ³
     /// </summary>
     [pbr::OriginalName("Sound")] Sound = 10,
     /// <summary>
-    ///ÉãÏñ»ú|Ïà»ú¶¶¶¯
+    ///æ‘„åƒæœº|ç›¸æœºæŠ–åŠ¨
     /// </summary>
     [pbr::OriginalName("CameraShake")] CameraShake = 11,
     /// <summary>
-    ///×ªÏò×´Ì¬
+    ///è½¬å‘çŠ¶æ€
     /// </summary>
     [pbr::OriginalName("ChangeDir")] ChangeDir = 12,
     /// <summary>
-    ///³¬¼¶¿ø¼×·ÀÓù±ä¸ü
+    ///è¶…çº§ç›”ç”²é˜²å¾¡å˜æ›´
     /// </summary>
     [pbr::OriginalName("ChangeSuperDefence")] ChangeSuperDefence = 13,
     /// <summary>
-    ///ÉãÏñ»ú|ÆÕÍ¨Ä£ºı
+    ///æ‘„åƒæœº|æ™®é€šæ¨¡ç³Š
     /// </summary>
     [pbr::OriginalName("CameraBlur")] CameraBlur = 14,
     /// <summary>
-    ///±»»÷×´Ì¬¸Ä±ä
+    ///è¢«å‡»çŠ¶æ€æ”¹å˜
     /// </summary>
     [pbr::OriginalName("ChangeBeHitState")] ChangeBeHitState = 15,
     /// <summary>
-    ///ÉãÏñ»ú|µÍÄ£ºı
+    ///æ‘„åƒæœº|ä½æ¨¡ç³Š
     /// </summary>
     [pbr::OriginalName("CameraBlurLow")] CameraBlurLow = 16,
     /// <summary>
-    ///ÉãÏñ»ú|¸ßÄ£ºı
+    ///æ‘„åƒæœº|é«˜æ¨¡ç³Š
     /// </summary>
     [pbr::OriginalName("CameraBlurHigh")] CameraBlurHigh = 17,
     /// <summary>
-    ///ÉãÏñ»ú|Ëõ·Å
+    ///æ‘„åƒæœº|ç¼©æ”¾
     /// </summary>
     [pbr::OriginalName("CameraZoom")] CameraZoom = 18,
     /// <summary>
-    ///ÉèÖÃÁ¬½Ó
+    ///è®¾ç½®è¿æ¥
     /// </summary>
     [pbr::OriginalName("SetConnect")] SetConnect = 19,
     /// <summary>
-    ///ÍÆ¹Ö
+    ///æ¨æ€ª
     /// </summary>
     [pbr::OriginalName("PushTargets")] PushTargets = 20,
     /// <summary>
-    ///ÉãÏñ»ú|¸ß¶È¸úËæ
+    ///æ‘„åƒæœº|é«˜åº¦è·Ÿéš
     /// </summary>
     [pbr::OriginalName("CameraFollowHeight")] CameraFollowHeight = 21,
     /// <summary>
-    ///×Óµ¯|¶à¸öÄ¹±Ú
+    ///å­å¼¹|å¤šä¸ªå¢“å£
     /// </summary>
     [pbr::OriginalName("SetMultipleTargetBullet")] SetMultipleTargetBullet = 22,
     /// <summary>
-    ///ÉèÖÃ·ÉĞĞ£¨1:0·É0£ºÂäµØ£©
+    ///è®¾ç½®é£è¡Œï¼ˆ1:0é£0ï¼šè½åœ°ï¼‰
     /// </summary>
     [pbr::OriginalName("SetFly")] SetFly = 23,
     /// <summary>
-    ///×Óµ¯|»·ĞÎ×Óµ¯
+    ///å­å¼¹|ç¯å½¢å­å¼¹
     /// </summary>
     [pbr::OriginalName("SendCircleBullet")] SendCircleBullet = 24,
     /// <summary>
-    ///ÉãÏñ»ú|ÏŞÖÆĞı×ª
+    ///æ‘„åƒæœº|é™åˆ¶æ—‹è½¬
     /// </summary>
     [pbr::OriginalName("LockCameraRotate")] LockCameraRotate = 25,
     /// <summary>
-    ///ÉãÏñ»ú|Ë®Æ½Ëõ·Å
+    ///æ‘„åƒæœº|æ°´å¹³ç¼©æ”¾
     /// </summary>
     [pbr::OriginalName("CameraHorizontalZoom")] CameraHorizontalZoom = 26,
     /// <summary>
-    ///ÉãÏñ»ú|´¹Ö±Ëõ·Å
+    ///æ‘„åƒæœº|å‚ç›´ç¼©æ”¾
     /// </summary>
     [pbr::OriginalName("CameraVerticalZoom")] CameraVerticalZoom = 27,
     /// <summary>
-    ///ÖÆÔìÄÜÁ¿
+    ///åˆ¶é€ èƒ½é‡
     /// </summary>
     [pbr::OriginalName("CreateEnergy")] CreateEnergy = 28,
     /// <summary>
-    ///ÉãÏñ»ú|¸úËæÎäÆ÷X
+    ///æ‘„åƒæœº|è·Ÿéšæ­¦å™¨X
     /// </summary>
     [pbr::OriginalName("CameraFollowWeaponX")] CameraFollowWeaponX = 29,
     /// <summary>
-    ///ÉãÏñ»ú|¸úËæÎäÆ÷Y
+    ///æ‘„åƒæœº|è·Ÿéšæ­¦å™¨Y
     /// </summary>
     [pbr::OriginalName("CameraFollowWeaponY")] CameraFollowWeaponY = 30,
     /// <summary>
-    ///¿Í»§¶ËÒÆ¶¯
+    ///å®¢æˆ·ç«¯ç§»åŠ¨
     /// </summary>
     [pbr::OriginalName("SetClientMove")] SetClientMove = 31,
     /// <summary>
-    ///ÕÙ»½
+    ///å¬å”¤
     /// </summary>
     [pbr::OriginalName("Summmon")] Summmon = 32,
   }
 
   /// <summary>
-  ///¹­ÊÖÉÁ±Ü
+  ///å¼“æ‰‹é—ªé¿
   /// </summary>
   public enum EEntityGameEvent {
     [pbr::OriginalName("GameEventNone")] GameEventNone = 0,
     /// <summary>
-    ///¶ÜÃ»ÓĞµÄÊ±ºò
+    ///ç›¾æ²¡æœ‰çš„æ—¶å€™
     /// </summary>
     [pbr::OriginalName("CurShieldOver")] CurShieldOver = 1,
     /// <summary>
-    ///buff¿ªÊ¼
+    ///buffå¼€å§‹
     /// </summary>
     [pbr::OriginalName("CurBuffStart")] CurBuffStart = 2,
     /// <summary>
-    ///µ±Ç°buffÊ±¼ä½áÊø
+    ///å½“å‰buffæ—¶é—´ç»“æŸ
     /// </summary>
     [pbr::OriginalName("CurBuffTimeOver")] CurBuffTimeOver = 3,
     /// <summary>
-    ///µ±Ç°buff´¥·¢
+    ///å½“å‰buffè§¦å‘
     /// </summary>
     [pbr::OriginalName("CurBuffTrigger")] CurBuffTrigger = 4,
     /// <summary>
-    ///buff½áÊø
+    ///buffç»“æŸ
     /// </summary>
     [pbr::OriginalName("CurBuffOver")] CurBuffOver = 5,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ½áÊø
+    ///å½“å‰æŠ€èƒ½ç»“æŸ
     /// </summary>
     [pbr::OriginalName("CurSkillOver")] CurSkillOver = 6,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜcd¿ªÊ¼
+    ///å½“å‰æŠ€èƒ½cdå¼€å§‹
     /// </summary>
     [pbr::OriginalName("CurSkillcDStart")] CurSkillcDstart = 7,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ¿ªÊ¼
+    ///å½“å‰æŠ€èƒ½å¼€å§‹
     /// </summary>
     [pbr::OriginalName("CurSkillstart")] CurSkillstart = 8,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ¶¯×÷¿ªÊ¼
+    ///å½“å‰æŠ€èƒ½åŠ¨ä½œå¼€å§‹
     /// </summary>
     [pbr::OriginalName("CurSkillActStart")] CurSkillActStart = 9,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ¶¯×÷½áÊø
+    ///å½“å‰æŠ€èƒ½åŠ¨ä½œç»“æŸ
     /// </summary>
     [pbr::OriginalName("CurSkillActOver")] CurSkillActOver = 10,
     /// <summary>
-    ///µ±Ç°ÌØĞ§¿ªÊ¼
+    ///å½“å‰ç‰¹æ•ˆå¼€å§‹
     /// </summary>
     [pbr::OriginalName("CurEffectStart")] CurEffectStart = 11,
     /// <summary>
-    ///µ±Ç°buffÒÆ¶¯½áÊø
+    ///å½“å‰buffç§»åŠ¨ç»“æŸ
     /// </summary>
     [pbr::OriginalName("BuffMoveCmdOver")] BuffMoveCmdOver = 12,
     /// <summary>
-    ///±ãÓÃÁËÈÎÒâ¼¼ÄÜ
+    ///ä¾¿ç”¨äº†ä»»æ„æŠ€èƒ½
     /// </summary>
     [pbr::OriginalName("UseAnySkill")] UseAnySkill = 13,
     /// <summary>
-    ///ÊÜµ½ÁËÉËº¦
+    ///å—åˆ°äº†ä¼¤å®³
     /// </summary>
     [pbr::OriginalName("BeHurt")] BeHurt = 14,
     /// <summary>
-    ///ÉËº¦ÁËÄ¿±ê
+    ///ä¼¤å®³äº†ç›®æ ‡
     /// </summary>
     [pbr::OriginalName("HurtTarget")] HurtTarget = 15,
     /// <summary>
-    ///Ñ¡ÖĞÁËÄ¿±ê
+    ///é€‰ä¸­äº†ç›®æ ‡
     /// </summary>
     [pbr::OriginalName("ChoosedTarget")] ChoosedTarget = 16,
     /// <summary>
-    ///±»Ñ£ĞÇ
+    ///è¢«çœ©æ˜Ÿ
     /// </summary>
     [pbr::OriginalName("BeDizz")] BeDizz = 17,
     /// <summary>
-    ///±»±ù¶³
+    ///è¢«å†°å†»
     /// </summary>
     [pbr::OriginalName("BeFrozen")] BeFrozen = 18,
     /// <summary>
-    ///¸Ä±äµ±Ç°ÎäÆ÷
+    ///æ”¹å˜å½“å‰æ­¦å™¨
     /// </summary>
     [pbr::OriginalName("ChangeCurWeapon")] ChangeCurWeapon = 19,
     /// <summary>
-    ///¸Ä±äµ±Ç°ÎäÆ÷¿×Î»µÀ¾ß
+    ///æ”¹å˜å½“å‰æ­¦å™¨å­”ä½é“å…·
     /// </summary>
     [pbr::OriginalName("ChangeCurWeaponSlotltem")] ChangeCurWeaponSlotltem = 20,
     /// <summary>
-    ///¼¼ÄÜÊÍ·Åµ½¿ÉÒÔÑ£ÔÎ´ò¶ÏµÄµã
+    ///æŠ€èƒ½é‡Šæ”¾åˆ°å¯ä»¥çœ©æ™•æ‰“æ–­çš„ç‚¹
     /// </summary>
     [pbr::OriginalName("SkiliRunToBuffBreak")] SkiliRunToBuffBreak = 21,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ·Å×Óµ¯Ç°
+    ///å½“å‰æŠ€èƒ½æ”¾å­å¼¹å‰
     /// </summary>
     [pbr::OriginalName("CurSkillBeforeSendBullet")] CurSkillBeforeSendBullet = 22,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ¿ªÊ¼Ç°
+    ///å½“å‰æŠ€èƒ½å¼€å§‹å‰
     /// </summary>
     [pbr::OriginalName("BeforeCurSkillStart")] BeforeCurSkillStart = 23,
     /// <summary>
-    ///ÇĞ»»Ö÷ÎäÆ÷
+    ///åˆ‡æ¢ä¸»æ­¦å™¨
     /// </summary>
     [pbr::OriginalName("ChangeMainWeapon")] ChangeMainWeapon = 24,
     /// <summary>
-    ///ÑªÁ¿¸Ä±ä
+    ///è¡€é‡æ”¹å˜
     /// </summary>
     [pbr::OriginalName("HpChange")] HpChange = 25,
     /// <summary>
-    ///ËØÖÊ¹ã³¡buff
+    ///ç´ è´¨å¹¿åœºbuff
     /// </summary>
     [pbr::OriginalName("ParachutingBuff")] ParachutingBuff = 26,
     /// <summary>
-    ///Àë¿ª±¦Ïä·¶Î§
+    ///ç¦»å¼€å®ç®±èŒƒå›´
     /// </summary>
     [pbr::OriginalName("LeaveBoxRange")] LeaveBoxRange = 27,
     /// <summary>
-    ///ÒÆ¶¯µ½Ö¸¶¨µã
+    ///ç§»åŠ¨åˆ°æŒ‡å®šç‚¹
     /// </summary>
     [pbr::OriginalName("MoveToPos")] MoveToPos = 28,
     /// <summary>
-    ///½ÇÉ«ËÀÍö
+    ///è§’è‰²æ­»äº¡
     /// </summary>
     [pbr::OriginalName("PlayerDie")] PlayerDie = 29,
     /// <summary>
-    ///½ÇÉ«½øÈë»òÀë¿ªË®
+    ///è§’è‰²è¿›å…¥æˆ–ç¦»å¼€æ°´
     /// </summary>
     [pbr::OriginalName("MoveToWater")] MoveToWater = 30,
     /// <summary>
-    ///·ÖÉíÔÚÍâËÀÍö
+    ///åˆ†èº«åœ¨å¤–æ­»äº¡
     /// </summary>
     [pbr::OriginalName("PlayerCopyDie")] PlayerCopyDie = 31,
     /// <summary>
-    ///·½Ïò¼ü°´ÏÂ
+    ///æ–¹å‘é”®æŒ‰ä¸‹
     /// </summary>
     [pbr::OriginalName("DirKeyDown")] DirKeyDown = 32,
     [pbr::OriginalName("ExistTillRemove")] ExistTillRemove = 33,
     /// <summary>
-    ///Ìí¼ÓbuffµÄÊ±ºò
+    ///æ·»åŠ buffçš„æ—¶å€™
     /// </summary>
     [pbr::OriginalName("BeforeAddBuff")] BeforeAddBuff = 34,
     /// <summary>
-    ///Ìí¼ÓtrapµÄÊ±ºò
+    ///æ·»åŠ trapçš„æ—¶å€™
     /// </summary>
     [pbr::OriginalName("BeforeAddTrap")] BeforeAddTrap = 35,
     /// <summary>
-    ///Ìí¼ÓbulletµÄÊ±ºò
+    ///æ·»åŠ bulletçš„æ—¶å€™
     /// </summary>
     [pbr::OriginalName("BeforeAddBullet")] BeforeAddBullet = 36,
     /// <summary>
-    ///¼¼ÄÜ¿ªÊ¼Ç°
+    ///æŠ€èƒ½å¼€å§‹å‰
     /// </summary>
     [pbr::OriginalName("BeforeSkillStart")] BeforeSkillStart = 37,
     /// <summary>
-    ///¼¼ÄÜÃüÖĞ
+    ///æŠ€èƒ½å‘½ä¸­
     /// </summary>
     [pbr::OriginalName("CurSkillDamage")] CurSkillDamage = 38,
     [pbr::OriginalName("BeforeHitMotion")] BeforeHitMotion = 39,
@@ -509,39 +509,39 @@ namespace SkillnewConfig {
 
   public enum EOverType {
     /// <summary>
-    ///ÅäÖÃÊ±¼ä½áÊø
+    ///é…ç½®æ—¶é—´ç»“æŸ
     /// </summary>
     [pbr::OriginalName("EOverType_OnTimeOver")] OnTimeOver = 0,
     /// <summary>
-    ///±»´¥·¢
+    ///è¢«è§¦å‘
     /// </summary>
     [pbr::OriginalName("EOverType_OnSelfBeTrigger")] OnSelfBeTrigger = 1,
     /// <summary>
-    ///·½Ïò¼üÌ§Æğ
+    ///æ–¹å‘é”®æŠ¬èµ·
     /// </summary>
     [pbr::OriginalName("EOverType_OnDirKeyUp")] OnDirKeyUp = 2,
     /// <summary>
-    ///Ê¹ÓÃ¼¼ÄÜ
+    ///ä½¿ç”¨æŠ€èƒ½
     /// </summary>
     [pbr::OriginalName("EOverType_OnUseskill")] OnUseskill = 3,
     /// <summary>
-    ///Ö÷¶¯ÒÆ³ı
+    ///ä¸»åŠ¨ç§»é™¤
     /// </summary>
     [pbr::OriginalName("EOverType_OnRemove")] OnRemove = 4,
     /// <summary>
-    ///µ±Ç°¼¼ÄÜ½áÊø
+    ///å½“å‰æŠ€èƒ½ç»“æŸ
     /// </summary>
     [pbr::OriginalName("EOverType_OnCurSkillover")] OnCurSkillover = 5,
     /// <summary>
-    ///ÖĞÁË±»»÷Ğ§¹û
+    ///ä¸­äº†è¢«å‡»æ•ˆæœ
     /// </summary>
     [pbr::OriginalName("EOverType_OnBeHitMotion")] OnBeHitMotion = 6,
     /// <summary>
-    ///¼ì²âÊôĞÔ¸ßÓÚ(°üÀ¨)
+    ///æ£€æµ‹å±æ€§é«˜äº(åŒ…æ‹¬)
     /// </summary>
     [pbr::OriginalName("EOverType_OnCheckAttrMore")] OnCheckAttrMore = 7,
     /// <summary>
-    ////¼ì²âÊôĞÔµÍÓÚ(°üÀ¨)
+    ////æ£€æµ‹å±æ€§ä½äº(åŒ…æ‹¬)
     /// </summary>
     [pbr::OriginalName("EOverType_OnCheckAttrLess")] OnCheckAttrLess = 8,
   }
@@ -549,7 +549,7 @@ namespace SkillnewConfig {
   public enum EEventTriggerCondition {
     [pbr::OriginalName("ConditonNone")] ConditonNone = 0,
     /// <summary>
-    ///·¶Î§ÄÚÓĞÍæ¼Ò
+    ///èŒƒå›´å†…æœ‰ç©å®¶
     /// </summary>
     [pbr::OriginalName("PlayersInAttackArea")] PlayersInAttackArea = 1,
   }
@@ -557,7 +557,7 @@ namespace SkillnewConfig {
   public enum ESkillMoveSpeedType {
     [pbr::OriginalName("MoveSpeedNone")] MoveSpeedNone = 0,
     /// <summary>
-    ///¼¼ÄÜÊôĞÔmoveSpeed
+    ///æŠ€èƒ½å±æ€§moveSpeed
     /// </summary>
     [pbr::OriginalName("MoveSpeed")] MoveSpeed = 1,
   }
@@ -567,167 +567,167 @@ namespace SkillnewConfig {
     /// </summary>
     [pbr::OriginalName("ShapNone")] ShapNone = 0,
     /// <summary>
-    ///Ô²ĞÎ
+    ///åœ†å½¢
     /// </summary>
     [pbr::OriginalName("Circle")] Circle = 1,
     /// <summary>
-    ///¾ØĞÎ
+    ///çŸ©å½¢
     /// </summary>
     [pbr::OriginalName("RectRangle")] RectRangle = 2,
     /// <summary>
-    ///ÉÈĞÎ
+    ///æ‰‡å½¢
     /// </summary>
     [pbr::OriginalName("Sector")] Sector = 3,
   }
 
   public enum ETargetType {
     /// <summary>
-    ///²»ĞèÒªÄ¿±ê
+    ///ä¸éœ€è¦ç›®æ ‡
     /// </summary>
     [pbr::OriginalName("TargetNone")] TargetNone = 0,
     /// <summary>
-    ///ÓÑ·½
+    ///å‹æ–¹
     /// </summary>
     [pbr::OriginalName("Friend")] Friend = 1,
     /// <summary>
-    ///µĞ·½
+    ///æ•Œæ–¹
     /// </summary>
     [pbr::OriginalName("Enemy")] Enemy = 2,
     /// <summary>
-    ///ÓÑ·½²»°üº¬×Ô¼º
+    ///å‹æ–¹ä¸åŒ…å«è‡ªå·±
     /// </summary>
     [pbr::OriginalName("FriendExcludeMe")] FriendExcludeMe = 3,
     /// <summary>
-    ///µĞ·½Íæ¼Ò
+    ///æ•Œæ–¹ç©å®¶
     /// </summary>
     [pbr::OriginalName("EnemyPlayer")] EnemyPlayer = 4,
   }
 
   public enum EPickType {
     /// <summary>
-    ///ÓÅÏÈ×î½ü
+    ///ä¼˜å…ˆæœ€è¿‘
     /// </summary>
     [pbr::OriginalName("MinDis")] MinDis = 0,
     /// <summary>
-    ///ÓÅÏÈÑªÁ¿×îÉÙ
+    ///ä¼˜å…ˆè¡€é‡æœ€å°‘
     /// </summary>
     [pbr::OriginalName("MinBlood")] MinBlood = 1,
     /// <summary>
-    ///Ëæ»ú
+    ///éšæœº
     /// </summary>
     [pbr::OriginalName("Random")] Random = 2,
     /// <summary>
-    ///µ±Ç°Ëø¶¨Ä¿±ê
+    ///å½“å‰é”å®šç›®æ ‡
     /// </summary>
     [pbr::OriginalName("Lock")] Lock = 3,
   }
 
   public enum EPickCenterType {
     /// <summary>
-    ///×ÔÉí×ø±êÎªÖĞĞÄ
+    ///è‡ªèº«åæ ‡ä¸ºä¸­å¿ƒ
     /// </summary>
     [pbr::OriginalName("SelfPos")] SelfPos = 0,
     /// <summary>
-    ///Ëø¶¨Ä¿±êÎªÖĞĞÄ
+    ///é”å®šç›®æ ‡ä¸ºä¸­å¿ƒ
     /// </summary>
     [pbr::OriginalName("LockTargetPos")] LockTargetPos = 1,
     /// <summary>
-    ///Íæ¼ÒÑ¡ÔñµÄ×ø±êÎªÖĞĞÄ
+    ///ç©å®¶é€‰æ‹©çš„åæ ‡ä¸ºä¸­å¿ƒ
     /// </summary>
     [pbr::OriginalName("CmdPos")] CmdPos = 2,
   }
 
   public enum EPickDirType {
     /// <summary>
-    ///×ÔÉí·½Ïò
+    ///è‡ªèº«æ–¹å‘
     /// </summary>
     [pbr::OriginalName("SelfDir")] SelfDir = 0,
     /// <summary>
-    ///Ä¿±ê·½Ïò
+    ///ç›®æ ‡æ–¹å‘
     /// </summary>
     [pbr::OriginalName("TargetDir")] TargetDir = 1,
     /// <summary>
-    ///Íæ¼ÒÑ¡Ôñ·½Ïò
+    ///ç©å®¶é€‰æ‹©æ–¹å‘
     /// </summary>
     [pbr::OriginalName("CmdDir")] CmdDir = 2,
   }
 
   public enum ESkillRangeType {
     /// <summary>
-    ///×Ô¶¨Òå
+    ///è‡ªå®šä¹‰
     /// </summary>
     [pbr::OriginalName("RangeTypeNone")] RangeTypeNone = 0,
     /// <summary>
-    ///¼¼ÄÜÊôĞÔRange
+    ///æŠ€èƒ½å±æ€§Range
     /// </summary>
     [pbr::OriginalName("Range")] Range = 1,
     /// <summary>
-    ///¼¼ÄÜÊôĞÔReduis
+    ///æŠ€èƒ½å±æ€§Reduis
     /// </summary>
     [pbr::OriginalName("Redius")] Redius = 2,
     /// <summary>
-    ///¼¼ÄÜÊôĞÔAfterField
+    ///æŠ€èƒ½å±æ€§AfterField
     /// </summary>
     [pbr::OriginalName("AfterField")] AfterField = 3,
     /// <summary>
-    ///¼¼ÄÜÊôĞÔRangeEx
+    ///æŠ€èƒ½å±æ€§RangeEx
     /// </summary>
     [pbr::OriginalName("RangeEx")] RangeEx = 4,
   }
 
   public enum ECheckYType {
     /// <summary>
-    ///¼ì²âÉÏÏÂ
+    ///æ£€æµ‹ä¸Šä¸‹
     /// </summary>
     [pbr::OriginalName("CheckAll")] CheckAll = 0,
     /// <summary>
-    ///¼ì²âÏÂ·½
+    ///æ£€æµ‹ä¸‹æ–¹
     /// </summary>
     [pbr::OriginalName("CheckDown")] CheckDown = 1,
     /// <summary>
-    ///¼ì²âÉÏ·½
+    ///æ£€æµ‹ä¸Šæ–¹
     /// </summary>
     [pbr::OriginalName("CheckUp")] CheckUp = 2,
   }
 
   public enum EOutputTime {
     /// <summary>
-    ///¿ªÊ¼Ê±
+    ///å¼€å§‹æ—¶
     /// </summary>
     [pbr::OriginalName("OnStart")] OnStart = 0,
     /// <summary>
-    ///½áÊøÊ±
+    ///ç»“æŸæ—¶
     /// </summary>
     [pbr::OriginalName("OnEnd")] OnEnd = 1,
     /// <summary>
-    ///ÆµÂÊ´¥·¢
+    ///é¢‘ç‡è§¦å‘
     /// </summary>
     [pbr::OriginalName("OnInterval")] OnInterval = 2,
     /// <summary>
-    ///±»´¥·¢Ê±
+    ///è¢«è§¦å‘æ—¶
     /// </summary>
     [pbr::OriginalName("OnBeTrigger")] OnBeTrigger = 3,
     /// <summary>
-    ///´æÔÚÆÚ¼ä
+    ///å­˜åœ¨æœŸé—´
     /// </summary>
     [pbr::OriginalName("OnDurExist")] OnDurExist = 4,
     /// <summary>
-    ///¹Ì¶¨µÄÊ±¼äµã´¥·¢
+    ///å›ºå®šçš„æ—¶é—´ç‚¹è§¦å‘
     /// </summary>
     [pbr::OriginalName("OnFixedTime")] OnFixedTime = 5,
     /// <summary>
-    ///´¥·¢ÇÒÃ»ÒÆ³ı
+    ///è§¦å‘ä¸”æ²¡ç§»é™¤
     /// </summary>
     [pbr::OriginalName("OnBeTriggerAndNotRemove")] OnBeTriggerAndNotRemove = 6,
   }
 
   public enum EOutputType {
     /// <summary>
-    ///ÉËº¦¹«Ê½
+    ///ä¼¤å®³å…¬å¼
     /// </summary>
     [pbr::OriginalName("OptDamage")] OptDamage = 0,
     /// <summary>
-    ///ÊôĞÔ¹«Ê½
+    ///å±æ€§å…¬å¼
     /// </summary>
     [pbr::OriginalName("OptAttr")] OptAttr = 1,
     /// <summary>
@@ -735,115 +735,115 @@ namespace SkillnewConfig {
     /// </summary>
     [pbr::OriginalName("OptBuff")] OptBuff = 2,
     /// <summary>
-    ///ÌØĞ§
+    ///ç‰¹æ•ˆ
     /// </summary>
     [pbr::OriginalName("OptEffect")] OptEffect = 3,
     /// <summary>
-    ///¼¼ÄÜ±ê¼Ç
+    ///æŠ€èƒ½æ ‡è®°
     /// </summary>
     [pbr::OriginalName("OptSkillFlag")] OptSkillFlag = 4,
     /// <summary>
-    ///ÏİÚå
+    ///é™·é˜±
     /// </summary>
     [pbr::OriginalName("OptTrap")] OptTrap = 5,
     /// <summary>
-    ///±»»÷Ğ§¹û
+    ///è¢«å‡»æ•ˆæœ
     /// </summary>
     [pbr::OriginalName("OptHitMotion")] OptHitMotion = 6,
     /// <summary>
-    ///Ëæ»úÏİÚå
+    ///éšæœºé™·é˜±
     /// </summary>
     [pbr::OriginalName("OptRandomTrap")] OptRandomTrap = 7,
     /// <summary>
-    ///¾µÍ·Õğ¶¯
+    ///é•œå¤´éœ‡åŠ¨
     /// </summary>
     [pbr::OriginalName("OptCamShake")] OptCamShake = 8,
     /// <summary>
-    ///×Óµ¯
+    ///å­å¼¹
     /// </summary>
     [pbr::OriginalName("OptBullet")] OptBullet = 9,
     /// <summary>
-    ///³¡¾°Îï¼ş
+    ///åœºæ™¯ç‰©ä»¶
     /// </summary>
     [pbr::OriginalName("OptMapItem")] OptMapItem = 10,
     /// <summary>
-    ///×ÜÉËº¦°Ù·Ö±È
+    ///æ€»ä¼¤å®³ç™¾åˆ†æ¯”
     /// </summary>
     [pbr::OriginalName("OptTotalDamagePercent")] OptTotalDamagePercent = 11,
     /// <summary>
-    ///¼¼ÄÜÄÜÁ¿
+    ///æŠ€èƒ½èƒ½é‡
     /// </summary>
     [pbr::OriginalName("OptEneryNum")] OptEneryNum = 12,
   }
 
   public enum ESkillType {
     /// <summary>
-    ///ÆÕÍ¨¼¼ÄÜ
+    ///æ™®é€šæŠ€èƒ½
     /// </summary>
     [pbr::OriginalName("CommonSkill")] CommonSkill = 0,
     /// <summary>
-    ///ÉÁ±Ü¼¼ÄÜ
+    ///é—ªé¿æŠ€èƒ½
     /// </summary>
     [pbr::OriginalName("DodgeSkill")] DodgeSkill = 1,
     /// <summary>
-    ///ÆÕ¹¥
+    ///æ™®æ”»
     /// </summary>
     [pbr::OriginalName("Attack")] Attack = 2,
     /// <summary>
-    ///±»¶¯
+    ///è¢«åŠ¨
     /// </summary>
     [pbr::OriginalName("Passive")] Passive = 3,
     /// <summary>
-    ///ÌøÔ¾
+    ///è·³è·ƒ
     /// </summary>
     [pbr::OriginalName("Jump")] Jump = 4,
   }
 
   public enum ETargetSelectType {
     /// <summary>
-    ///ÑªÁ¿×îµÍ
+    ///è¡€é‡æœ€ä½
     /// </summary>
     [pbr::OriginalName("LowestHp")] LowestHp = 0,
     /// <summary>
-    ///ÑªÁ¿×î¸ß
+    ///è¡€é‡æœ€é«˜
     /// </summary>
     [pbr::OriginalName("HighestHp")] HighestHp = 1,
   }
 
   public enum EActionOverType {
     /// <summary>
-    ///Ê±¼ä²¥Íê
+    ///æ—¶é—´æ’­å®Œ
     /// </summary>
     [pbr::OriginalName("EActionOverType_TimeOver")] TimeOver = 0,
     /// <summary>
-    ///ÒÆ¶¯µ½ÖÕµã
+    ///ç§»åŠ¨åˆ°ç»ˆç‚¹
     /// </summary>
     [pbr::OriginalName("EActionOverType_MoveOver")] MoveOver = 1,
     /// <summary>
-    ///·½Ïò¼üÌ§ÆğÊ±£¬Ö÷¶¯½áÊø¼¼ÄÜ
+    ///æ–¹å‘é”®æŠ¬èµ·æ—¶ï¼Œä¸»åŠ¨ç»“æŸæŠ€èƒ½
     /// </summary>
     [pbr::OriginalName("EActionOverType_ActOnDirKeyUp")] ActOnDirKeyUp = 2,
     /// <summary>
-    ///·ÇÕıÇ°·½ÒÆ¶¯£¨³¯ÏòºÍµ±Ç°·½Ïò²î45¶ÈÒÔÉÏ£©
+    ///éæ­£å‰æ–¹ç§»åŠ¨ï¼ˆæœå‘å’Œå½“å‰æ–¹å‘å·®45åº¦ä»¥ä¸Šï¼‰
     /// </summary>
     [pbr::OriginalName("EActionOverType_MoveDirDifLookDir")] MoveDirDifLookDir = 3,
     /// <summary>
-    ///ÒÆ¶¯ÂäµØ
+    ///ç§»åŠ¨è½åœ°
     /// </summary>
     [pbr::OriginalName("EActionOverType_MoveDown")] MoveDown = 4,
     /// <summary>
-    ///³ÖĞø¼¼ÄÜbuff½áÊø
+    ///æŒç»­æŠ€èƒ½buffç»“æŸ
     /// </summary>
     [pbr::OriginalName("EActionOverType_KeepingSkillBuffEnd")] KeepingSkillBuffEnd = 5,
   }
 
   public enum EActionTriggerCondition {
     /// <summary>
-    ///ÎŞÌõ¼ş
+    ///æ— æ¡ä»¶
     /// </summary>
     [pbr::OriginalName("ActConditionNone")] ActConditionNone = 0,
     /// <summary>
-    ///·¶Î§ÄÚÓĞÄ¿±ê
+    ///èŒƒå›´å†…æœ‰ç›®æ ‡
     /// </summary>
     [pbr::OriginalName("TargetInAttackArea")] TargetInAttackArea = 1,
   }
@@ -862,19 +862,19 @@ namespace SkillnewConfig {
 
   public enum ESkillDirType {
     /// <summary>
-    ///²»ÄÜ×ªÏò
+    ///ä¸èƒ½è½¬å‘
     /// </summary>
     [pbr::OriginalName("SkillDirNone")] SkillDirNone = 0,
     /// <summary>
-    ///»ºÂı×ªÏò
+    ///ç¼“æ…¢è½¬å‘
     /// </summary>
     [pbr::OriginalName("Slow")] Slow = 1,
     /// <summary>
-    ///¿ìËÙ×ªÏò
+    ///å¿«é€Ÿè½¬å‘
     /// </summary>
     [pbr::OriginalName("Immediate")] Immediate = 2,
     /// <summary>
-    ///ÖĞËÙ×ªÏò
+    ///ä¸­é€Ÿè½¬å‘
     /// </summary>
     [pbr::OriginalName("MidSpeed")] MidSpeed = 3,
   }
@@ -940,7 +940,7 @@ namespace SkillnewConfig {
     public const int EventTimePointFieldNumber = 1;
     private int eventTimePoint_;
     /// <summary>
-    ///´¥·¢Ê±¼ä(Ö¡)
+    ///è§¦å‘æ—¶é—´(å¸§)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -968,7 +968,7 @@ namespace SkillnewConfig {
     public const int EventTypeFieldNumber = 2;
     private global::SkillnewConfig.EFrameEventType eventType_;
     /// <summary>
-    ///ÊÂ¼şÀàĞÍ
+    ///äº‹ä»¶ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -996,7 +996,7 @@ namespace SkillnewConfig {
     public const int FrameEventIdFieldNumber = 3;
     private int frameEventId_;
     /// <summary>
-    ///ÊÂ¼şID
+    ///äº‹ä»¶ID
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1024,7 +1024,7 @@ namespace SkillnewConfig {
     public const int TriggerEventConditionFieldNumber = 4;
     private global::SkillnewConfig.EEventTriggerCondition triggerEventCondition_;
     /// <summary>
-    ///´¥·¢Ìõ¼ş
+    ///è§¦å‘æ¡ä»¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1054,7 +1054,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForMessage(42, global::SkillnewConfig.EventDamage.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.EventDamage> damageData_ = new pbc::RepeatedField<global::SkillnewConfig.EventDamage>();
     /// <summary>
-    ///ÉËº¦ÅäÖÃ
+    ///ä¼¤å®³é…ç½®
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1066,7 +1066,7 @@ namespace SkillnewConfig {
     public const int OffsetFieldNumber = 6;
     private global::SkillnewConfig.Global_Int_Vector3 offset_;
     /// <summary>
-    ///ÌØĞ§£¬×Óµ¯£¬ÏİÚåÆ«ÒÆ
+    ///ç‰¹æ•ˆï¼Œå­å¼¹ï¼Œé™·é˜±åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1081,7 +1081,7 @@ namespace SkillnewConfig {
     public const int AngleFieldNumber = 7;
     private int angle_;
     /// <summary>
-    ///½Ç¶ÈÆ«ÒÆ
+    ///è§’åº¦åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1109,7 +1109,7 @@ namespace SkillnewConfig {
     public const int EffectFixPositionFieldNumber = 8;
     private bool effectFixPosition_;
     /// <summary>
-    ///ÌØĞ§¹Ì¶¨Î»ÖÃÊÍ·Å
+    ///ç‰¹æ•ˆå›ºå®šä½ç½®é‡Šæ”¾
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1137,7 +1137,7 @@ namespace SkillnewConfig {
     public const int OnlyMainRoleFieldNumber = 9;
     private bool onlyMainRole_;
     /// <summary>
-    ///ÊÇ·ñÖ»ÓĞmainroleÉúĞ§
+    ///æ˜¯å¦åªæœ‰mainroleç”Ÿæ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1841,7 +1841,7 @@ namespace SkillnewConfig {
     public const int SuperAttackFieldNumber = 1;
     private int superAttack_;
     /// <summary>
-    ///³¬¼¶¿ø¼×¹¥»÷
+    ///è¶…çº§ç›”ç”²æ”»å‡»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1869,7 +1869,7 @@ namespace SkillnewConfig {
     public const int EventPickFieldNumber = 2;
     private global::SkillnewConfig.eventpick_data eventPick_;
     /// <summary>
-    ///·¶Î§
+    ///èŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1886,7 +1886,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForMessage(26, global::SkillnewConfig.OutputItem.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.OutputItem> outputs_ = new pbc::RepeatedField<global::SkillnewConfig.OutputItem>();
     /// <summary>
-    ///Êä³öÁĞ±í
+    ///è¾“å‡ºåˆ—è¡¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2172,7 +2172,7 @@ namespace SkillnewConfig {
     public const int EventPickShapFieldNumber = 2;
     private global::SkillnewConfig.EPickShapType eventPickShap_;
     /// <summary>
-    ///Ñ¡ÔñÄ¿±êAOEĞÎ×´
+    ///é€‰æ‹©ç›®æ ‡AOEå½¢çŠ¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2200,7 +2200,7 @@ namespace SkillnewConfig {
     public const int EventPickNameFieldNumber = 3;
     private string eventPickName_;
     /// <summary>
-    ///Ãû×Ö
+    ///åå­—
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2227,7 +2227,7 @@ namespace SkillnewConfig {
     public const int EventPickTargetMaxNumFieldNumber = 4;
     private int eventPickTargetMaxNum_;
     /// <summary>
-    ///Ñ¡ÔñÄ¿±ê×î´ó¸öÊı
+    ///é€‰æ‹©ç›®æ ‡æœ€å¤§ä¸ªæ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2255,7 +2255,7 @@ namespace SkillnewConfig {
     public const int EventPickTypeFieldNumber = 5;
     private global::SkillnewConfig.EPickType eventPickType_;
     /// <summary>
-    ///Ñ¡ÔñÄ¿±êÓÅÏÈ
+    ///é€‰æ‹©ç›®æ ‡ä¼˜å…ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2283,7 +2283,7 @@ namespace SkillnewConfig {
     public const int EventPickTargetTypeFieldNumber = 6;
     private global::SkillnewConfig.ETargetType eventPickTargetType_;
     /// <summary>
-    ///Ä¿±êÀàĞÍ
+    ///ç›®æ ‡ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2311,7 +2311,7 @@ namespace SkillnewConfig {
     public const int EventPickCenterTypeFieldNumber = 7;
     private global::SkillnewConfig.EPickCenterType eventPickCenterType_;
     /// <summary>
-    ///AOEÖĞĞÄÀàĞÍ
+    ///AOEä¸­å¿ƒç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2339,7 +2339,7 @@ namespace SkillnewConfig {
     public const int EventCenterOffSetXFieldNumber = 8;
     private int eventCenterOffSetX_;
     /// <summary>
-    ///ÖĞĞÄµãÆ«ÒÆX cm
+    ///ä¸­å¿ƒç‚¹åç§»X cm
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2367,7 +2367,7 @@ namespace SkillnewConfig {
     public const int EventCenterOffSetZFieldNumber = 9;
     private int eventCenterOffSetZ_;
     /// <summary>
-    ///ÖĞĞÄµãÆ«ÒÆZ cm
+    ///ä¸­å¿ƒç‚¹åç§»Z cm
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2395,7 +2395,7 @@ namespace SkillnewConfig {
     public const int EventPickDirTypeFieldNumber = 10;
     private global::SkillnewConfig.EPickDirType eventPickDirType_;
     /// <summary>
-    ///·½Ïò
+    ///æ–¹å‘
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2423,7 +2423,7 @@ namespace SkillnewConfig {
     public const int DirOffsetFieldNumber = 11;
     private int dirOffset_;
     /// <summary>
-    ///·½ÏòÆ«ÒÆ½Ç¶È
+    ///æ–¹å‘åç§»è§’åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2451,7 +2451,7 @@ namespace SkillnewConfig {
     public const int EventRangeWidthFieldNumber = 12;
     private global::SkillnewConfig.ESkillRangeType eventRangeWidth_;
     /// <summary>
-    ///¾ØĞÎ¿í
+    ///çŸ©å½¢å®½
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2479,7 +2479,7 @@ namespace SkillnewConfig {
     public const int EventRangeMinDistanceFieldNumber = 13;
     private global::SkillnewConfig.ESkillRangeType eventRangeMinDistance_;
     /// <summary>
-    ///¹¥»÷×î½ü·¶Î§ »·Ğ¡Ô²°ë¾¶£¬ÉÈĞÎ½üµã¾àÀë
+    ///æ”»å‡»æœ€è¿‘èŒƒå›´ ç¯å°åœ†åŠå¾„ï¼Œæ‰‡å½¢è¿‘ç‚¹è·ç¦»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2507,7 +2507,7 @@ namespace SkillnewConfig {
     public const int EventRangeMaxDistanceFieldNumber = 14;
     private global::SkillnewConfig.ESkillRangeType eventRangeMaxDistance_;
     /// <summary>
-    ///¹¥»÷×îÔ¶·¶Î§ Ô²¡¢ÉÈĞÎµÄ°ë¾¶£¬¾ØĞÎÔ¶±ß¾àÀë£¬»·´óÔ²°ë¾¶
+    ///æ”»å‡»æœ€è¿œèŒƒå›´ åœ†ã€æ‰‡å½¢çš„åŠå¾„ï¼ŒçŸ©å½¢è¿œè¾¹è·ç¦»ï¼Œç¯å¤§åœ†åŠå¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2535,7 +2535,7 @@ namespace SkillnewConfig {
     public const int EventRangeWidthValueFieldNumber = 15;
     private int eventRangeWidthValue_;
     /// <summary>
-    ///¾ØĞÎ¿ícm(¸ÃÖµ·Ç0¾ÍÓÃ¸ÃÖµ·ñÔò¾ÍÓÃEventRangeWidthÊôĞÔÖµ)
+    ///çŸ©å½¢å®½cm(è¯¥å€¼é0å°±ç”¨è¯¥å€¼å¦åˆ™å°±ç”¨EventRangeWidthå±æ€§å€¼)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2563,7 +2563,7 @@ namespace SkillnewConfig {
     public const int EventRangeMaxDistanceValueFieldNumber = 16;
     private int eventRangeMaxDistanceValue_;
     /// <summary>
-    ///¹¥»÷×îÔ¶·¶Î§(¸ÃÖµ·Ç0¾ÍÓÃ¸ÃÖµ·ñÔòÓÃEventRangeMaxDitsanceÊôĞÔÖµ)
+    ///æ”»å‡»æœ€è¿œèŒƒå›´(è¯¥å€¼é0å°±ç”¨è¯¥å€¼å¦åˆ™ç”¨EventRangeMaxDitsanceå±æ€§å€¼)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2591,7 +2591,7 @@ namespace SkillnewConfig {
     public const int EventRangeMinDistanceValueFieldNumber = 17;
     private int eventRangeMinDistanceValue_;
     /// <summary>
-    ///¹¥»÷×î½ü·¶Î§(¸ÃÖµ·Ç0¾ÍÓÃ¸ÃÖµ·ñÔòÓÃEventRangeMinDitsanceÊôĞÔÖµ)
+    ///æ”»å‡»æœ€è¿‘èŒƒå›´(è¯¥å€¼é0å°±ç”¨è¯¥å€¼å¦åˆ™ç”¨EventRangeMinDitsanceå±æ€§å€¼)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2619,7 +2619,7 @@ namespace SkillnewConfig {
     public const int EventAngleStartFieldNumber = 18;
     private int eventAngleStart_;
     /// <summary>
-    ///¿ªÊ¼½Ç¶È
+    ///å¼€å§‹è§’åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2647,7 +2647,7 @@ namespace SkillnewConfig {
     public const int EventAngleEndFieldNumber = 19;
     private int eventAngleEnd_;
     /// <summary>
-    ///½áÊø½Ç¶È
+    ///ç»“æŸè§’åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2675,7 +2675,7 @@ namespace SkillnewConfig {
     public const int IgnoreCheckYFieldNumber = 20;
     private bool ignoreCheckY_;
     /// <summary>
-    ///ºöÂÔ¼ì²â¸ß¶ÈY
+    ///å¿½ç•¥æ£€æµ‹é«˜åº¦Y
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2703,7 +2703,7 @@ namespace SkillnewConfig {
     public const int EventCheckYTypeFieldNumber = 21;
     private global::SkillnewConfig.ECheckYType eventCheckYType_;
     /// <summary>
-    ///¼ì²âYµÄÀàĞÍ
+    ///æ£€æµ‹Yçš„ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2731,7 +2731,7 @@ namespace SkillnewConfig {
     public const int CheckYRangeValueFieldNumber = 22;
     private int checkYRangeValue_;
     /// <summary>
-    ///¸ß¶È·¶Î§
+    ///é«˜åº¦èŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3448,7 +3448,7 @@ namespace SkillnewConfig {
     public const int OutputTypeFieldNumber = 1;
     private global::SkillnewConfig.EOutputType outputType_;
     /// <summary>
-    ///Êä³öÀàĞÍ
+    ///è¾“å‡ºç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3476,7 +3476,7 @@ namespace SkillnewConfig {
     public const int ValueFieldNumber = 2;
     private int value_;
     /// <summary>
-    ///¶ÔÓ¦ID
+    ///å¯¹åº”ID
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3529,7 +3529,7 @@ namespace SkillnewConfig {
     public const int OutputDelayTimeFieldNumber = 4;
     private int outputDelayTime_;
     /// <summary>
-    ///ÑÓ³ÙÊä³öms
+    ///å»¶è¿Ÿè¾“å‡ºms
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3557,7 +3557,7 @@ namespace SkillnewConfig {
     public const int NotShowFieldNumber = 5;
     private bool notShow_;
     /// <summary>
-    ///²»ÏÔÊ¾
+    ///ä¸æ˜¾ç¤º
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3585,7 +3585,7 @@ namespace SkillnewConfig {
     public const int OffsetFieldNumber = 6;
     private global::SkillnewConfig.Global_Int_Vector3 offset_;
     /// <summary>
-    ///ÌØĞ§£¬×Óµ¯£¬ÏİÚåÆ«ÒÆ
+    ///ç‰¹æ•ˆï¼Œå­å¼¹ï¼Œé™·é˜±åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -3600,7 +3600,7 @@ namespace SkillnewConfig {
     public const int AngleFieldNumber = 7;
     private int angle_;
     /// <summary>
-    ///½Ç¶ÈÆ«ÒÆ
+    ///è§’åº¦åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4000,7 +4000,7 @@ namespace SkillnewConfig {
     public const int SkillNameFieldNumber = 2;
     private string skillName_;
     /// <summary>
-    ///¼¼ÄÜÃû×Ö
+    ///æŠ€èƒ½åå­—
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4027,7 +4027,7 @@ namespace SkillnewConfig {
     public const int SkillSoundFieldNumber = 3;
     private uint skillSound_;
     /// <summary>
-    ///¼¼ÄÜÒôĞ§
+    ///æŠ€èƒ½éŸ³æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4055,7 +4055,7 @@ namespace SkillnewConfig {
     public const int SkillTypeFieldNumber = 4;
     private global::SkillnewConfig.ESkillType skillType_;
     /// <summary>
-    ///¼¼ÄÜÀàĞÍ
+    ///æŠ€èƒ½ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4083,7 +4083,7 @@ namespace SkillnewConfig {
     public const int SkillDescribeFieldNumber = 5;
     private string skillDescribe_;
     /// <summary>
-    ///¼¼ÄÜÃèÊö
+    ///æŠ€èƒ½æè¿°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4110,7 +4110,7 @@ namespace SkillnewConfig {
     public const int SkillIconDescribeFieldNumber = 6;
     private string skillIconDescribe_;
     /// <summary>
-    ///IconÉÏµÄÃèÊö
+    ///Iconä¸Šçš„æè¿°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4137,7 +4137,7 @@ namespace SkillnewConfig {
     public const int SkillIconFieldNumber = 7;
     private string skillIcon_;
     /// <summary>
-    ///IconÂ·¾¶
+    ///Iconè·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4164,7 +4164,7 @@ namespace SkillnewConfig {
     public const int SkillRangeFieldNumber = 8;
     private int skillRange_;
     /// <summary>
-    ///·¶Î§
+    ///èŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4192,7 +4192,7 @@ namespace SkillnewConfig {
     public const int CollisoionRediusFieldNumber = 9;
     private int collisoionRedius_;
     /// <summary>
-    ///°ë¾¶
+    ///åŠå¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4220,7 +4220,7 @@ namespace SkillnewConfig {
     public const int AttackRangeAfterFiredFieldNumber = 10;
     private int attackRangeAfterFired_;
     /// <summary>
-    ///¼¼ÄÜÊÍ·ÅºóµÄ·¶Î§
+    ///æŠ€èƒ½é‡Šæ”¾åçš„èŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4248,7 +4248,7 @@ namespace SkillnewConfig {
     public const int AttackRangeExFieldNumber = 11;
     private int attackRangeEx_;
     /// <summary>
-    ///·¶Î§Ex
+    ///èŒƒå›´Ex
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4276,7 +4276,7 @@ namespace SkillnewConfig {
     public const int SkillTargetTypeFieldNumber = 12;
     private global::SkillnewConfig.ETargetType skillTargetType_;
     /// <summary>
-    ///¼¼ÄÜËøµĞÄ¿±êÀàĞÍ
+    ///æŠ€èƒ½é”æ•Œç›®æ ‡ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4304,7 +4304,7 @@ namespace SkillnewConfig {
     public const int SelectTargetTypeFieldNumber = 13;
     private global::SkillnewConfig.ETargetSelectType selectTargetType_;
     /// <summary>
-    ///Ñ¡ÔñÄ¿±êµÄÂß¼­
+    ///é€‰æ‹©ç›®æ ‡çš„é€»è¾‘
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4332,7 +4332,7 @@ namespace SkillnewConfig {
     public const int HaveRootmotionFieldNumber = 14;
     private bool haveRootmotion_;
     /// <summary>
-    ///ÊÇ·ñÓĞÔË¶¯Î»ÒÆ
+    ///æ˜¯å¦æœ‰è¿åŠ¨ä½ç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4362,7 +4362,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForMessage(122, global::SkillnewConfig.FrameEvent.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.FrameEvent> evts_ = new pbc::RepeatedField<global::SkillnewConfig.FrameEvent>();
     /// <summary>
-    ///Ã»ÓĞ¶¯×÷µÄ¼¼ÄÜÊä³ö
+    ///æ²¡æœ‰åŠ¨ä½œçš„æŠ€èƒ½è¾“å‡º
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4376,7 +4376,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForMessage(130, global::SkillnewConfig.SkillActionInfo.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.SkillActionInfo> skillActionList_ = new pbc::RepeatedField<global::SkillnewConfig.SkillActionInfo>();
     /// <summary>
-    ///¶¯×÷ÁĞ±í
+    ///åŠ¨ä½œåˆ—è¡¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4918,7 +4918,7 @@ namespace SkillnewConfig {
     public const int ActionTimeFieldNumber = 1;
     private int actionTime_;
     /// <summary>
-    ///¶¯×÷Ê±³¤
+    ///åŠ¨ä½œæ—¶é•¿
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4946,7 +4946,7 @@ namespace SkillnewConfig {
     public const int ActionStartPointFieldNumber = 2;
     private int actionStartPoint_;
     /// <summary>
-    ///¶¯×÷¿ªÊ¼µã
+    ///åŠ¨ä½œå¼€å§‹ç‚¹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -4974,7 +4974,7 @@ namespace SkillnewConfig {
     public const int ActionPathFieldNumber = 3;
     private string actionPath_;
     /// <summary>
-    ///Â·¾¶
+    ///è·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5001,7 +5001,7 @@ namespace SkillnewConfig {
     public const int AnimCrossTimeFieldNumber = 4;
     private int animCrossTime_;
     /// <summary>
-    ///ÓëÇ°Ò»¶¯×÷ÈÚºÏÊ±¼äms
+    ///ä¸å‰ä¸€åŠ¨ä½œèåˆæ—¶é—´ms
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5029,7 +5029,7 @@ namespace SkillnewConfig {
     public const int ActionOverTypeFieldNumber = 5;
     private global::SkillnewConfig.EActionOverType actionOverType_;
     /// <summary>
-    ///½áÊøÀàĞÍ
+    ///ç»“æŸç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5057,7 +5057,7 @@ namespace SkillnewConfig {
     public const int TriggerActionConditionFieldNumber = 6;
     private global::SkillnewConfig.EActionTriggerCondition triggerActionCondition_;
     /// <summary>
-    ///´¥·¢Ìõ¼ş
+    ///è§¦å‘æ¡ä»¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5085,7 +5085,7 @@ namespace SkillnewConfig {
     public const int ActionRangeTypeFieldNumber = 7;
     private global::SkillnewConfig.ESkillRangeType actionRangeType_;
     /// <summary>
-    ///¶ÔÓ¦¼¼ÄÜ·¶Î§
+    ///å¯¹åº”æŠ€èƒ½èŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5113,7 +5113,7 @@ namespace SkillnewConfig {
     public const int BackCDFieldNumber = 8;
     private int backCD_;
     /// <summary>
-    ///·µ»¹CD
+    ///è¿”è¿˜CD
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5143,7 +5143,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForMessage(74, global::SkillnewConfig.FrameEvent.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.FrameEvent> frameEvents_ = new pbc::RepeatedField<global::SkillnewConfig.FrameEvent>();
     /// <summary>
-    ///Ö¡ÊÂ¼şÁĞ±í
+    ///å¸§äº‹ä»¶åˆ—è¡¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5157,7 +5157,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForMessage(82, global::SkillnewConfig.MotionInfo.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.MotionInfo> motionInfos_ = new pbc::RepeatedField<global::SkillnewConfig.MotionInfo>();
     /// <summary>
-    ///ÔË¶¯×ø±ê
+    ///è¿åŠ¨åæ ‡
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5171,7 +5171,7 @@ namespace SkillnewConfig {
         = pb::FieldCodec.ForInt32(90);
     private readonly pbc::RepeatedField<int> motionStartIndex_ = new pbc::RepeatedField<int>();
     /// <summary>
-    ///¶¯×÷×ø±êÆğÊ¼µã
+    ///åŠ¨ä½œåæ ‡èµ·å§‹ç‚¹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5183,7 +5183,7 @@ namespace SkillnewConfig {
     public const int ActionSpeedFieldNumber = 12;
     private int actionSpeed_;
     /// <summary>
-    ///¶¯×÷²¥·ÅËÙ¶È
+    ///åŠ¨ä½œæ’­æ”¾é€Ÿåº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5629,7 +5629,7 @@ namespace SkillnewConfig {
     public const int MotionTimeFieldNumber = 1;
     private int motionTime_;
     /// <summary>
-    ///Ê±¼äµ¥Î»ms
+    ///æ—¶é—´å•ä½ms
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5657,7 +5657,7 @@ namespace SkillnewConfig {
     public const int PosXFieldNumber = 2;
     private int posX_;
     /// <summary>
-    ///×ø±êµ¥Î»mm
+    ///åæ ‡å•ä½mm
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5685,7 +5685,7 @@ namespace SkillnewConfig {
     public const int PosYFieldNumber = 3;
     private int posY_;
     /// <summary>
-    ///×ø±êµ¥Î»mm
+    ///åæ ‡å•ä½mm
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -5713,7 +5713,7 @@ namespace SkillnewConfig {
     public const int PosZFieldNumber = 4;
     private int posZ_;
     /// <summary>
-    ///×ø±êµ¥Î»mm
+    ///åæ ‡å•ä½mm
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

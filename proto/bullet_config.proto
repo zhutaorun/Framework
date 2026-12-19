@@ -6,33 +6,33 @@ import "skillnew_config.proto";
 message bullet_data
 {
     optional uint32 Id = 1;
-    optional string Name = 2;//×Óµ¯Ãû
-    optional EBulletDirType DirType = 3;//·½ÏòÀàĞÍ
-    optional uint32 EffectId = 4;//×Óµ¯ÌØĞ§
-    optional bool EndWithCollision = 5;  //ÊÇ·ñÓöµ½Åö×²½áÊø
-    optional uint32 EndEffectId = 6;//×Óµ¯½áÊøÌØĞ§
-    optional int32 BulletRangeValue = 7;  //·ÉĞĞ·¶Î§
-    optional int32 BulletRediusValue = 8;    //ÉËº¦°ë¾¶
-    optional int32 BulletSpeedValue = 9;//Ë®Æ½³õËÙ¶È
-    optional int32 SpecialBulletTime = 10;//ÌØÊâ×Óµ¯
-    optional int32 SuperAttack = 11;//³¬¼¶¿ø¼×¹¥»÷Öµ
-    optional int32 OutputRate = 12;//Êä³ö¼ä¸ô
-    optional bool AutoTarget = 13;//×Ô¶¯Ñ¡ÔñÄ¿±ê£¬¹´Ñ¡Çé¿öÏÂ»áËø¶¨Ä¿±ê
-    optional int32 DirSpeed = 14;//·½ÏòÁéÃô¶È100¶È,±íÊ¾1¶ÈÃ¿Ö¡,Ëø¶¨Ä¿±êÊ±ĞèÒªÅäÖÃ
-    optional bool LockTarget = 15;//Ëø¶¨Ä¿±ê
-    optional bool OnFloor = 16;//Ìù×ÅµØ±í
-    optional bool Is3D = 17;//ÊÇ·ñÂäµØ½áÊø£¬ÔİÊ±Ã»ÓĞ´¦Àí
-    optional int32 VerticalAcc = 18;//´¹Ö±¼ÓËÙ¶È
-    optional int32 HorizontalAcc = 19;//Ë®Æ½¼ÓËÙ¶È
-    optional bool ForceLookForward = 20;//Ç¿ÖÆ³¯ÏòÔË¶¯·½Ïò
-    repeated skillnew_config.OutputItem BulletOutputs = 21;//×Óµ¯Êä³ö
+    optional string Name = 2;//å­å¼¹å
+    optional EBulletDirType DirType = 3;//æ–¹å‘ç±»å‹
+    optional uint32 EffectId = 4;//å­å¼¹ç‰¹æ•ˆ
+    optional bool EndWithCollision = 5;  //æ˜¯å¦é‡åˆ°ç¢°æ’ç»“æŸ
+    optional uint32 EndEffectId = 6;//å­å¼¹ç»“æŸç‰¹æ•ˆ
+    optional int32 BulletRangeValue = 7;  //é£è¡ŒèŒƒå›´
+    optional int32 BulletRediusValue = 8;    //ä¼¤å®³åŠå¾„
+    optional int32 BulletSpeedValue = 9;//æ°´å¹³åˆé€Ÿåº¦
+    optional int32 SpecialBulletTime = 10;//ç‰¹æ®Šå­å¼¹
+    optional int32 SuperAttack = 11;//è¶…çº§ç›”ç”²æ”»å‡»å€¼
+    optional int32 OutputRate = 12;//è¾“å‡ºé—´éš”
+    optional bool AutoTarget = 13;//è‡ªåŠ¨é€‰æ‹©ç›®æ ‡ï¼Œå‹¾é€‰æƒ…å†µä¸‹ä¼šé”å®šç›®æ ‡
+    optional int32 DirSpeed = 14;//æ–¹å‘çµæ•åº¦100åº¦,è¡¨ç¤º1åº¦æ¯å¸§,é”å®šç›®æ ‡æ—¶éœ€è¦é…ç½®
+    optional bool LockTarget = 15;//é”å®šç›®æ ‡
+    optional bool OnFloor = 16;//è´´ç€åœ°è¡¨
+    optional bool Is3D = 17;//æ˜¯å¦è½åœ°ç»“æŸï¼Œæš‚æ—¶æ²¡æœ‰å¤„ç†
+    optional int32 VerticalAcc = 18;//å‚ç›´åŠ é€Ÿåº¦
+    optional int32 HorizontalAcc = 19;//æ°´å¹³åŠ é€Ÿåº¦
+    optional bool ForceLookForward = 20;//å¼ºåˆ¶æœå‘è¿åŠ¨æ–¹å‘
+    repeated skillnew_config.OutputItem BulletOutputs = 21;//å­å¼¹è¾“å‡º
 }
 
 enum EBulletDirType
 {
-    Default = 0;//Ä¬ÈÏ½ÇÉ«ÕıÇ°·½
-    LookDir = 1;//Ëø¶¨±êÖ¾Ëø¶¨·½Ïò
-    TargetDir = 2;//µ±Ç×Ä¿±êËùÔÚ·½Ïò
+    Default = 0;//é»˜è®¤è§’è‰²æ­£å‰æ–¹
+    LookDir = 1;//é”å®šæ ‡å¿—é”å®šæ–¹å‘
+    TargetDir = 2;//å½“äº²ç›®æ ‡æ‰€åœ¨æ–¹å‘
 }
 
 message container

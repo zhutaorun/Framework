@@ -124,102 +124,102 @@ namespace BuffConfig {
   }
   #region Enums
   /// <summary>
-  ///(Buff)ÄÜ´¥·¢Ìõ¼ş
+  ///(Buff)èƒ½è§¦å‘æ¡ä»¶
   /// </summary>
   public enum EBuffTriggerCondition {
     [pbr::OriginalName("EBuffTriggerCondition_None")] None = 0,
     /// <summary>
-    ///ÍÑÕ½×´Ì¬
+    ///è„±æˆ˜çŠ¶æ€
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_NotlnBattleState")] NotlnBattleState = 1,
     /// <summary>
-    ///·ÇÍÑÕ½×´Ì¬
+    ///éè„±æˆ˜çŠ¶æ€
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_InBattleState")] InBattleState = 2,
     /// <summary>
-    ///·½Ïò¼ü°´ÏÂ
+    ///æ–¹å‘é”®æŒ‰ä¸‹
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_DirKeyDown")] DirKeyDown = 3,
     /// <summary>
-    ///ÊÍ·Å¼¼ÄÜÊ±
+    ///é‡Šæ”¾æŠ€èƒ½æ—¶
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_ReleaseSkill")] ReleaseSkill = 4,
     /// <summary>
-    ///±»¹¥»÷Ê±
+    ///è¢«æ”»å‡»æ—¶
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_BeAttack")] BeAttack = 5,
     /// <summary>
-    ///¼¼ÄÜÁ¬»÷´ÎÊı´ïµ½¶àÉÙ
+    ///æŠ€èƒ½è¿å‡»æ¬¡æ•°è¾¾åˆ°å¤šå°‘
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_SkillCombo")] SkillCombo = 6,
     /// <summary>
-    ///buffµş¼Ó´ïµ½¶àÉÙ
+    ///buffå åŠ è¾¾åˆ°å¤šå°‘
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_BuffAdditiveNum")] BuffAdditiveNum = 7,
     /// <summary>
-    ///Ö¸¶¨buff¿ªÊ¼(¸ÄÊ±¼ä)
+    ///æŒ‡å®šbuffå¼€å§‹(æ”¹æ—¶é—´)
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_BuffStart")] BuffStart = 8,
     /// <summary>
-    ///±»»÷½Ç¶È
+    ///è¢«å‡»è§’åº¦
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_BeAttackAngle")] BeAttackAngle = 9,
     /// <summary>
-    ///buff×´Ì¬¼ì²â
+    ///buffçŠ¶æ€æ£€æµ‹
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_EnterBuffState")] EnterBuffState = 10,
     /// <summary>
-    ///¼ì²âµ±Ç°¸ßÓÚÄ³ÊôĞÔ°Ù·Ö±È
+    ///æ£€æµ‹å½“å‰é«˜äºæŸå±æ€§ç™¾åˆ†æ¯”
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_AttrMoreCheck")] AttrMoreCheck = 11,
     /// <summary>
-    ///¼ì²âµ±Ç°µÍÓÚÄ³ÊôĞÔ°Ù·Ö±È
+    ///æ£€æµ‹å½“å‰ä½äºæŸå±æ€§ç™¾åˆ†æ¯”
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_AttrLessCheck")] AttrLessCheck = 12,
     /// <summary>
-    ///¹¥»÷Ê±
+    ///æ”»å‡»æ—¶
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_Attacking")] Attacking = 13,
     /// <summary>
-    ///ÏòÇ°ÒÆ¶¯Ê±
+    ///å‘å‰ç§»åŠ¨æ—¶
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_MoveForwardDirectCheck")] MoveForwardDirectCheck = 14,
     /// <summary>
-    ///¼¼ÄÜÏòÇ°ÒÆ¶¯
+    ///æŠ€èƒ½å‘å‰ç§»åŠ¨
     /// </summary>
     [pbr::OriginalName("EBuffTriggerCondition_SkillForwardDir")] SkillForwardDir = 15,
   }
 
   public enum ERepeatBuffAddType {
     /// <summary>
-    ///²»¿Éµş¼Ó(ºöÂÔĞÂµÄ)
+    ///ä¸å¯å åŠ (å¿½ç•¥æ–°çš„)
     /// </summary>
     [pbr::OriginalName("ERepeatBuffAddType_lgnore")] Lgnore = 0,
     /// <summary>
-    ///¿ÉÂü¼Ó(Ö»°´idÅĞ¶Ï)
+    ///å¯æ›¼åŠ (åªæŒ‰idåˆ¤æ–­)
     /// </summary>
     [pbr::OriginalName("ERepeatBuffAddType_Add")] Add = 1,
     /// <summary>
-    ///²»¿Éµş¼Ó(ÀÛ¼ÓĞÂµÄbuffÊ±¼ä)
+    ///ä¸å¯å åŠ (ç´¯åŠ æ–°çš„buffæ—¶é—´)
     /// </summary>
     [pbr::OriginalName("ERepeatBuffAddType_AddTime")] AddTime = 2,
     /// <summary>
-    ///²»¿É¼Ó(Ë¢ĞÂbuffÊ±¼ä)
+    ///ä¸å¯åŠ (åˆ·æ–°buffæ—¶é—´)
     /// </summary>
     [pbr::OriginalName("ERepeatBuffAddType_FreshTime")] FreshTime = 3,
     /// <summary>
-    ///²»¿É¼Ó(Ìæ»»³ÉĞÂµÄ)
+    ///ä¸å¯åŠ (æ›¿æ¢æˆæ–°çš„)
     /// </summary>
     [pbr::OriginalName("ERepeatBuffAddType_Replace")] Replace = 4,
   }
 
   public enum ERepeatBuffType {
     /// <summary>
-    ///°´ÀàĞÍÅĞ¶Ï
+    ///æŒ‰ç±»å‹åˆ¤æ–­
     /// </summary>
     [pbr::OriginalName("ERepeatBuff_BuffType")] ErepeatBuffBuffType = 0,
     /// <summary>
-    ///°´buffidÅĞ¶Ï
+    ///æŒ‰buffidåˆ¤æ–­
     /// </summary>
     [pbr::OriginalName("ERepeatBuff_Buffld")] ErepeatBuffBuffld = 1,
   }
@@ -227,23 +227,23 @@ namespace BuffConfig {
   public enum EBuffType {
     [pbr::OriginalName("_BEGIN")] Begin = 0,
     /// <summary>
-    ///»¤¶Ü
+    ///æŠ¤ç›¾
     /// </summary>
     [pbr::OriginalName("shield")] Shield = 1,
     /// <summary>
-    ///³°·í
+    ///å˜²è®½
     /// </summary>
     [pbr::OriginalName("taunt")] Taunt = 2,
     /// <summary>
-    ///½µËÙ
+    ///é™é€Ÿ
     /// </summary>
     [pbr::OriginalName("slowdown")] Slowdown = 3,
     /// <summary>
-    ///³ÁÄ¬
+    ///æ²‰é»˜
     /// </summary>
     [pbr::OriginalName("silent")] Silent = 4,
     /// <summary>
-    ///Ñ£ÔÎ
+    ///çœ©æ™•
     /// </summary>
     [pbr::OriginalName("vertigo")] Vertigo = 5,
   }
@@ -251,26 +251,26 @@ namespace BuffConfig {
   public enum EuffTriggerCondition {
     [pbr::OriginalName("EuffTriggerCondition_None")] None = 0,
     /// <summary>
-    ///ÍÑÕ½×´Ì¬
+    ///è„±æˆ˜çŠ¶æ€
     /// </summary>
     [pbr::OriginalName("EuffTriggerCondition_NotInBattleState")] NotInBattleState = 1,
     /// <summary>
-    ///·ÇÍÑÕ½×´Ì¬
+    ///éè„±æˆ˜çŠ¶æ€
     /// </summary>
     [pbr::OriginalName("EuffTriggerCondition_InBattleState")] InBattleState = 2,
   }
 
   public enum EAttriEffectFormual {
     /// <summary>
-    ///¼Ó
+    ///åŠ 
     /// </summary>
     [pbr::OriginalName("EAttriEffectFormual_Add")] Add = 0,
     /// <summary>
-    ///¼Ó³Ë°Ù·Ö±È
+    ///åŠ ä¹˜ç™¾åˆ†æ¯”
     /// </summary>
     [pbr::OriginalName("EAttriEffectFormual_MulAdd")] MulAdd = 1,
     /// <summary>
-    ///µş³Ë
+    ///å ä¹˜
     /// </summary>
     [pbr::OriginalName("EAttriEffectFormual_AdditiveMulAdd")] AdditiveMulAdd = 2,
   }
@@ -330,7 +330,7 @@ namespace BuffConfig {
     public const int OverTypeFieldNumber = 1;
     private global::SkillnewConfig.EOverType overType_;
     /// <summary>
-    ///½áÊø·½Ê½
+    ///ç»“æŸæ–¹å¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -358,7 +358,7 @@ namespace BuffConfig {
     public const int AttrTypeFieldNumber = 2;
     private global::SkillnewConfig.EAttri attrType_;
     /// <summary>
-    ///ÊôĞÔÀàĞÍ
+    ///å±æ€§ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -386,7 +386,7 @@ namespace BuffConfig {
     public const int AttrValueFieldNumber = 3;
     private int attrValue_;
     /// <summary>
-    ///ÊôĞÔ²ÎÊı
+    ///å±æ€§å‚æ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -698,7 +698,7 @@ namespace BuffConfig {
     public const int BuffNameFieldNumber = 2;
     private string buffName_;
     /// <summary>
-    ///buffÃû
+    ///buffå
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -725,7 +725,7 @@ namespace BuffConfig {
     public const int BuffTimeFieldNumber = 3;
     private int buffTime_;
     /// <summary>
-    ///buffÊ±¼äms
+    ///buffæ—¶é—´ms
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -753,7 +753,7 @@ namespace BuffConfig {
     public const int BuffTypeFieldNumber = 4;
     private global::BuffConfig.EBuffType buffType_;
     /// <summary>
-    ///buffÀàĞÍ
+    ///buffç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -781,7 +781,7 @@ namespace BuffConfig {
     public const int OutputattrFieldNumber = 5;
     private global::BuffConfig.outputattr_data outputattr_;
     /// <summary>
-    ///Êä³öÊôĞÔ
+    ///è¾“å‡ºå±æ€§
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -796,7 +796,7 @@ namespace BuffConfig {
     public const int OutputskillAttrFieldNumber = 6;
     private global::BuffConfig.buffskillattr_data outputskillAttr_;
     /// <summary>
-    ///Êä³ö¼¼ÄÜÊôĞÔ
+    ///è¾“å‡ºæŠ€èƒ½å±æ€§
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -811,7 +811,7 @@ namespace BuffConfig {
     public const int BuffRateFieldNumber = 7;
     private int buffRate_;
     /// <summary>
-    ///buff×÷ÓÃÆµÂÊ(ºÁÃë1´Î)
+    ///buffä½œç”¨é¢‘ç‡(æ¯«ç§’1æ¬¡)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -839,7 +839,7 @@ namespace BuffConfig {
     public const int BuffTriggerProbabilityFieldNumber = 8;
     private int buffTriggerProbability_;
     /// <summary>
-    ///buff´¥·¢¼¸ÂÊ%(0,1001]
+    ///buffè§¦å‘å‡ ç‡%(0,1001]
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -867,7 +867,7 @@ namespace BuffConfig {
     public const int BuffTriggerConditionFieldNumber = 9;
     private global::BuffConfig.EBuffTriggerCondition buffTriggerCondition_;
     /// <summary>
-    ///buff´¥·¢Ìõ¼ş
+    ///buffè§¦å‘æ¡ä»¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -897,7 +897,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForMessage(82, global::SkillnewConfig.OutputItem.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.OutputItem> buffOutputs_ = new pbc::RepeatedField<global::SkillnewConfig.OutputItem>();
     /// <summary>
-    ///buffÊä³ö
+    ///buffè¾“å‡º
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -911,7 +911,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForEnum(90, x => (int) x, x => (global::SkillnewConfig.EEntityGameEvent) x);
     private readonly pbc::RepeatedField<global::SkillnewConfig.EEntityGameEvent> buffEndEvents_ = new pbc::RepeatedField<global::SkillnewConfig.EEntityGameEvent>();
     /// <summary>
-    ///buff½áÊøÊÂ¼ş
+    ///buffç»“æŸäº‹ä»¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -925,7 +925,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForMessage(98, global::BuffConfig.over_type_data.Parser);
     private readonly pbc::RepeatedField<global::BuffConfig.over_type_data> buffEndTypes_ = new pbc::RepeatedField<global::BuffConfig.over_type_data>();
     /// <summary>
-    ///buff½áÊø·½Ê½(ÖÁÉÙÒ»¸ö)
+    ///buffç»“æŸæ–¹å¼(è‡³å°‘ä¸€ä¸ª)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -939,7 +939,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForUInt32(106);
     private readonly pbc::RepeatedField<uint> buffStartEffects_ = new pbc::RepeatedField<uint>();
     /// <summary>
-    ///buff¿ªÊ¼ÌØĞ§
+    ///buffå¼€å§‹ç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -953,7 +953,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForUInt32(114);
     private readonly pbc::RepeatedField<uint> buffLoopEffects_ = new pbc::RepeatedField<uint>();
     /// <summary>
-    ///buffÑ­»·ÌØĞ§
+    ///buffå¾ªç¯ç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -967,7 +967,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForUInt32(122);
     private readonly pbc::RepeatedField<uint> buffEndEffects_ = new pbc::RepeatedField<uint>();
     /// <summary>
-    ///buff½áÊøÌØĞ§
+    ///buffç»“æŸç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -981,7 +981,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForUInt32(130);
     private readonly pbc::RepeatedField<uint> bufflntervalEffects_ = new pbc::RepeatedField<uint>();
     /// <summary>
-    ///buff¼ä¸ôÌØĞ§
+    ///buffé—´éš”ç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -993,7 +993,7 @@ namespace BuffConfig {
     public const int BuffRepeatAddTypeFieldNumber = 17;
     private global::BuffConfig.ERepeatBuffAddType buffRepeatAddType_;
     /// <summary>
-    ///buffµş¼ÓÀàĞÍ
+    ///buffå åŠ ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1021,7 +1021,7 @@ namespace BuffConfig {
     public const int RepeatBuffTypeFieldNumber = 18;
     private global::BuffConfig.ERepeatBuffType repeatBuffType_;
     /// <summary>
-    ///Buffµş¼ÓÅĞ¶¨
+    ///Buffå åŠ åˆ¤å®š
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1051,7 +1051,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForUInt32(154);
     private readonly pbc::RepeatedField<uint> transModel_ = new pbc::RepeatedField<uint>();
     /// <summary>
-    ///buff¿É±äÄ£ĞÍ
+    ///buffå¯å˜æ¨¡å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1063,7 +1063,7 @@ namespace BuffConfig {
     public const int ScriptNameFieldNumber = 20;
     private string scriptName_;
     /// <summary>
-    ///buffÌØÊâ½Å±¾
+    ///buffç‰¹æ®Šè„šæœ¬
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1092,7 +1092,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForInt32(170);
     private readonly pbc::RepeatedField<int> scriptintParams_ = new pbc::RepeatedField<int>();
     /// <summary>
-    ///buffÌØÊâ½Å±¾²ÎÊıintĞÍ
+    ///buffç‰¹æ®Šè„šæœ¬å‚æ•°intå‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1106,7 +1106,7 @@ namespace BuffConfig {
         = pb::FieldCodec.ForString(178);
     private readonly pbc::RepeatedField<string> scriptStrParams_ = new pbc::RepeatedField<string>();
     /// <summary>
-    ///buffÌØÊâ½Å±¾²ÎÊıstringĞÍ
+    ///buffç‰¹æ®Šè„šæœ¬å‚æ•°stringå‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1118,7 +1118,7 @@ namespace BuffConfig {
     public const int CanBeClearFieldNumber = 23;
     private bool canBeClear_;
     /// <summary>
-    ///buffÊÇ·ñ¿É±»¾»»¯
+    ///buffæ˜¯å¦å¯è¢«å‡€åŒ–
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1146,7 +1146,7 @@ namespace BuffConfig {
     public const int LsControlFieldNumber = 24;
     private bool lsControl_;
     /// <summary>
-    ///ÊÇ·ñ¿ØÖÆbuff
+    ///æ˜¯å¦æ§åˆ¶buff
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1174,7 +1174,7 @@ namespace BuffConfig {
     public const int LconFieldNumber = 25;
     private string lcon_;
     /// <summary>
-    ///buffµÄlcon£¬Èô²»ÏÔÊ¾£¬Ôò²»Ìî
+    ///buffçš„lconï¼Œè‹¥ä¸æ˜¾ç¤ºï¼Œåˆ™ä¸å¡«
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1201,7 +1201,7 @@ namespace BuffConfig {
     public const int ConditionParam1FieldNumber = 26;
     private int conditionParam1_;
     /// <summary>
-    ///Ìõ¼ş²ÎÊı1
+    ///æ¡ä»¶å‚æ•°1
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1229,7 +1229,7 @@ namespace BuffConfig {
     public const int ConditionParam2FieldNumber = 27;
     private int conditionParam2_;
     /// <summary>
-    ///Ìõ¼ş²ÎÊı2
+    ///æ¡ä»¶å‚æ•°2
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1257,7 +1257,7 @@ namespace BuffConfig {
     public const int ConditionParam3FieldNumber = 28;
     private string conditionParam3_;
     /// <summary>
-    ///¶à¸öÌõ¼ş²ÎÊı
+    ///å¤šä¸ªæ¡ä»¶å‚æ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1284,7 +1284,7 @@ namespace BuffConfig {
     public const int AdditiveNumFieldNumber = 29;
     private int additiveNum_;
     /// <summary>
-    ///µş¼Ó¸öÊı
+    ///å åŠ ä¸ªæ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1312,7 +1312,7 @@ namespace BuffConfig {
     public const int BuffNamelDFieldNumber = 30;
     private int buffNamelD_;
     /// <summary>
-    ///BuffÃû³ÆID(¶ÔÓ¦lanquage±í)
+    ///Buffåç§°ID(å¯¹åº”lanquageè¡¨)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1340,7 +1340,7 @@ namespace BuffConfig {
     public const int DescribelDFieldNumber = 31;
     private int describelD_;
     /// <summary>
-    ///BuffÃèÊöID(¶ÔÓ¦language±í)
+    ///Buffæè¿°ID(å¯¹åº”languageè¡¨)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1368,7 +1368,7 @@ namespace BuffConfig {
     public const int IsShowFieldNumber = 32;
     private bool isShow_;
     /// <summary>
-    ///ÊÇ·ñÏÔÊ¾±íÏÖºÍicon
+    ///æ˜¯å¦æ˜¾ç¤ºè¡¨ç°å’Œicon
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1396,7 +1396,7 @@ namespace BuffConfig {
     public const int IsDebuffFieldNumber = 33;
     private bool isDebuff_;
     /// <summary>
-    ///ÊÇ·ñDebuff
+    ///æ˜¯å¦Debuff
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2308,7 +2308,7 @@ namespace BuffConfig {
     public const int EAttriFieldNumber = 1;
     private global::SkillnewConfig.EAttri eAttri_;
     /// <summary>
-    ///ÊôĞÔÀàĞÍ
+    ///å±æ€§ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2336,7 +2336,7 @@ namespace BuffConfig {
     public const int AttrValueFieldNumber = 2;
     private int attrValue_;
     /// <summary>
-    ///ÊôĞÔÖµ(ÓĞÉÏÏŞ)
+    ///å±æ€§å€¼(æœ‰ä¸Šé™)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2364,7 +2364,7 @@ namespace BuffConfig {
     public const int AttriCalFormulaFieldNumber = 3;
     private global::BuffConfig.EAttriEffectFormual attriCalFormula_;
     /// <summary>
-    ///ÊôĞÔÖµ¼ÆËã¹«Ê½
+    ///å±æ€§å€¼è®¡ç®—å…¬å¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2392,7 +2392,7 @@ namespace BuffConfig {
     public const int NeedParamFieldNumber = 4;
     private bool needParam_;
     /// <summary>
-    ///ÊôĞÔ×ª»»(±íÊ¾°Ù·Ö±ÈÊäÈëÊôĞÔ×ª»»³ÉÊôĞÔ ÓĞÉÏÏŞ)
+    ///å±æ€§è½¬æ¢(è¡¨ç¤ºç™¾åˆ†æ¯”è¾“å…¥å±æ€§è½¬æ¢æˆå±æ€§ æœ‰ä¸Šé™)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2420,7 +2420,7 @@ namespace BuffConfig {
     public const int AttrTypeParamFieldNumber = 5;
     private global::SkillnewConfig.EAttri attrTypeParam_;
     /// <summary>
-    ///ÊäÈëÊôĞÔÀàĞÍ
+    ///è¾“å…¥å±æ€§ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2448,7 +2448,7 @@ namespace BuffConfig {
     public const int AttrValueParamFieldNumber = 6;
     private int attrValueParam_;
     /// <summary>
-    ///ÊôĞÔ²ÎÊı
+    ///å±æ€§å‚æ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2778,7 +2778,7 @@ namespace BuffConfig {
     public const int SkillAttrTypeFieldNumber = 1;
     private int skillAttrType_;
     /// <summary>
-    ///ÊôĞÔÀàĞÍ
+    ///å±æ€§ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2806,7 +2806,7 @@ namespace BuffConfig {
     public const int AttrValueFieldNumber = 2;
     private int attrValue_;
     /// <summary>
-    ///ÊôĞÔÖµ
+    ///å±æ€§å€¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2834,7 +2834,7 @@ namespace BuffConfig {
     public const int DetialParamFieldNumber = 3;
     private int detialParam_;
     /// <summary>
-    ///×÷ÎªÊôĞÔ²ÎÊı
+    ///ä½œä¸ºå±æ€§å‚æ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2862,7 +2862,7 @@ namespace BuffConfig {
     public const int SkillAttriCalFormulaFieldNumber = 4;
     private global::BuffConfig.EAttriEffectFormual skillAttriCalFormula_;
     /// <summary>
-    ///ÊôĞÔÖµ¼ÆËã¹«Ê½
+    ///å±æ€§å€¼è®¡ç®—å…¬å¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

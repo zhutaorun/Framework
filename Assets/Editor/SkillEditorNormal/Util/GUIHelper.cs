@@ -356,7 +356,7 @@ namespace GameEditor
         }
 
         
-        public static void GUI_RepeateField<T>(RepeatedField<T> data,string name,int space,Func<T,string,int,T> func= null)
+        public static void GUI_RepeatedField<T>(RepeatedField<T> data,string name,int space,Func<T,string,int,T> func= null)
         {
             if (data == null) return;
             if (GUI_Draw_Breviary(data, name + ":" + data.Count, space))
@@ -368,7 +368,8 @@ namespace GameEditor
                     T item = data[i];
                     EditorGUILayout.BeginHorizontal();
                     GUILayout.BeginVertical();
-                    if (type.IsValueType)
+                    //GUI_Draw 反射调用时 func 传的是 null，值类型(如 RepeatedField<int>)直接 func.Invoke 会抛空引用
+                    if (type.IsValueType && func != null)
                         data[i] = func.Invoke(item, i.ToString(), space);
                     else
                         data[i] = (T)GUI_Draw(type, item, i.ToString(), space);
@@ -407,7 +408,7 @@ namespace GameEditor
         /// <param name="data"></param>
         /// <param name="name"></param>
         /// <param name="space"></param>
-        public static void GUI_Dick<K,V>(Dictionary<K,V> data,string name,int space)
+        public static void GUI_Dict<K,V>(Dictionary<K,V> data,string name,int space)
         {
             if (data == null) return;
             if (GUI_Draw_Breviary(data, name + ":" + data.Count, space))
@@ -422,14 +423,19 @@ namespace GameEditor
                 foreach(var key in keyco)
                 {
                     des = key.ToString();
-                    if(valid && desTypes[0].IsEnum)
+                    //desTypes 可能为空(valid为true但未解析出类型时)，且泛型key需先转成枚举底层类型才能GetEnumName
+                    if(valid && desTypes.Count > 0 && desTypes[0].IsEnum)
                     {
-                        des = desTypes[0].GetEnumName(key);
-                        des = EditorHook.description.GetDescription(des,desTypes[0]);
+                        object enumKey = Convert.ChangeType(key, Enum.GetUnderlyingType(desTypes[0]));
+                        des = desTypes[0].GetEnumName(enumKey);
+                        if(des != null)
+                            des = EditorHook.description.GetDescription(des,desTypes[0]);
+                        else
+                            des = key.ToString();
                     }
 
                     V value = (V)GUI_Draw(type,data[key],des,space);
-                    if(type.IsValueType&& !value.Equals(data[key]))
+                    if(type.IsValueType && value != null && !value.Equals(data[key]))
                     {
                         data[key] = value;
                         break;

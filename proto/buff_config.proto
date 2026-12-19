@@ -4,123 +4,123 @@ package buff_config;
 import "skillnew_config.proto";
 
 
-//(Buff)ÄÜ´¥·¢Ìõ¼ş
+//(Buff)èƒ½è§¦å‘æ¡ä»¶
 enum EBuffTriggerCondition
 {
     EBuffTriggerCondition_None = 0;
-    EBuffTriggerCondition_NotlnBattleState = 1;//ÍÑÕ½×´Ì¬
-    EBuffTriggerCondition_InBattleState = 2;//·ÇÍÑÕ½×´Ì¬
-    EBuffTriggerCondition_DirKeyDown =3;//·½Ïò¼ü°´ÏÂ
-    EBuffTriggerCondition_ReleaseSkill =4;//ÊÍ·Å¼¼ÄÜÊ±
-    EBuffTriggerCondition_BeAttack = 5;//±»¹¥»÷Ê±
-    EBuffTriggerCondition_SkillCombo =6;//¼¼ÄÜÁ¬»÷´ÎÊı´ïµ½¶àÉÙ
-    EBuffTriggerCondition_BuffAdditiveNum =7;//buffµş¼Ó´ïµ½¶àÉÙ
-    EBuffTriggerCondition_BuffStart = 8;//Ö¸¶¨buff¿ªÊ¼(¸ÄÊ±¼ä)
-    EBuffTriggerCondition_BeAttackAngle =9;//±»»÷½Ç¶È
-    EBuffTriggerCondition_EnterBuffState = 10;//buff×´Ì¬¼ì²â
-    EBuffTriggerCondition_AttrMoreCheck = 11;//¼ì²âµ±Ç°¸ßÓÚÄ³ÊôĞÔ°Ù·Ö±È
-    EBuffTriggerCondition_AttrLessCheck =12;//¼ì²âµ±Ç°µÍÓÚÄ³ÊôĞÔ°Ù·Ö±È
-    EBuffTriggerCondition_Attacking = 13;//¹¥»÷Ê±
-    EBuffTriggerCondition_MoveForwardDirectCheck = 14;//ÏòÇ°ÒÆ¶¯Ê±
-    EBuffTriggerCondition_SkillForwardDir = 15;//¼¼ÄÜÏòÇ°ÒÆ¶¯
+    EBuffTriggerCondition_NotlnBattleState = 1;//è„±æˆ˜çŠ¶æ€
+    EBuffTriggerCondition_InBattleState = 2;//éè„±æˆ˜çŠ¶æ€
+    EBuffTriggerCondition_DirKeyDown =3;//æ–¹å‘é”®æŒ‰ä¸‹
+    EBuffTriggerCondition_ReleaseSkill =4;//é‡Šæ”¾æŠ€èƒ½æ—¶
+    EBuffTriggerCondition_BeAttack = 5;//è¢«æ”»å‡»æ—¶
+    EBuffTriggerCondition_SkillCombo =6;//æŠ€èƒ½è¿å‡»æ¬¡æ•°è¾¾åˆ°å¤šå°‘
+    EBuffTriggerCondition_BuffAdditiveNum =7;//buffå åŠ è¾¾åˆ°å¤šå°‘
+    EBuffTriggerCondition_BuffStart = 8;//æŒ‡å®šbuffå¼€å§‹(æ”¹æ—¶é—´)
+    EBuffTriggerCondition_BeAttackAngle =9;//è¢«å‡»è§’åº¦
+    EBuffTriggerCondition_EnterBuffState = 10;//buffçŠ¶æ€æ£€æµ‹
+    EBuffTriggerCondition_AttrMoreCheck = 11;//æ£€æµ‹å½“å‰é«˜äºæŸå±æ€§ç™¾åˆ†æ¯”
+    EBuffTriggerCondition_AttrLessCheck =12;//æ£€æµ‹å½“å‰ä½äºæŸå±æ€§ç™¾åˆ†æ¯”
+    EBuffTriggerCondition_Attacking = 13;//æ”»å‡»æ—¶
+    EBuffTriggerCondition_MoveForwardDirectCheck = 14;//å‘å‰ç§»åŠ¨æ—¶
+    EBuffTriggerCondition_SkillForwardDir = 15;//æŠ€èƒ½å‘å‰ç§»åŠ¨
 }
 enum ERepeatBuffAddType
 {
-    ERepeatBuffAddType_lgnore = 0;//²»¿Éµş¼Ó(ºöÂÔĞÂµÄ)
-    ERepeatBuffAddType_Add =1;//¿ÉÂü¼Ó(Ö»°´idÅĞ¶Ï)
-    ERepeatBuffAddType_AddTime = 2;//²»¿Éµş¼Ó(ÀÛ¼ÓĞÂµÄbuffÊ±¼ä)
-    ERepeatBuffAddType_FreshTime = 3;//²»¿É¼Ó(Ë¢ĞÂbuffÊ±¼ä)
-    ERepeatBuffAddType_Replace =4;//²»¿É¼Ó(Ìæ»»³ÉĞÂµÄ)
+    ERepeatBuffAddType_lgnore = 0;//ä¸å¯å åŠ (å¿½ç•¥æ–°çš„)
+    ERepeatBuffAddType_Add =1;//å¯æ›¼åŠ (åªæŒ‰idåˆ¤æ–­)
+    ERepeatBuffAddType_AddTime = 2;//ä¸å¯å åŠ (ç´¯åŠ æ–°çš„buffæ—¶é—´)
+    ERepeatBuffAddType_FreshTime = 3;//ä¸å¯åŠ (åˆ·æ–°buffæ—¶é—´)
+    ERepeatBuffAddType_Replace =4;//ä¸å¯åŠ (æ›¿æ¢æˆæ–°çš„)
 }
 enum ERepeatBuffType
 {
-    ERepeatBuff_BuffType = 0;//°´ÀàĞÍÅĞ¶Ï
-    ERepeatBuff_Buffld = 1;//°´buffidÅĞ¶Ï
+    ERepeatBuff_BuffType = 0;//æŒ‰ç±»å‹åˆ¤æ–­
+    ERepeatBuff_Buffld = 1;//æŒ‰buffidåˆ¤æ–­
 }
 
 message over_type_data
 {
-    optional skillnew_config.EOverType OverType = 1;//½áÊø·½Ê½
-    optional skillnew_config.EAttri AttrType = 2;//ÊôĞÔÀàĞÍ
-    optional int32 AttrValue = 3;//ÊôĞÔ²ÎÊı
+    optional skillnew_config.EOverType OverType = 1;//ç»“æŸæ–¹å¼
+    optional skillnew_config.EAttri AttrType = 2;//å±æ€§ç±»å‹
+    optional int32 AttrValue = 3;//å±æ€§å‚æ•°
 }
 message buff_data
 {
     optional uint32 Id = 1;
-    optional string BuffName = 2;    //buffÃû
-    optional int32 BuffTime = 3;//buffÊ±¼äms
-    optional EBuffType BuffType = 4;//buffÀàĞÍ
-    optional outputattr_data outputattr = 5;//Êä³öÊôĞÔ
-    optional buffskillattr_data outputskillAttr = 6;//Êä³ö¼¼ÄÜÊôĞÔ
-    optional int32 BuffRate = 7;//buff×÷ÓÃÆµÂÊ(ºÁÃë1´Î)
-    optional int32 BuffTriggerProbability = 8;//buff´¥·¢¼¸ÂÊ%(0,1001]
-    optional EBuffTriggerCondition BuffTriggerCondition =9; //buff´¥·¢Ìõ¼ş
-    repeated skillnew_config.OutputItem BuffOutputs = 10;//buffÊä³ö
-    repeated skillnew_config.EEntityGameEvent BuffEndEvents = 11;//buff½áÊøÊÂ¼ş
-    repeated over_type_data BuffEndTypes = 12;//buff½áÊø·½Ê½(ÖÁÉÙÒ»¸ö)
-    repeated uint32 BuffStartEffects = 13;//buff¿ªÊ¼ÌØĞ§
-    repeated uint32 BuffLoopEffects = 14;//buffÑ­»·ÌØĞ§
-    repeated uint32 BuffEndEffects = 15;//buff½áÊøÌØĞ§
-    repeated uint32 BufflntervalEffects = 16;//buff¼ä¸ôÌØĞ§
-    optional ERepeatBuffAddType BuffRepeatAddType = 17;//buffµş¼ÓÀàĞÍ
-    optional ERepeatBuffType RepeatBuffType = 18;//Buffµş¼ÓÅĞ¶¨
-    repeated uint32 TransModel = 19;//buff¿É±äÄ£ĞÍ
-    optional string ScriptName = 20;//buffÌØÊâ½Å±¾
-    repeated int32 ScriptintParams = 21;//buffÌØÊâ½Å±¾²ÎÊıintĞÍ
-    repeated string ScriptStrParams = 22;//buffÌØÊâ½Å±¾²ÎÊıstringĞÍ
-    optional bool CanBeClear = 23;//buffÊÇ·ñ¿É±»¾»»¯
-    optional bool lsControl = 24;//ÊÇ·ñ¿ØÖÆbuff
-    optional string lcon = 25;//buffµÄlcon£¬Èô²»ÏÔÊ¾£¬Ôò²»Ìî
-    optional int32 ConditionParam1 = 26;//Ìõ¼ş²ÎÊı1
-    optional int32 ConditionParam2 = 27;//Ìõ¼ş²ÎÊı2
-    optional string ConditionParam3 =28;//¶à¸öÌõ¼ş²ÎÊı
-    optional int32 AdditiveNum = 29;//µş¼Ó¸öÊı
-    optional int32 BuffNamelD = 30;//BuffÃû³ÆID(¶ÔÓ¦lanquage±í)
-    optional int32 DescribelD = 31;//BuffÃèÊöID(¶ÔÓ¦language±í)
-    optional bool IsShow = 32;//ÊÇ·ñÏÔÊ¾±íÏÖºÍicon
-    optional bool IsDebuff = 33;//ÊÇ·ñDebuff
+    optional string BuffName = 2;    //buffå
+    optional int32 BuffTime = 3;//buffæ—¶é—´ms
+    optional EBuffType BuffType = 4;//buffç±»å‹
+    optional outputattr_data outputattr = 5;//è¾“å‡ºå±æ€§
+    optional buffskillattr_data outputskillAttr = 6;//è¾“å‡ºæŠ€èƒ½å±æ€§
+    optional int32 BuffRate = 7;//buffä½œç”¨é¢‘ç‡(æ¯«ç§’1æ¬¡)
+    optional int32 BuffTriggerProbability = 8;//buffè§¦å‘å‡ ç‡%(0,1001]
+    optional EBuffTriggerCondition BuffTriggerCondition =9; //buffè§¦å‘æ¡ä»¶
+    repeated skillnew_config.OutputItem BuffOutputs = 10;//buffè¾“å‡º
+    repeated skillnew_config.EEntityGameEvent BuffEndEvents = 11;//buffç»“æŸäº‹ä»¶
+    repeated over_type_data BuffEndTypes = 12;//buffç»“æŸæ–¹å¼(è‡³å°‘ä¸€ä¸ª)
+    repeated uint32 BuffStartEffects = 13;//buffå¼€å§‹ç‰¹æ•ˆ
+    repeated uint32 BuffLoopEffects = 14;//buffå¾ªç¯ç‰¹æ•ˆ
+    repeated uint32 BuffEndEffects = 15;//buffç»“æŸç‰¹æ•ˆ
+    repeated uint32 BufflntervalEffects = 16;//buffé—´éš”ç‰¹æ•ˆ
+    optional ERepeatBuffAddType BuffRepeatAddType = 17;//buffå åŠ ç±»å‹
+    optional ERepeatBuffType RepeatBuffType = 18;//Buffå åŠ åˆ¤å®š
+    repeated uint32 TransModel = 19;//buffå¯å˜æ¨¡å‹
+    optional string ScriptName = 20;//buffç‰¹æ®Šè„šæœ¬
+    repeated int32 ScriptintParams = 21;//buffç‰¹æ®Šè„šæœ¬å‚æ•°intå‹
+    repeated string ScriptStrParams = 22;//buffç‰¹æ®Šè„šæœ¬å‚æ•°stringå‹
+    optional bool CanBeClear = 23;//buffæ˜¯å¦å¯è¢«å‡€åŒ–
+    optional bool lsControl = 24;//æ˜¯å¦æ§åˆ¶buff
+    optional string lcon = 25;//buffçš„lconï¼Œè‹¥ä¸æ˜¾ç¤ºï¼Œåˆ™ä¸å¡«
+    optional int32 ConditionParam1 = 26;//æ¡ä»¶å‚æ•°1
+    optional int32 ConditionParam2 = 27;//æ¡ä»¶å‚æ•°2
+    optional string ConditionParam3 =28;//å¤šä¸ªæ¡ä»¶å‚æ•°
+    optional int32 AdditiveNum = 29;//å åŠ ä¸ªæ•°
+    optional int32 BuffNamelD = 30;//Buffåç§°ID(å¯¹åº”lanquageè¡¨)
+    optional int32 DescribelD = 31;//Buffæè¿°ID(å¯¹åº”languageè¡¨)
+    optional bool IsShow = 32;//æ˜¯å¦æ˜¾ç¤ºè¡¨ç°å’Œicon
+    optional bool IsDebuff = 33;//æ˜¯å¦Debuff
 }
 
 enum EBuffType
 {
     _BEGIN = 0;
-    shield = 1;//»¤¶Ü
-    taunt = 2;//³°·í
-    slowdown = 3;//½µËÙ
-    silent = 4;//³ÁÄ¬
-    vertigo = 5;//Ñ£ÔÎ
+    shield = 1;//æŠ¤ç›¾
+    taunt = 2;//å˜²è®½
+    slowdown = 3;//é™é€Ÿ
+    silent = 4;//æ²‰é»˜
+    vertigo = 5;//çœ©æ™•
 }
 
 enum EuffTriggerCondition
 {
     EuffTriggerCondition_None = 0;
-    EuffTriggerCondition_NotInBattleState = 1;//ÍÑÕ½×´Ì¬
-    EuffTriggerCondition_InBattleState = 2;//·ÇÍÑÕ½×´Ì¬
+    EuffTriggerCondition_NotInBattleState = 1;//è„±æˆ˜çŠ¶æ€
+    EuffTriggerCondition_InBattleState = 2;//éè„±æˆ˜çŠ¶æ€
 }
 
 message outputattr_data
 {
-    optional skillnew_config.EAttri EAttri = 1;    //ÊôĞÔÀàĞÍ
-    optional int32 AttrValue = 2;   //ÊôĞÔÖµ(ÓĞÉÏÏŞ)
-    optional EAttriEffectFormual AttriCalFormula = 3; //ÊôĞÔÖµ¼ÆËã¹«Ê½
-    optional bool NeedParam = 4; //ÊôĞÔ×ª»»(±íÊ¾°Ù·Ö±ÈÊäÈëÊôĞÔ×ª»»³ÉÊôĞÔ ÓĞÉÏÏŞ)
-    optional skillnew_config.EAttri AttrTypeParam = 5; //ÊäÈëÊôĞÔÀàĞÍ
-    optional int32 AttrValueParam = 6;//ÊôĞÔ²ÎÊı
+    optional skillnew_config.EAttri EAttri = 1;    //å±æ€§ç±»å‹
+    optional int32 AttrValue = 2;   //å±æ€§å€¼(æœ‰ä¸Šé™)
+    optional EAttriEffectFormual AttriCalFormula = 3; //å±æ€§å€¼è®¡ç®—å…¬å¼
+    optional bool NeedParam = 4; //å±æ€§è½¬æ¢(è¡¨ç¤ºç™¾åˆ†æ¯”è¾“å…¥å±æ€§è½¬æ¢æˆå±æ€§ æœ‰ä¸Šé™)
+    optional skillnew_config.EAttri AttrTypeParam = 5; //è¾“å…¥å±æ€§ç±»å‹
+    optional int32 AttrValueParam = 6;//å±æ€§å‚æ•°
 }
 
 enum EAttriEffectFormual
 {
-    EAttriEffectFormual_Add = 0;//¼Ó
-    EAttriEffectFormual_MulAdd = 1;//¼Ó³Ë°Ù·Ö±È
-    EAttriEffectFormual_AdditiveMulAdd = 2;//µş³Ë
+    EAttriEffectFormual_Add = 0;//åŠ 
+    EAttriEffectFormual_MulAdd = 1;//åŠ ä¹˜ç™¾åˆ†æ¯”
+    EAttriEffectFormual_AdditiveMulAdd = 2;//å ä¹˜
 }
 
 message buffskillattr_data
 {
-    optional int32 skillAttrType = 1;//ÊôĞÔÀàĞÍ
-    optional int32 AttrValue = 2;//ÊôĞÔÖµ
-    optional int32 DetialParam = 3;//×÷ÎªÊôĞÔ²ÎÊı
-    optional EAttriEffectFormual SkillAttriCalFormula = 4;//ÊôĞÔÖµ¼ÆËã¹«Ê½
+    optional int32 skillAttrType = 1;//å±æ€§ç±»å‹
+    optional int32 AttrValue = 2;//å±æ€§å€¼
+    optional int32 DetialParam = 3;//ä½œä¸ºå±æ€§å‚æ•°
+    optional EAttriEffectFormual SkillAttriCalFormula = 4;//å±æ€§å€¼è®¡ç®—å…¬å¼
 }
 
 message container

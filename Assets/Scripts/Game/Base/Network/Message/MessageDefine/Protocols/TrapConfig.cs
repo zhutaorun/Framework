@@ -75,26 +75,26 @@ namespace TrapConfig {
   public enum EShapType {
     [pbr::OriginalName("EShapType_None")] None = 0,
     /// <summary>
-    ///Ô²ĞÎ
+    ///åœ†å½¢
     /// </summary>
     [pbr::OriginalName("EShapType_Circle")] Circle = 1,
     /// <summary>
-    ///È«µØÍ¼
+    ///å…¨åœ°å›¾
     /// </summary>
     [pbr::OriginalName("EShapType_Map")] Map = 2,
   }
 
   public enum ECenterPosType {
     /// <summary>
-    ///ÉèÖÃµÄ×ø±ê
+    ///è®¾ç½®çš„åæ ‡
     /// </summary>
     [pbr::OriginalName("ECenterPosType_SetPos")] SetPos = 0,
     /// <summary>
-    ///Íæ¼ÒÑ¡ÔñµÄ×ø±ê
+    ///ç©å®¶é€‰æ‹©çš„åæ ‡
     /// </summary>
     [pbr::OriginalName("ECenterPosType_SkillCmd_Pos")] SkillCmdPos = 1,
     /// <summary>
-    ///´¥·¢µÄ×ø±ê
+    ///è§¦å‘çš„åæ ‡
     /// </summary>
     [pbr::OriginalName("ECenterPosType_TriggerPos")] TriggerPos = 2,
   }
@@ -104,7 +104,7 @@ namespace TrapConfig {
     /// </summary>
     [pbr::OriginalName("ETrapTriggerType_None")] None = 0,
     /// <summary>
-    ///·¶Î§ÄÚÓĞÄ¿±ê
+    ///èŒƒå›´å†…æœ‰ç›®æ ‡
     /// </summary>
     [pbr::OriginalName("ETrapTriggerType_TargetInRange")] TargetInRange = 1,
   }
@@ -164,7 +164,7 @@ namespace TrapConfig {
     public const int ShapeFieldNumber = 1;
     private global::TrapConfig.EShapType shape_;
     /// <summary>
-    ///ĞÎ×´
+    ///å½¢çŠ¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -192,7 +192,7 @@ namespace TrapConfig {
     public const int RangeFieldNumber = 2;
     private int range_;
     /// <summary>
-    ///Ô²°ë¾¶
+    ///åœ†åŠå¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -220,7 +220,7 @@ namespace TrapConfig {
     public const int SpaceFieldNumber = 3;
     private int space_;
     /// <summary>
-    ///¼ä¸ô
+    ///é—´éš”
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -532,7 +532,7 @@ namespace TrapConfig {
     public const int NameFieldNumber = 3;
     private string name_;
     /// <summary>
-    ///Ãû×Ö
+    ///åå­—
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -561,7 +561,7 @@ namespace TrapConfig {
         = pb::FieldCodec.ForMessage(34, global::SkillnewConfig.OutputItem.Parser);
     private readonly pbc::RepeatedField<global::SkillnewConfig.OutputItem> trapOutputs_ = new pbc::RepeatedField<global::SkillnewConfig.OutputItem>();
     /// <summary>
-    ///Êä³ö
+    ///è¾“å‡º
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -573,7 +573,7 @@ namespace TrapConfig {
     public const int SuperAttackFieldNumber = 5;
     private int superAttack_;
     /// <summary>
-    ///³¬¼¶¿ø¼×Öµ
+    ///è¶…çº§ç›”ç”²å€¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -601,7 +601,7 @@ namespace TrapConfig {
     public const int DelaySetTimeFieldNumber = 6;
     private int delaySetTime_;
     /// <summary>
-    ///¹Ì¶¨Ê±¼äµã´¥·¢
+    ///å›ºå®šæ—¶é—´ç‚¹è§¦å‘
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -629,7 +629,7 @@ namespace TrapConfig {
     public const int TrapLifeFieldNumber = 7;
     private int trapLife_;
     /// <summary>
-    ///Ê±³¤
+    ///æ—¶é•¿
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -657,7 +657,7 @@ namespace TrapConfig {
     public const int TrapRateFieldNumber = 8;
     private int trapRate_;
     /// <summary>
-    ///´¥·¢¼¸ÂÊ
+    ///è§¦å‘å‡ ç‡
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -685,7 +685,7 @@ namespace TrapConfig {
     public const int TrapStartEffectFieldNumber = 9;
     private uint trapStartEffect_;
     /// <summary>
-    ///³õÊ¼ÌØĞ§
+    ///åˆå§‹ç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -713,7 +713,7 @@ namespace TrapConfig {
     public const int TrapLoopEffectFieldNumber = 10;
     private uint trapLoopEffect_;
     /// <summary>
-    ///Ñ­»·ÌØĞ§
+    ///å¾ªç¯ç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -741,7 +741,7 @@ namespace TrapConfig {
     public const int TrapEndEffectFieldNumber = 11;
     private uint trapEndEffect_;
     /// <summary>
-    ///½áÊøÌØĞ§
+    ///ç»“æŸç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -769,7 +769,7 @@ namespace TrapConfig {
     public const int TrapIntervalEffectFieldNumber = 12;
     private uint trapIntervalEffect_;
     /// <summary>
-    ///´¥·¢Ê±ÏÔÊ¾ÌØĞ§
+    ///è§¦å‘æ—¶æ˜¾ç¤ºç‰¹æ•ˆ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -797,7 +797,7 @@ namespace TrapConfig {
     public const int FollowOriginEntityFieldNumber = 13;
     private bool followOriginEntity_;
     /// <summary>
-    ///¸úËæÀ´Ô´ÕßÒÆ¶¯
+    ///è·Ÿéšæ¥æºè€…ç§»åŠ¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -827,7 +827,7 @@ namespace TrapConfig {
         = pb::FieldCodec.ForEnum(114, x => (int) x, x => (global::SkillnewConfig.EEntityGameEvent) x);
     private readonly pbc::RepeatedField<global::SkillnewConfig.EEntityGameEvent> trapEndEvents_ = new pbc::RepeatedField<global::SkillnewConfig.EEntityGameEvent>();
     /// <summary>
-    ///½áÊø´¥·¢µÄÊÂ¼şÀàĞÍÁĞ±í
+    ///ç»“æŸè§¦å‘çš„äº‹ä»¶ç±»å‹åˆ—è¡¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -841,7 +841,7 @@ namespace TrapConfig {
         = pb::FieldCodec.ForEnum(122, x => (int) x, x => (global::SkillnewConfig.EOverType) x);
     private readonly pbc::RepeatedField<global::SkillnewConfig.EOverType> trapEndTypes_ = new pbc::RepeatedField<global::SkillnewConfig.EOverType>();
     /// <summary>
-    ///½áÊøÀàĞÍ
+    ///ç»“æŸç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -853,7 +853,7 @@ namespace TrapConfig {
     public const int TrapBeTriggerConditionFieldNumber = 16;
     private global::TrapConfig.ETrapTriggerType trapBeTriggerCondition_;
     /// <summary>
-    ///´¥·¢µ÷½Ú
+    ///è§¦å‘è°ƒèŠ‚
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -906,7 +906,7 @@ namespace TrapConfig {
     public const int RandomRangeFieldNumber = 18;
     private global::TrapConfig.trap_random_data randomRange_;
     /// <summary>
-    ///Ëæ»ú·¶Î§
+    ///éšæœºèŒƒå›´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

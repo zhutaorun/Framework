@@ -6,9 +6,9 @@ import "resource_config.proto";
 enum UnitType
 {
     UnitType_BEGIN = 0;
-    Pc= 1;//Íæ¼Ò
+    Pc= 1;//ç©å®¶
     Npc = 2;//NPC
-    Monster = 3;//ÆÕÍ¨¹Ö
+    Monster = 3;//æ™®é€šæ€ª
 }
 
 message avatar_sub
@@ -20,11 +20,11 @@ message avatar_sub
 enum JobType
 {
     JobType_BEGIN = 0;
-    Warrior = 1;//Õ½Ê¿
-    Archer = 2;//¹­¼ıÊÖ
-    Sorceress = 3;//Ä§·¨Ê¦
-    Cleric = 4;//ÄÁÊ¦
-    Academic = 5;//Ñ§Õß
+    Warrior = 1;//æˆ˜å£«
+    Archer = 2;//å¼“ç®­æ‰‹
+    Sorceress = 3;//é­”æ³•å¸ˆ
+    Cleric = 4;//ç‰§å¸ˆ
+    Academic = 5;//å­¦è€…
     All = 6;
 }
 
@@ -33,12 +33,12 @@ message unit_data
     optional int32 Id = 1;
     optional string name = 2;
     optional UnitType UnitType = 3;
-    optional JobType job = 4;//Ö°Òµ
-    optional string modelPath = 5;//Â·¾¶
-    repeated int32 skills = 6;//¼¼ÄÜÁĞ±í
-    optional string AnimationPath = 7;//¶¯»­Â·¾¶
-    repeated avatar_sub default_avatar = 8;//Ä¬ÈÏµÄÍâÏÔ
-    optional float scale = 9;//´óĞ¡
+    optional JobType job = 4;//èŒä¸š
+    optional string modelPath = 5;//è·¯å¾„
+    repeated int32 skills = 6;//æŠ€èƒ½åˆ—è¡¨
+    optional string AnimationPath = 7;//åŠ¨ç”»è·¯å¾„
+    repeated avatar_sub default_avatar = 8;//é»˜è®¤çš„å¤–æ˜¾
+    optional float scale = 9;//å¤§å°
 }
 
 message container

@@ -48,23 +48,23 @@ namespace ShakeConfig {
   }
   #region Enums
   /// <summary>
-  ///Õğ¶¯·½Ïò
+  ///éœ‡åŠ¨æ–¹å‘
   /// </summary>
   public enum eShakeDir {
     /// <summary>
-    ///ËùÓĞ·½Ïò
+    ///æ‰€æœ‰æ–¹å‘
     /// </summary>
     [pbr::OriginalName("all")] All = 0,
     /// <summary>
-    ///×óÓÒ
+    ///å·¦å³
     /// </summary>
     [pbr::OriginalName("right2left")] Right2Left = 1,
     /// <summary>
-    ///Ç°ºó
+    ///å‰å
     /// </summary>
     [pbr::OriginalName("forward2back")] Forward2Back = 2,
     /// <summary>
-    ///ÉÏÏÂ
+    ///ä¸Šä¸‹
     /// </summary>
     [pbr::OriginalName("up2down")] Up2Down = 3,
   }
@@ -73,7 +73,7 @@ namespace ShakeConfig {
 
   #region Messages
   /// <summary>
-  ///±³°üÎïÆ·ÅäÖÃ
+  ///èƒŒåŒ…ç‰©å“é…ç½®
   /// </summary>
   public sealed partial class shake_data : pb::IMessage<shake_data>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
@@ -154,7 +154,7 @@ namespace ShakeConfig {
     public const int AmplitudeFieldNumber = 2;
     private float amplitude_;
     /// <summary>
-    ///Õñ·ù/Ã×
+    ///æŒ¯å¹…/ç±³
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -182,7 +182,7 @@ namespace ShakeConfig {
     public const int FrequencyFieldNumber = 3;
     private float frequency_;
     /// <summary>
-    ///ÆµÂÊ/ÃëÕğ¶¯´ÎÊı
+    ///é¢‘ç‡/ç§’éœ‡åŠ¨æ¬¡æ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -210,7 +210,7 @@ namespace ShakeConfig {
     public const int DurationFieldNumber = 4;
     private float duration_;
     /// <summary>
-    ///³ÖĞøÊ±¼ä/Ãë
+    ///æŒç»­æ—¶é—´/ç§’
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -238,7 +238,7 @@ namespace ShakeConfig {
     public const int EShakeDirFieldNumber = 5;
     private global::ShakeConfig.eShakeDir eShakeDir_;
     /// <summary>
-    ///Õğ¶¯·½Ïò
+    ///éœ‡åŠ¨æ–¹å‘
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

@@ -2,23 +2,23 @@ syntax="proto3";
 
 package shake_config;
 
-//Õğ¶¯·½Ïò
+//éœ‡åŠ¨æ–¹å‘
 enum eShakeDir
 {
-	all = 0;//ËùÓĞ·½Ïò
-	right2left = 1;//×óÓÒ
-	forward2back = 2;//Ç°ºó
-	up2down = 3;//ÉÏÏÂ
+	all = 0;//æ‰€æœ‰æ–¹å‘
+	right2left = 1;//å·¦å³
+	forward2back = 2;//å‰å
+	up2down = 3;//ä¸Šä¸‹
 }
 
-/*±³°üÎïÆ·ÅäÖÃ*/
+/*èƒŒåŒ…ç‰©å“é…ç½®*/
 message shake_data
 {
 	optional int32 meta_id = 1;
-	optional float amplitude = 2;//Õñ·ù/Ã×
-	optional float frequency = 3;//ÆµÂÊ/ÃëÕğ¶¯´ÎÊı
-	optional float duration = 4;//³ÖĞøÊ±¼ä/Ãë
-	optional eShakeDir eShakeDir = 5;//Õğ¶¯·½Ïò
+	optional float amplitude = 2;//æŒ¯å¹…/ç±³
+	optional float frequency = 3;//é¢‘ç‡/ç§’éœ‡åŠ¨æ¬¡æ•°
+	optional float duration = 4;//æŒç»­æ—¶é—´/ç§’
+	optional eShakeDir eShakeDir = 5;//éœ‡åŠ¨æ–¹å‘
 }
 message container
 {

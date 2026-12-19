@@ -6,53 +6,53 @@ import "skillnew_config.proto";
 enum EMoveRelayType
 {
     MoveRelayType_None = 0;
-    SkillCmd_Pos = 1;//Ê©·¨½ÇÉ«Ñ¡¶¨µÄ×ø±ê
-    SkillCmd_Dir = 2;//Ê©·¨½ÇÉ«Ñ¡¶¨µÄ·½Ïò
-    SkillCmd_Target =3;//Ê©·¨½ÇÉ«Ñ¡¶¨µÄÄ¿±ê
-    SkillCmd_Dir_Opp = 4;//Ê©·¨½ÇÉ«Ñ¡¶¨µÄ·½Ïò·´·½Ïò
+    SkillCmd_Pos = 1;//æ–½æ³•è§’è‰²é€‰å®šçš„åæ ‡
+    SkillCmd_Dir = 2;//æ–½æ³•è§’è‰²é€‰å®šçš„æ–¹å‘
+    SkillCmd_Target =3;//æ–½æ³•è§’è‰²é€‰å®šçš„ç›®æ ‡
+    SkillCmd_Dir_Opp = 4;//æ–½æ³•è§’è‰²é€‰å®šçš„æ–¹å‘åæ–¹å‘
 
-    TriggerPosOp = 5; //´¥·¢Ê±Î»ÖÃ·´·½Ïò
-    TriggerDir = 6;//´¥·¢Ê±·½Ïò
-    TriggerPos =7;//´¥·¢Ê±Î»ÖÃ
-    TriggerEntity = 8;//´¥·¢ÕßÎ»ÖÃ
-    TriggerDirOp = 9;//´¥·¢·½ÏòµÄ·´Ïò
+    TriggerPosOp = 5; //è§¦å‘æ—¶ä½ç½®åæ–¹å‘
+    TriggerDir = 6;//è§¦å‘æ—¶æ–¹å‘
+    TriggerPos =7;//è§¦å‘æ—¶ä½ç½®
+    TriggerEntity = 8;//è§¦å‘è€…ä½ç½®
+    TriggerDirOp = 9;//è§¦å‘æ–¹å‘çš„åå‘
 
-    TrapPos =10;//ÏİÚåÎ»ÖÃ
-    TrapPosOp =11;//ÓÃµ±Ç°µÄ²»¿ÆÑ§£¬ÏÈ×¢ÊÍµô
-    CurPos =12;//µ±Ç°×ø±ê
-    CurTriggerPos=13;//µ±Ç°´¥·¢ÕßÎ»ÖÃ
-    CurTriggerDir =14;//µ±Ç°´¥·¢Õß·½Ïò
+    TrapPos =10;//é™·é˜±ä½ç½®
+    TrapPosOp =11;//ç”¨å½“å‰çš„ä¸ç§‘å­¦ï¼Œå…ˆæ³¨é‡Šæ‰
+    CurPos =12;//å½“å‰åæ ‡
+    CurTriggerPos=13;//å½“å‰è§¦å‘è€…ä½ç½®
+    CurTriggerDir =14;//å½“å‰è§¦å‘è€…æ–¹å‘
 }
 
 enum EMoveSpeedChangeType
 {
-    Uniform = 0;//¹´ËÙµÄ
-    Accelerate =1; //¼ÓËÙµÄ
+    Uniform = 0;//å‹¾é€Ÿçš„
+    Accelerate =1; //åŠ é€Ÿçš„
 }
 enum EMoveCheckBlock
 {
     MoveCheckBlock_None = 0;
-    Always =1;//-Ö±¼ì²â×èµ²
-    OnlyDest = 2;//Ö»¼ì²âÖÕµãÊÇ·ñ×èµ²
+    Always =1;//-ç›´æ£€æµ‹é˜»æŒ¡
+    OnlyDest = 2;//åªæ£€æµ‹ç»ˆç‚¹æ˜¯å¦é˜»æŒ¡
 }
 
 message skillmove_data
 {
     optional uint32 ld = 1;
-    optional EMoveRelayType MoveRelayType = 2;//ÒÆ¶¯ÖÕµã»ò·½ÏòÒÀÀµ²ÎÊı
-    optional EMoveSpeedChangeType MoveSpeedChangeType = 3; //ÒÆ¶¯ËÙ¶È±ä»¯
-    optional bool KeepDir = 4;////±£³Ö·½Ïò²»±ä
-    optional EMoveCheckBlock CheckBlock = 5;//¼ì²â×èµ²
-    optional bool IsFly = 6;//ÊÇ·ñ·ÉĞĞ
-    optional bool IsFlash = 7;//ÊÇ·ñÉÁÏÖ
-    optional int32 FlyHeight = 8;  //·ÉĞĞ¸ß¶È
-    optional skillnew_config.ESkillRangeType Range = 9;//¾àÀëµ÷ÓÃÖµ
-    optional skillnew_config.ESkillRangeType With = 10;//¿í¶Èµ÷ÓÃÖµ
-    optional int32 RangeValue = 11;//×Ô¶¨Òå¾àÀë
-    //optional int32 WidthValue ;//×Ô¶¨Òå¿í¶È
-    optional skillnew_config.ESkillMoveSpeedType MoveSpeedType= 12;//ËÙ¶Èµ÷ÓÃÖµ 
-    optional int32 MoveSpeedValue = 13;//×Ô¶¨ÒåËÙ¶ÈÀåÃ×Ã¿Ãë
-    optional int32 VerticalTime = 14;//´¹Ö±Î»ÒÆ×ÜÊ±¼äºÁÃë
+    optional EMoveRelayType MoveRelayType = 2;//ç§»åŠ¨ç»ˆç‚¹æˆ–æ–¹å‘ä¾èµ–å‚æ•°
+    optional EMoveSpeedChangeType MoveSpeedChangeType = 3; //ç§»åŠ¨é€Ÿåº¦å˜åŒ–
+    optional bool KeepDir = 4;////ä¿æŒæ–¹å‘ä¸å˜
+    optional EMoveCheckBlock CheckBlock = 5;//æ£€æµ‹é˜»æŒ¡
+    optional bool IsFly = 6;//æ˜¯å¦é£è¡Œ
+    optional bool IsFlash = 7;//æ˜¯å¦é—ªç°
+    optional int32 FlyHeight = 8;  //é£è¡Œé«˜åº¦
+    optional skillnew_config.ESkillRangeType Range = 9;//è·ç¦»è°ƒç”¨å€¼
+    optional skillnew_config.ESkillRangeType With = 10;//å®½åº¦è°ƒç”¨å€¼
+    optional int32 RangeValue = 11;//è‡ªå®šä¹‰è·ç¦»
+    //optional int32 WidthValue ;//è‡ªå®šä¹‰å®½åº¦
+    optional skillnew_config.ESkillMoveSpeedType MoveSpeedType= 12;//é€Ÿåº¦è°ƒç”¨å€¼ 
+    optional int32 MoveSpeedValue = 13;//è‡ªå®šä¹‰é€Ÿåº¦å˜ç±³æ¯ç§’
+    optional int32 VerticalTime = 14;//å‚ç›´ä½ç§»æ€»æ—¶é—´æ¯«ç§’
 }
 
 message container

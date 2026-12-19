@@ -59,7 +59,7 @@ namespace UnitConfig {
   public enum UnitType {
     [pbr::OriginalName("UnitType_BEGIN")] Begin = 0,
     /// <summary>
-    ///Íæ¼Ò
+    ///ç©å®¶
     /// </summary>
     [pbr::OriginalName("Pc")] Pc = 1,
     /// <summary>
@@ -67,7 +67,7 @@ namespace UnitConfig {
     /// </summary>
     [pbr::OriginalName("Npc")] Npc = 2,
     /// <summary>
-    ///ÆÕÍ¨¹Ö
+    ///æ™®é€šæ€ª
     /// </summary>
     [pbr::OriginalName("Monster")] Monster = 3,
   }
@@ -75,23 +75,23 @@ namespace UnitConfig {
   public enum JobType {
     [pbr::OriginalName("JobType_BEGIN")] Begin = 0,
     /// <summary>
-    ///Õ½Ê¿
+    ///æˆ˜å£«
     /// </summary>
     [pbr::OriginalName("Warrior")] Warrior = 1,
     /// <summary>
-    ///¹­¼ıÊÖ
+    ///å¼“ç®­æ‰‹
     /// </summary>
     [pbr::OriginalName("Archer")] Archer = 2,
     /// <summary>
-    ///Ä§·¨Ê¦
+    ///é­”æ³•å¸ˆ
     /// </summary>
     [pbr::OriginalName("Sorceress")] Sorceress = 3,
     /// <summary>
-    ///ÄÁÊ¦
+    ///ç‰§å¸ˆ
     /// </summary>
     [pbr::OriginalName("Cleric")] Cleric = 4,
     /// <summary>
-    ///Ñ§Õß
+    ///å­¦è€…
     /// </summary>
     [pbr::OriginalName("Academic")] Academic = 5,
     [pbr::OriginalName("All")] All = 6,
@@ -485,7 +485,7 @@ namespace UnitConfig {
     public const int JobFieldNumber = 4;
     private global::UnitConfig.JobType job_;
     /// <summary>
-    ///Ö°Òµ
+    ///èŒä¸š
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -513,7 +513,7 @@ namespace UnitConfig {
     public const int ModelPathFieldNumber = 5;
     private string modelPath_;
     /// <summary>
-    ///Â·¾¶
+    ///è·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -542,7 +542,7 @@ namespace UnitConfig {
         = pb::FieldCodec.ForInt32(50);
     private readonly pbc::RepeatedField<int> skills_ = new pbc::RepeatedField<int>();
     /// <summary>
-    ///¼¼ÄÜÁĞ±í
+    ///æŠ€èƒ½åˆ—è¡¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -554,7 +554,7 @@ namespace UnitConfig {
     public const int AnimationPathFieldNumber = 7;
     private string animationPath_;
     /// <summary>
-    ///¶¯»­Â·¾¶
+    ///åŠ¨ç”»è·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -583,7 +583,7 @@ namespace UnitConfig {
         = pb::FieldCodec.ForMessage(66, global::UnitConfig.avatar_sub.Parser);
     private readonly pbc::RepeatedField<global::UnitConfig.avatar_sub> defaultAvatar_ = new pbc::RepeatedField<global::UnitConfig.avatar_sub>();
     /// <summary>
-    ///Ä¬ÈÏµÄÍâÏÔ
+    ///é»˜è®¤çš„å¤–æ˜¾
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -595,7 +595,7 @@ namespace UnitConfig {
     public const int ScaleFieldNumber = 9;
     private float scale_;
     /// <summary>
-    ///´óĞ¡
+    ///å¤§å°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

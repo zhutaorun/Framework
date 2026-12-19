@@ -28,10 +28,21 @@ namespace GameEditor
             m_CreateContent = new GUIContent(" 添 加 ",InnerIcon.CreateAddNew,"Add a new unit data");
             m_SaveContent = new GUIContent(" 保 存 ",InnerIcon.Save,"Save config to disk");
             m_DeleteContent = new GUIContent(" 删 除 ",InnerIcon.Trash,"Delete Current Unit");
-            if (m_CreateContent == null)
+
+            //原判断 m_CreateContent == null 恒为false(上面已new)，导致 m_CreatureData 永远是null，OnGUI 遍历时抛空引用
+            if (EditorHook.configCtrl == null)
             {
-                EditorHook.configCtrl.CreateData<unit_data>();
-                m_CreatureData = EditorHook.configCtrl.GetListData<unit_data>();
+                Debug.LogError("UnitWindow: EditorHook.configCtrl 为空，请先打开技能编辑器主界面(CreatureWindow)");
+                m_CreatureData = new List<object>();
+                return;
+            }
+
+            //只读取已加载的角色配置，不再调用 CreateData 追加空数据(否则每次打开窗口都会多出一条 Id=0 的空角色)
+            m_CreatureData = EditorHook.configCtrl.GetListData<unit_data>();
+            if (m_CreatureData == null)
+            {
+                Debug.LogError("UnitWindow: 角色配置(unit_data)未加载，请确认配置表已加载: Assets/" + SkillDefine.UnitConfigPath);
+                m_CreatureData = new List<object>();
             }
         }
 

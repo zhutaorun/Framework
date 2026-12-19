@@ -4,109 +4,109 @@ package skillnew_config;
 
 message FrameEvent
 {
-    optional int32 EventTimePoint = 1;  //´¥·¢Ê±¼ä(Ö¡)
-    optional EFrameEventType EventType = 2;//ÊÂ¼şÀàĞÍ
-    optional int32 FrameEventId = 3;//ÊÂ¼şID
-    optional EEventTriggerCondition TriggerEventCondition = 4;//´¥·¢Ìõ¼ş
-    repeated EventDamage DamageData = 5;//ÉËº¦ÅäÖÃ
-    optional Global_Int_Vector3 Offset = 6;//ÌØĞ§£¬×Óµ¯£¬ÏİÚåÆ«ÒÆ
-    optional int32 Angle = 7;//½Ç¶ÈÆ«ÒÆ
-    optional bool EffectFixPosition = 8;//ÌØĞ§¹Ì¶¨Î»ÖÃÊÍ·Å
-    optional bool OnlyMainRole = 9;//ÊÇ·ñÖ»ÓĞmainroleÉúĞ§
+    optional int32 EventTimePoint = 1;  //è§¦å‘æ—¶é—´(å¸§)
+    optional EFrameEventType EventType = 2;//äº‹ä»¶ç±»å‹
+    optional int32 FrameEventId = 3;//äº‹ä»¶ID
+    optional EEventTriggerCondition TriggerEventCondition = 4;//è§¦å‘æ¡ä»¶
+    repeated EventDamage DamageData = 5;//ä¼¤å®³é…ç½®
+    optional Global_Int_Vector3 Offset = 6;//ç‰¹æ•ˆï¼Œå­å¼¹ï¼Œé™·é˜±åç§»
+    optional int32 Angle = 7;//è§’åº¦åç§»
+    optional bool EffectFixPosition = 8;//ç‰¹æ•ˆå›ºå®šä½ç½®é‡Šæ”¾
+    optional bool OnlyMainRole = 9;//æ˜¯å¦åªæœ‰mainroleç”Ÿæ•ˆ
 }
 
 enum EFrameEventType
 {
     EventTypeNone = 0;
-    SendBullet = 1;//×Óµ¯|·¢Éä
-    DirectHurt = 2;//Ö±½ÓÉËº¦
-    SetTrap = 3;//ÏİÚå
+    SendBullet = 1;//å­å¼¹|å‘å°„
+    DirectHurt = 2;//ç›´æ¥ä¼¤å®³
+    SetTrap = 3;//é™·é˜±
     SetBuff = 4;//buff
-    Effect = 5;//ÏÔÊ¾ÌØĞ§
-    MapItem = 6;//Îï¼ş
-    ParabolaBullet = 7;//×Óµ¯|Æ½Å××Óµ¯
-    UpParabolaBullet = 8;//×Óµ¯|ÉÏÅ××Óµ¯
-    PickAlarm = 9;//ÏÔÊ¾Ô¤¾¯
-    Sound = 10;//ÉùÒô
-    CameraShake  = 11;//ÉãÏñ»ú|Ïà»ú¶¶¶¯
-    ChangeDir = 12;//×ªÏò×´Ì¬
-    ChangeSuperDefence = 13;//³¬¼¶¿ø¼×·ÀÓù±ä¸ü
-    CameraBlur = 14;//ÉãÏñ»ú|ÆÕÍ¨Ä£ºı
-    ChangeBeHitState = 15;//±»»÷×´Ì¬¸Ä±ä
-    CameraBlurLow = 16;//ÉãÏñ»ú|µÍÄ£ºı
-    CameraBlurHigh = 17;//ÉãÏñ»ú|¸ßÄ£ºı
-    CameraZoom = 18;    //ÉãÏñ»ú|Ëõ·Å
-    SetConnect = 19;    //ÉèÖÃÁ¬½Ó
-    PushTargets = 20;   //ÍÆ¹Ö
-    CameraFollowHeight = 21;//ÉãÏñ»ú|¸ß¶È¸úËæ
-    SetMultipleTargetBullet= 22;//×Óµ¯|¶à¸öÄ¹±Ú
-    SetFly = 23;            //ÉèÖÃ·ÉĞĞ£¨1:0·É0£ºÂäµØ£©
-    SendCircleBullet = 24;  //×Óµ¯|»·ĞÎ×Óµ¯
-    LockCameraRotate = 25;  //ÉãÏñ»ú|ÏŞÖÆĞı×ª
-    CameraHorizontalZoom = 26; //ÉãÏñ»ú|Ë®Æ½Ëõ·Å
-    CameraVerticalZoom = 27;//ÉãÏñ»ú|´¹Ö±Ëõ·Å
-    CreateEnergy = 28;//ÖÆÔìÄÜÁ¿
-    CameraFollowWeaponX = 29;//ÉãÏñ»ú|¸úËæÎäÆ÷X
-    CameraFollowWeaponY = 30;//ÉãÏñ»ú|¸úËæÎäÆ÷Y
-    SetClientMove = 31; //¿Í»§¶ËÒÆ¶¯
-    Summmon = 32;   //ÕÙ»½
+    Effect = 5;//æ˜¾ç¤ºç‰¹æ•ˆ
+    MapItem = 6;//ç‰©ä»¶
+    ParabolaBullet = 7;//å­å¼¹|å¹³æŠ›å­å¼¹
+    UpParabolaBullet = 8;//å­å¼¹|ä¸ŠæŠ›å­å¼¹
+    PickAlarm = 9;//æ˜¾ç¤ºé¢„è­¦
+    Sound = 10;//å£°éŸ³
+    CameraShake  = 11;//æ‘„åƒæœº|ç›¸æœºæŠ–åŠ¨
+    ChangeDir = 12;//è½¬å‘çŠ¶æ€
+    ChangeSuperDefence = 13;//è¶…çº§ç›”ç”²é˜²å¾¡å˜æ›´
+    CameraBlur = 14;//æ‘„åƒæœº|æ™®é€šæ¨¡ç³Š
+    ChangeBeHitState = 15;//è¢«å‡»çŠ¶æ€æ”¹å˜
+    CameraBlurLow = 16;//æ‘„åƒæœº|ä½æ¨¡ç³Š
+    CameraBlurHigh = 17;//æ‘„åƒæœº|é«˜æ¨¡ç³Š
+    CameraZoom = 18;    //æ‘„åƒæœº|ç¼©æ”¾
+    SetConnect = 19;    //è®¾ç½®è¿æ¥
+    PushTargets = 20;   //æ¨æ€ª
+    CameraFollowHeight = 21;//æ‘„åƒæœº|é«˜åº¦è·Ÿéš
+    SetMultipleTargetBullet= 22;//å­å¼¹|å¤šä¸ªå¢“å£
+    SetFly = 23;            //è®¾ç½®é£è¡Œï¼ˆ1:0é£0ï¼šè½åœ°ï¼‰
+    SendCircleBullet = 24;  //å­å¼¹|ç¯å½¢å­å¼¹
+    LockCameraRotate = 25;  //æ‘„åƒæœº|é™åˆ¶æ—‹è½¬
+    CameraHorizontalZoom = 26; //æ‘„åƒæœº|æ°´å¹³ç¼©æ”¾
+    CameraVerticalZoom = 27;//æ‘„åƒæœº|å‚ç›´ç¼©æ”¾
+    CreateEnergy = 28;//åˆ¶é€ èƒ½é‡
+    CameraFollowWeaponX = 29;//æ‘„åƒæœº|è·Ÿéšæ­¦å™¨X
+    CameraFollowWeaponY = 30;//æ‘„åƒæœº|è·Ÿéšæ­¦å™¨Y
+    SetClientMove = 31; //å®¢æˆ·ç«¯ç§»åŠ¨
+    Summmon = 32;   //å¬å”¤
 }
-//¹­ÊÖÉÁ±Ü
+//å¼“æ‰‹é—ªé¿
 enum EEntityGameEvent
 {
     GameEventNone = 0;
-    CurShieldOver = 1;//¶ÜÃ»ÓĞµÄÊ±ºò
-    CurBuffStart = 2;//buff¿ªÊ¼
-    CurBuffTimeOver =3;//µ±Ç°buffÊ±¼ä½áÊø
-    CurBuffTrigger = 4;//µ±Ç°buff´¥·¢
-    CurBuffOver = 5;//buff½áÊø
-    CurSkillOver = 6;//µ±Ç°¼¼ÄÜ½áÊø
-    CurSkillcDStart = 7;//µ±Ç°¼¼ÄÜcd¿ªÊ¼
-    CurSkillstart = 8;//µ±Ç°¼¼ÄÜ¿ªÊ¼
-    CurSkillActStart = 9;//µ±Ç°¼¼ÄÜ¶¯×÷¿ªÊ¼
-    CurSkillActOver = 10;//µ±Ç°¼¼ÄÜ¶¯×÷½áÊø
-    CurEffectStart = 11;//µ±Ç°ÌØĞ§¿ªÊ¼
-    BuffMoveCmdOver = 12;//µ±Ç°buffÒÆ¶¯½áÊø
-    UseAnySkill = 13;//±ãÓÃÁËÈÎÒâ¼¼ÄÜ
-    BeHurt =14;//ÊÜµ½ÁËÉËº¦
-    HurtTarget = 15;//ÉËº¦ÁËÄ¿±ê
-    ChoosedTarget =16;//Ñ¡ÖĞÁËÄ¿±ê
-    BeDizz = 17;//±»Ñ£ĞÇ
-    BeFrozen =18;//±»±ù¶³
-    ChangeCurWeapon = 19;//¸Ä±äµ±Ç°ÎäÆ÷
-    ChangeCurWeaponSlotltem = 20; //¸Ä±äµ±Ç°ÎäÆ÷¿×Î»µÀ¾ß
-    SkiliRunToBuffBreak = 21; //¼¼ÄÜÊÍ·Åµ½¿ÉÒÔÑ£ÔÎ´ò¶ÏµÄµã
-    CurSkillBeforeSendBullet = 22;  //µ±Ç°¼¼ÄÜ·Å×Óµ¯Ç°
-    BeforeCurSkillStart = 23;//µ±Ç°¼¼ÄÜ¿ªÊ¼Ç°
-    ChangeMainWeapon =24;//ÇĞ»»Ö÷ÎäÆ÷
-    HpChange = 25;//ÑªÁ¿¸Ä±ä
-    ParachutingBuff = 26;//ËØÖÊ¹ã³¡buff
-    LeaveBoxRange = 27;//Àë¿ª±¦Ïä·¶Î§
-    MoveToPos =28;//ÒÆ¶¯µ½Ö¸¶¨µã
-    PlayerDie = 29;//½ÇÉ«ËÀÍö
-    MoveToWater = 30;//½ÇÉ«½øÈë»òÀë¿ªË®
-    PlayerCopyDie =31;//·ÖÉíÔÚÍâËÀÍö
-    DirKeyDown =32;//·½Ïò¼ü°´ÏÂ
+    CurShieldOver = 1;//ç›¾æ²¡æœ‰çš„æ—¶å€™
+    CurBuffStart = 2;//buffå¼€å§‹
+    CurBuffTimeOver =3;//å½“å‰buffæ—¶é—´ç»“æŸ
+    CurBuffTrigger = 4;//å½“å‰buffè§¦å‘
+    CurBuffOver = 5;//buffç»“æŸ
+    CurSkillOver = 6;//å½“å‰æŠ€èƒ½ç»“æŸ
+    CurSkillcDStart = 7;//å½“å‰æŠ€èƒ½cdå¼€å§‹
+    CurSkillstart = 8;//å½“å‰æŠ€èƒ½å¼€å§‹
+    CurSkillActStart = 9;//å½“å‰æŠ€èƒ½åŠ¨ä½œå¼€å§‹
+    CurSkillActOver = 10;//å½“å‰æŠ€èƒ½åŠ¨ä½œç»“æŸ
+    CurEffectStart = 11;//å½“å‰ç‰¹æ•ˆå¼€å§‹
+    BuffMoveCmdOver = 12;//å½“å‰buffç§»åŠ¨ç»“æŸ
+    UseAnySkill = 13;//ä¾¿ç”¨äº†ä»»æ„æŠ€èƒ½
+    BeHurt =14;//å—åˆ°äº†ä¼¤å®³
+    HurtTarget = 15;//ä¼¤å®³äº†ç›®æ ‡
+    ChoosedTarget =16;//é€‰ä¸­äº†ç›®æ ‡
+    BeDizz = 17;//è¢«çœ©æ˜Ÿ
+    BeFrozen =18;//è¢«å†°å†»
+    ChangeCurWeapon = 19;//æ”¹å˜å½“å‰æ­¦å™¨
+    ChangeCurWeaponSlotltem = 20; //æ”¹å˜å½“å‰æ­¦å™¨å­”ä½é“å…·
+    SkiliRunToBuffBreak = 21; //æŠ€èƒ½é‡Šæ”¾åˆ°å¯ä»¥çœ©æ™•æ‰“æ–­çš„ç‚¹
+    CurSkillBeforeSendBullet = 22;  //å½“å‰æŠ€èƒ½æ”¾å­å¼¹å‰
+    BeforeCurSkillStart = 23;//å½“å‰æŠ€èƒ½å¼€å§‹å‰
+    ChangeMainWeapon =24;//åˆ‡æ¢ä¸»æ­¦å™¨
+    HpChange = 25;//è¡€é‡æ”¹å˜
+    ParachutingBuff = 26;//ç´ è´¨å¹¿åœºbuff
+    LeaveBoxRange = 27;//ç¦»å¼€å®ç®±èŒƒå›´
+    MoveToPos =28;//ç§»åŠ¨åˆ°æŒ‡å®šç‚¹
+    PlayerDie = 29;//è§’è‰²æ­»äº¡
+    MoveToWater = 30;//è§’è‰²è¿›å…¥æˆ–ç¦»å¼€æ°´
+    PlayerCopyDie =31;//åˆ†èº«åœ¨å¤–æ­»äº¡
+    DirKeyDown =32;//æ–¹å‘é”®æŒ‰ä¸‹
     ExistTillRemove = 33;
-    BeforeAddBuff =34;//Ìí¼ÓbuffµÄÊ±ºò
-    BeforeAddTrap = 35;//Ìí¼ÓtrapµÄÊ±ºò
-    BeforeAddBullet =36;//Ìí¼ÓbulletµÄÊ±ºò
-    BeforeSkillStart = 37;//¼¼ÄÜ¿ªÊ¼Ç°
-    CurSkillDamage= 38;//¼¼ÄÜÃüÖĞ
+    BeforeAddBuff =34;//æ·»åŠ buffçš„æ—¶å€™
+    BeforeAddTrap = 35;//æ·»åŠ trapçš„æ—¶å€™
+    BeforeAddBullet =36;//æ·»åŠ bulletçš„æ—¶å€™
+    BeforeSkillStart = 37;//æŠ€èƒ½å¼€å§‹å‰
+    CurSkillDamage= 38;//æŠ€èƒ½å‘½ä¸­
     BeforeHitMotion = 39;
 }
 
 enum EOverType
 {
-    EOverType_OnTimeOver = 0;//ÅäÖÃÊ±¼ä½áÊø
-    EOverType_OnSelfBeTrigger = 1;//±»´¥·¢
-    EOverType_OnDirKeyUp = 2;//·½Ïò¼üÌ§Æğ
-    EOverType_OnUseskill = 3;//Ê¹ÓÃ¼¼ÄÜ
-    EOverType_OnRemove = 4;//Ö÷¶¯ÒÆ³ı
-    EOverType_OnCurSkillover =5;//µ±Ç°¼¼ÄÜ½áÊø
-    EOverType_OnBeHitMotion = 6;//ÖĞÁË±»»÷Ğ§¹û
-    EOverType_OnCheckAttrMore = 7;//¼ì²âÊôĞÔ¸ßÓÚ(°üÀ¨)
-    EOverType_OnCheckAttrLess = 8;///¼ì²âÊôĞÔµÍÓÚ(°üÀ¨)
+    EOverType_OnTimeOver = 0;//é…ç½®æ—¶é—´ç»“æŸ
+    EOverType_OnSelfBeTrigger = 1;//è¢«è§¦å‘
+    EOverType_OnDirKeyUp = 2;//æ–¹å‘é”®æŠ¬èµ·
+    EOverType_OnUseskill = 3;//ä½¿ç”¨æŠ€èƒ½
+    EOverType_OnRemove = 4;//ä¸»åŠ¨ç§»é™¤
+    EOverType_OnCurSkillover =5;//å½“å‰æŠ€èƒ½ç»“æŸ
+    EOverType_OnBeHitMotion = 6;//ä¸­äº†è¢«å‡»æ•ˆæœ
+    EOverType_OnCheckAttrMore = 7;//æ£€æµ‹å±æ€§é«˜äº(åŒ…æ‹¬)
+    EOverType_OnCheckAttrLess = 8;///æ£€æµ‹å±æ€§ä½äº(åŒ…æ‹¬)
 }
 
 message Global_Int_Vector3
@@ -119,215 +119,215 @@ message Global_Int_Vector3
 enum EEventTriggerCondition
 {
     ConditonNone = 0;
-    PlayersInAttackArea = 1;//·¶Î§ÄÚÓĞÍæ¼Ò
+    PlayersInAttackArea = 1;//èŒƒå›´å†…æœ‰ç©å®¶
 }
 
 message EventDamage
 {
-    optional int32 SuperAttack = 1; //³¬¼¶¿ø¼×¹¥»÷
-    optional eventpick_data EventPick = 2;//·¶Î§
-    repeated OutputItem Outputs = 3;//Êä³öÁĞ±í
+    optional int32 SuperAttack = 1; //è¶…çº§ç›”ç”²æ”»å‡»
+    optional eventpick_data EventPick = 2;//èŒƒå›´
+    repeated OutputItem Outputs = 3;//è¾“å‡ºåˆ—è¡¨
 }
 enum ESkillMoveSpeedType
 {
     MoveSpeedNone = 0;
-    MoveSpeed = 1;//¼¼ÄÜÊôĞÔmoveSpeed
+    MoveSpeed = 1;//æŠ€èƒ½å±æ€§moveSpeed
 }
 
 message eventpick_data
 {
     optional int32 Id = 1;//
-    optional EPickShapType EventPickShap = 2;//Ñ¡ÔñÄ¿±êAOEĞÎ×´
-    optional string EventPickName = 3;//Ãû×Ö
-    optional int32 EventPickTargetMaxNum = 4;//Ñ¡ÔñÄ¿±ê×î´ó¸öÊı
-    optional EPickType EventPickType = 5;//Ñ¡ÔñÄ¿±êÓÅÏÈ
-    optional ETargetType EventPickTargetType = 6;//Ä¿±êÀàĞÍ
-    optional EPickCenterType EventPickCenterType = 7;//AOEÖĞĞÄÀàĞÍ
-    optional int32 EventCenterOffSetX = 8;//ÖĞĞÄµãÆ«ÒÆX cm
-    optional int32 EventCenterOffSetZ = 9;//ÖĞĞÄµãÆ«ÒÆZ cm
-    optional EPickDirType EventPickDirType = 10;//·½Ïò
-    optional int32 DirOffset = 11;//·½ÏòÆ«ÒÆ½Ç¶È
-    optional ESkillRangeType EventRangeWidth = 12;//¾ØĞÎ¿í
-    optional ESkillRangeType EventRangeMinDistance = 13;//¹¥»÷×î½ü·¶Î§ »·Ğ¡Ô²°ë¾¶£¬ÉÈĞÎ½üµã¾àÀë
-    optional ESkillRangeType EventRangeMaxDistance = 14;//¹¥»÷×îÔ¶·¶Î§ Ô²¡¢ÉÈĞÎµÄ°ë¾¶£¬¾ØĞÎÔ¶±ß¾àÀë£¬»·´óÔ²°ë¾¶
-    optional int32 EventRangeWidthValue = 15;//¾ØĞÎ¿ícm(¸ÃÖµ·Ç0¾ÍÓÃ¸ÃÖµ·ñÔò¾ÍÓÃEventRangeWidthÊôĞÔÖµ)
-    optional int32 EventRangeMaxDistanceValue = 16;//¹¥»÷×îÔ¶·¶Î§(¸ÃÖµ·Ç0¾ÍÓÃ¸ÃÖµ·ñÔòÓÃEventRangeMaxDitsanceÊôĞÔÖµ)
-    optional int32 EventRangeMinDistanceValue = 17;//¹¥»÷×î½ü·¶Î§(¸ÃÖµ·Ç0¾ÍÓÃ¸ÃÖµ·ñÔòÓÃEventRangeMinDitsanceÊôĞÔÖµ)
-    optional int32 EventAngleStart = 18;//¿ªÊ¼½Ç¶È
-    optional int32 EventAngleEnd = 19;//½áÊø½Ç¶È
-    optional bool IgnoreCheckY = 20;//ºöÂÔ¼ì²â¸ß¶ÈY
-    optional ECheckYType EventCheckYType = 21;//¼ì²âYµÄÀàĞÍ
-    optional int32 CheckYRangeValue = 22;//¸ß¶È·¶Î§
+    optional EPickShapType EventPickShap = 2;//é€‰æ‹©ç›®æ ‡AOEå½¢çŠ¶
+    optional string EventPickName = 3;//åå­—
+    optional int32 EventPickTargetMaxNum = 4;//é€‰æ‹©ç›®æ ‡æœ€å¤§ä¸ªæ•°
+    optional EPickType EventPickType = 5;//é€‰æ‹©ç›®æ ‡ä¼˜å…ˆ
+    optional ETargetType EventPickTargetType = 6;//ç›®æ ‡ç±»å‹
+    optional EPickCenterType EventPickCenterType = 7;//AOEä¸­å¿ƒç±»å‹
+    optional int32 EventCenterOffSetX = 8;//ä¸­å¿ƒç‚¹åç§»X cm
+    optional int32 EventCenterOffSetZ = 9;//ä¸­å¿ƒç‚¹åç§»Z cm
+    optional EPickDirType EventPickDirType = 10;//æ–¹å‘
+    optional int32 DirOffset = 11;//æ–¹å‘åç§»è§’åº¦
+    optional ESkillRangeType EventRangeWidth = 12;//çŸ©å½¢å®½
+    optional ESkillRangeType EventRangeMinDistance = 13;//æ”»å‡»æœ€è¿‘èŒƒå›´ ç¯å°åœ†åŠå¾„ï¼Œæ‰‡å½¢è¿‘ç‚¹è·ç¦»
+    optional ESkillRangeType EventRangeMaxDistance = 14;//æ”»å‡»æœ€è¿œèŒƒå›´ åœ†ã€æ‰‡å½¢çš„åŠå¾„ï¼ŒçŸ©å½¢è¿œè¾¹è·ç¦»ï¼Œç¯å¤§åœ†åŠå¾„
+    optional int32 EventRangeWidthValue = 15;//çŸ©å½¢å®½cm(è¯¥å€¼é0å°±ç”¨è¯¥å€¼å¦åˆ™å°±ç”¨EventRangeWidthå±æ€§å€¼)
+    optional int32 EventRangeMaxDistanceValue = 16;//æ”»å‡»æœ€è¿œèŒƒå›´(è¯¥å€¼é0å°±ç”¨è¯¥å€¼å¦åˆ™ç”¨EventRangeMaxDitsanceå±æ€§å€¼)
+    optional int32 EventRangeMinDistanceValue = 17;//æ”»å‡»æœ€è¿‘èŒƒå›´(è¯¥å€¼é0å°±ç”¨è¯¥å€¼å¦åˆ™ç”¨EventRangeMinDitsanceå±æ€§å€¼)
+    optional int32 EventAngleStart = 18;//å¼€å§‹è§’åº¦
+    optional int32 EventAngleEnd = 19;//ç»“æŸè§’åº¦
+    optional bool IgnoreCheckY = 20;//å¿½ç•¥æ£€æµ‹é«˜åº¦Y
+    optional ECheckYType EventCheckYType = 21;//æ£€æµ‹Yçš„ç±»å‹
+    optional int32 CheckYRangeValue = 22;//é«˜åº¦èŒƒå›´
 }
 
 enum EPickShapType
 {
     ShapNone =0;//
-    Circle = 1;//Ô²ĞÎ
-    RectRangle = 2;//¾ØĞÎ
-    Sector=3;//ÉÈĞÎ
+    Circle = 1;//åœ†å½¢
+    RectRangle = 2;//çŸ©å½¢
+    Sector=3;//æ‰‡å½¢
 }
 
 enum ETargetType
 {
-    TargetNone = 0;//²»ĞèÒªÄ¿±ê
-    Friend = 1;//ÓÑ·½
-    Enemy = 2;//µĞ·½
-    FriendExcludeMe = 3;//ÓÑ·½²»°üº¬×Ô¼º
-    EnemyPlayer = 4;//µĞ·½Íæ¼Ò
+    TargetNone = 0;//ä¸éœ€è¦ç›®æ ‡
+    Friend = 1;//å‹æ–¹
+    Enemy = 2;//æ•Œæ–¹
+    FriendExcludeMe = 3;//å‹æ–¹ä¸åŒ…å«è‡ªå·±
+    EnemyPlayer = 4;//æ•Œæ–¹ç©å®¶
 }
 
 enum EPickType
 {
-    MinDis = 0;//ÓÅÏÈ×î½ü
-    MinBlood = 1;//ÓÅÏÈÑªÁ¿×îÉÙ
-    Random = 2;//Ëæ»ú
-    Lock = 3;//µ±Ç°Ëø¶¨Ä¿±ê
+    MinDis = 0;//ä¼˜å…ˆæœ€è¿‘
+    MinBlood = 1;//ä¼˜å…ˆè¡€é‡æœ€å°‘
+    Random = 2;//éšæœº
+    Lock = 3;//å½“å‰é”å®šç›®æ ‡
 }
 
 enum EPickCenterType
 {
-    SelfPos = 0;//×ÔÉí×ø±êÎªÖĞĞÄ
-    LockTargetPos = 1;//Ëø¶¨Ä¿±êÎªÖĞĞÄ
-    CmdPos = 2;//Íæ¼ÒÑ¡ÔñµÄ×ø±êÎªÖĞĞÄ
+    SelfPos = 0;//è‡ªèº«åæ ‡ä¸ºä¸­å¿ƒ
+    LockTargetPos = 1;//é”å®šç›®æ ‡ä¸ºä¸­å¿ƒ
+    CmdPos = 2;//ç©å®¶é€‰æ‹©çš„åæ ‡ä¸ºä¸­å¿ƒ
 }
 
 enum EPickDirType
 {
-    SelfDir = 0;//×ÔÉí·½Ïò
-    TargetDir = 1;//Ä¿±ê·½Ïò
-    CmdDir = 2;//Íæ¼ÒÑ¡Ôñ·½Ïò
+    SelfDir = 0;//è‡ªèº«æ–¹å‘
+    TargetDir = 1;//ç›®æ ‡æ–¹å‘
+    CmdDir = 2;//ç©å®¶é€‰æ‹©æ–¹å‘
 }
 
 enum ESkillRangeType
 {
-    RangeTypeNone = 0;//×Ô¶¨Òå
-    Range = 1;//¼¼ÄÜÊôĞÔRange
-    Redius = 2;//¼¼ÄÜÊôĞÔReduis
-    AfterField = 3;//¼¼ÄÜÊôĞÔAfterField
-    RangeEx = 4;//¼¼ÄÜÊôĞÔRangeEx
+    RangeTypeNone = 0;//è‡ªå®šä¹‰
+    Range = 1;//æŠ€èƒ½å±æ€§Range
+    Redius = 2;//æŠ€èƒ½å±æ€§Reduis
+    AfterField = 3;//æŠ€èƒ½å±æ€§AfterField
+    RangeEx = 4;//æŠ€èƒ½å±æ€§RangeEx
 }
 
 enum ECheckYType
 {
-    CheckAll = 0;//¼ì²âÉÏÏÂ
-    CheckDown = 1;//¼ì²âÏÂ·½
-    CheckUp = 2;//¼ì²âÉÏ·½
+    CheckAll = 0;//æ£€æµ‹ä¸Šä¸‹
+    CheckDown = 1;//æ£€æµ‹ä¸‹æ–¹
+    CheckUp = 2;//æ£€æµ‹ä¸Šæ–¹
 }
 message OutputItem
 {
-    optional EOutputType OutputType = 1;//Êä³öÀàĞÍ
-    optional int32 Value = 2;   //¶ÔÓ¦ID
+    optional EOutputType OutputType = 1;//è¾“å‡ºç±»å‹
+    optional int32 Value = 2;   //å¯¹åº”ID
     optional EOutputTime OutputTime = 3;
-    optional int32 OutputDelayTime = 4;//ÑÓ³ÙÊä³öms
-    optional bool NotShow = 5;//²»ÏÔÊ¾
-    optional Global_Int_Vector3 Offset = 6;//ÌØĞ§£¬×Óµ¯£¬ÏİÚåÆ«ÒÆ
-    optional int32 Angle = 7;//½Ç¶ÈÆ«ÒÆ
+    optional int32 OutputDelayTime = 4;//å»¶è¿Ÿè¾“å‡ºms
+    optional bool NotShow = 5;//ä¸æ˜¾ç¤º
+    optional Global_Int_Vector3 Offset = 6;//ç‰¹æ•ˆï¼Œå­å¼¹ï¼Œé™·é˜±åç§»
+    optional int32 Angle = 7;//è§’åº¦åç§»
 }
 
 
 enum EOutputTime
 {
-    OnStart = 0;//¿ªÊ¼Ê±
-    OnEnd  = 1;//½áÊøÊ±
-    OnInterval = 2;//ÆµÂÊ´¥·¢
-    OnBeTrigger= 3;//±»´¥·¢Ê±
-    OnDurExist = 4;//´æÔÚÆÚ¼ä
-    OnFixedTime = 5;//¹Ì¶¨µÄÊ±¼äµã´¥·¢
-    OnBeTriggerAndNotRemove = 6;//´¥·¢ÇÒÃ»ÒÆ³ı
+    OnStart = 0;//å¼€å§‹æ—¶
+    OnEnd  = 1;//ç»“æŸæ—¶
+    OnInterval = 2;//é¢‘ç‡è§¦å‘
+    OnBeTrigger= 3;//è¢«è§¦å‘æ—¶
+    OnDurExist = 4;//å­˜åœ¨æœŸé—´
+    OnFixedTime = 5;//å›ºå®šçš„æ—¶é—´ç‚¹è§¦å‘
+    OnBeTriggerAndNotRemove = 6;//è§¦å‘ä¸”æ²¡ç§»é™¤
 }
 
 
 enum EOutputType
 {
-    OptDamage = 0;//ÉËº¦¹«Ê½
-    OptAttr = 1;//ÊôĞÔ¹«Ê½
+    OptDamage = 0;//ä¼¤å®³å…¬å¼
+    OptAttr = 1;//å±æ€§å…¬å¼
     OptBuff = 2;//Buff
-    OptEffect = 3;//ÌØĞ§
-    OptSkillFlag = 4;//¼¼ÄÜ±ê¼Ç
-    OptTrap = 5;//ÏİÚå
-    OptHitMotion= 6;//±»»÷Ğ§¹û
-    OptRandomTrap = 7;//Ëæ»úÏİÚå
-    OptCamShake = 8;//¾µÍ·Õğ¶¯
-    OptBullet = 9;//×Óµ¯
-    OptMapItem = 10;//³¡¾°Îï¼ş
-    OptTotalDamagePercent = 11;//×ÜÉËº¦°Ù·Ö±È
-    OptEneryNum = 12;//¼¼ÄÜÄÜÁ¿
+    OptEffect = 3;//ç‰¹æ•ˆ
+    OptSkillFlag = 4;//æŠ€èƒ½æ ‡è®°
+    OptTrap = 5;//é™·é˜±
+    OptHitMotion= 6;//è¢«å‡»æ•ˆæœ
+    OptRandomTrap = 7;//éšæœºé™·é˜±
+    OptCamShake = 8;//é•œå¤´éœ‡åŠ¨
+    OptBullet = 9;//å­å¼¹
+    OptMapItem = 10;//åœºæ™¯ç‰©ä»¶
+    OptTotalDamagePercent = 11;//æ€»ä¼¤å®³ç™¾åˆ†æ¯”
+    OptEneryNum = 12;//æŠ€èƒ½èƒ½é‡
 }
 
 message skillnew_data
 {
     optional int32 Id = 1;
-    optional string SkillName = 2;    //¼¼ÄÜÃû×Ö
-    optional uint32 SkillSound = 3;     //¼¼ÄÜÒôĞ§
-    optional ESkillType SkillType = 4;//¼¼ÄÜÀàĞÍ
-    optional string SkillDescribe = 5;//¼¼ÄÜÃèÊö
-    optional string SkillIconDescribe = 6;//IconÉÏµÄÃèÊö
-    optional string SkillIcon = 7;//IconÂ·¾¶
-    optional int32 SkillRange = 8;//·¶Î§
-    optional int32 CollisoionRedius = 9;//°ë¾¶
-    optional int32 AttackRangeAfterFired = 10;//¼¼ÄÜÊÍ·ÅºóµÄ·¶Î§
-    optional int32 AttackRangeEx = 11; //·¶Î§Ex
-    optional ETargetType SkillTargetType = 12;//¼¼ÄÜËøµĞÄ¿±êÀàĞÍ
-    optional ETargetSelectType SelectTargetType = 13;//Ñ¡ÔñÄ¿±êµÄÂß¼­
-    optional bool HaveRootmotion = 14;//ÊÇ·ñÓĞÔË¶¯Î»ÒÆ
-    repeated FrameEvent Evts = 15;//Ã»ÓĞ¶¯×÷µÄ¼¼ÄÜÊä³ö
-    repeated SkillActionInfo SkillActionList = 16;//¶¯×÷ÁĞ±í
+    optional string SkillName = 2;    //æŠ€èƒ½åå­—
+    optional uint32 SkillSound = 3;     //æŠ€èƒ½éŸ³æ•ˆ
+    optional ESkillType SkillType = 4;//æŠ€èƒ½ç±»å‹
+    optional string SkillDescribe = 5;//æŠ€èƒ½æè¿°
+    optional string SkillIconDescribe = 6;//Iconä¸Šçš„æè¿°
+    optional string SkillIcon = 7;//Iconè·¯å¾„
+    optional int32 SkillRange = 8;//èŒƒå›´
+    optional int32 CollisoionRedius = 9;//åŠå¾„
+    optional int32 AttackRangeAfterFired = 10;//æŠ€èƒ½é‡Šæ”¾åçš„èŒƒå›´
+    optional int32 AttackRangeEx = 11; //èŒƒå›´Ex
+    optional ETargetType SkillTargetType = 12;//æŠ€èƒ½é”æ•Œç›®æ ‡ç±»å‹
+    optional ETargetSelectType SelectTargetType = 13;//é€‰æ‹©ç›®æ ‡çš„é€»è¾‘
+    optional bool HaveRootmotion = 14;//æ˜¯å¦æœ‰è¿åŠ¨ä½ç§»
+    repeated FrameEvent Evts = 15;//æ²¡æœ‰åŠ¨ä½œçš„æŠ€èƒ½è¾“å‡º
+    repeated SkillActionInfo SkillActionList = 16;//åŠ¨ä½œåˆ—è¡¨
 }
 
 enum ESkillType
 {
-    CommonSkill = 0;//ÆÕÍ¨¼¼ÄÜ
-    DodgeSkill = 1;//ÉÁ±Ü¼¼ÄÜ
-    Attack = 2;//ÆÕ¹¥
-    Passive = 3;//±»¶¯
-    Jump = 4;//ÌøÔ¾
+    CommonSkill = 0;//æ™®é€šæŠ€èƒ½
+    DodgeSkill = 1;//é—ªé¿æŠ€èƒ½
+    Attack = 2;//æ™®æ”»
+    Passive = 3;//è¢«åŠ¨
+    Jump = 4;//è·³è·ƒ
 }
 
 enum ETargetSelectType
 {
-    LowestHp = 0;//ÑªÁ¿×îµÍ
-    HighestHp = 1;//ÑªÁ¿×î¸ß
+    LowestHp = 0;//è¡€é‡æœ€ä½
+    HighestHp = 1;//è¡€é‡æœ€é«˜
 }
 
 message SkillActionInfo
 {
-    optional int32 ActionTime = 1;//¶¯×÷Ê±³¤
-    optional int32 ActionStartPoint = 2;//¶¯×÷¿ªÊ¼µã
-    optional string ActionPath = 3;//Â·¾¶
-    optional int32 AnimCrossTime = 4;//ÓëÇ°Ò»¶¯×÷ÈÚºÏÊ±¼äms
-    optional EActionOverType ActionOverType = 5;//½áÊøÀàĞÍ
-    optional EActionTriggerCondition TriggerActionCondition = 6;//´¥·¢Ìõ¼ş
-    optional ESkillRangeType ActionRangeType = 7;//¶ÔÓ¦¼¼ÄÜ·¶Î§
-    optional int32 BackCD = 8;//·µ»¹CD
-    repeated FrameEvent FrameEvents = 9;//Ö¡ÊÂ¼şÁĞ±í
-    repeated MotionInfo MotionInfos = 10;//ÔË¶¯×ø±ê
-    repeated int32 MotionStartIndex = 11;//¶¯×÷×ø±êÆğÊ¼µã
-    optional int32 ActionSpeed = 12;//¶¯×÷²¥·ÅËÙ¶È
+    optional int32 ActionTime = 1;//åŠ¨ä½œæ—¶é•¿
+    optional int32 ActionStartPoint = 2;//åŠ¨ä½œå¼€å§‹ç‚¹
+    optional string ActionPath = 3;//è·¯å¾„
+    optional int32 AnimCrossTime = 4;//ä¸å‰ä¸€åŠ¨ä½œèåˆæ—¶é—´ms
+    optional EActionOverType ActionOverType = 5;//ç»“æŸç±»å‹
+    optional EActionTriggerCondition TriggerActionCondition = 6;//è§¦å‘æ¡ä»¶
+    optional ESkillRangeType ActionRangeType = 7;//å¯¹åº”æŠ€èƒ½èŒƒå›´
+    optional int32 BackCD = 8;//è¿”è¿˜CD
+    repeated FrameEvent FrameEvents = 9;//å¸§äº‹ä»¶åˆ—è¡¨
+    repeated MotionInfo MotionInfos = 10;//è¿åŠ¨åæ ‡
+    repeated int32 MotionStartIndex = 11;//åŠ¨ä½œåæ ‡èµ·å§‹ç‚¹
+    optional int32 ActionSpeed = 12;//åŠ¨ä½œæ’­æ”¾é€Ÿåº¦
 }
 
 enum EActionOverType
 {
-    EActionOverType_TimeOver = 0;//Ê±¼ä²¥Íê
-    EActionOverType_MoveOver = 1;//ÒÆ¶¯µ½ÖÕµã
-    EActionOverType_ActOnDirKeyUp = 2;//·½Ïò¼üÌ§ÆğÊ±£¬Ö÷¶¯½áÊø¼¼ÄÜ
-    EActionOverType_MoveDirDifLookDir = 3;//·ÇÕıÇ°·½ÒÆ¶¯£¨³¯ÏòºÍµ±Ç°·½Ïò²î45¶ÈÒÔÉÏ£©
-    EActionOverType_MoveDown = 4;//ÒÆ¶¯ÂäµØ
-    EActionOverType_KeepingSkillBuffEnd = 5;//³ÖĞø¼¼ÄÜbuff½áÊø
+    EActionOverType_TimeOver = 0;//æ—¶é—´æ’­å®Œ
+    EActionOverType_MoveOver = 1;//ç§»åŠ¨åˆ°ç»ˆç‚¹
+    EActionOverType_ActOnDirKeyUp = 2;//æ–¹å‘é”®æŠ¬èµ·æ—¶ï¼Œä¸»åŠ¨ç»“æŸæŠ€èƒ½
+    EActionOverType_MoveDirDifLookDir = 3;//éæ­£å‰æ–¹ç§»åŠ¨ï¼ˆæœå‘å’Œå½“å‰æ–¹å‘å·®45åº¦ä»¥ä¸Šï¼‰
+    EActionOverType_MoveDown = 4;//ç§»åŠ¨è½åœ°
+    EActionOverType_KeepingSkillBuffEnd = 5;//æŒç»­æŠ€èƒ½buffç»“æŸ
 }
 
 enum EActionTriggerCondition
 {
-    ActConditionNone = 0;//ÎŞÌõ¼ş
-    TargetInAttackArea = 1;//·¶Î§ÄÚÓĞÄ¿±ê
+    ActConditionNone = 0;//æ— æ¡ä»¶
+    TargetInAttackArea = 1;//èŒƒå›´å†…æœ‰ç›®æ ‡
 }
 
 message MotionInfo
 {
-    optional int32 MotionTime = 1;//Ê±¼äµ¥Î»ms
-    optional int32 PosX = 2;//×ø±êµ¥Î»mm
-    optional int32 PosY = 3;//×ø±êµ¥Î»mm
-    optional int32 PosZ = 4;//×ø±êµ¥Î»mm
+    optional int32 MotionTime = 1;//æ—¶é—´å•ä½ms
+    optional int32 PosX = 2;//åæ ‡å•ä½mm
+    optional int32 PosY = 3;//åæ ‡å•ä½mm
+    optional int32 PosZ = 4;//åæ ‡å•ä½mm
 }
 
 enum EAttri
@@ -345,10 +345,10 @@ enum EAttri
 
 enum ESkillDirType
 {
-    SkillDirNone = 0;//²»ÄÜ×ªÏò
-    Slow = 1;//»ºÂı×ªÏò
-    Immediate = 2;//¿ìËÙ×ªÏò
-    MidSpeed = 3;//ÖĞËÙ×ªÏò
+    SkillDirNone = 0;//ä¸èƒ½è½¬å‘
+    Slow = 1;//ç¼“æ…¢è½¬å‘
+    Immediate = 2;//å¿«é€Ÿè½¬å‘
+    MidSpeed = 3;//ä¸­é€Ÿè½¬å‘
 }
 
 message container

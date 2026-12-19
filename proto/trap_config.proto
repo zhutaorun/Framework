@@ -6,50 +6,50 @@ import "skillnew_config.proto";
 enum EShapType
 {
     EShapType_None = 0;
-    EShapType_Circle = 1;//Ô²ĞÎ
-    EShapType_Map = 2;//È«µØÍ¼
+    EShapType_Circle = 1;//åœ†å½¢
+    EShapType_Map = 2;//å…¨åœ°å›¾
 }
 
 enum ECenterPosType
 {
-    ECenterPosType_SetPos = 0;//ÉèÖÃµÄ×ø±ê
-    ECenterPosType_SkillCmd_Pos = 1;//Íæ¼ÒÑ¡ÔñµÄ×ø±ê
-    ECenterPosType_TriggerPos = 2;//´¥·¢µÄ×ø±ê
+    ECenterPosType_SetPos = 0;//è®¾ç½®çš„åæ ‡
+    ECenterPosType_SkillCmd_Pos = 1;//ç©å®¶é€‰æ‹©çš„åæ ‡
+    ECenterPosType_TriggerPos = 2;//è§¦å‘çš„åæ ‡
 }
 
 enum ETrapTriggerType
 {
     ETrapTriggerType_None= 0;//
-    ETrapTriggerType_TargetInRange = 1;//·¶Î§ÄÚÓĞÄ¿±ê
+    ETrapTriggerType_TargetInRange = 1;//èŒƒå›´å†…æœ‰ç›®æ ‡
 }
 
 message trap_random_data
 {
-    optional EShapType Shape = 1;//ĞÎ×´
-    optional int32 Range = 2;//Ô²°ë¾¶
-    optional int32 Space = 3;//¼ä¸ô
+    optional EShapType Shape = 1;//å½¢çŠ¶
+    optional int32 Range = 2;//åœ†åŠå¾„
+    optional int32 Space = 3;//é—´éš”
 }
 
 message trap_data
 {
     optional uint32 Id = 1;
     optional skillnew_config.eventpick_data EventPick = 2;//eventpick
-    optional string Name = 3;//Ãû×Ö
-    repeated skillnew_config.OutputItem TrapOutputs = 4;//Êä³ö
-    optional int32 SuperAttack = 5;  //³¬¼¶¿ø¼×Öµ
-    optional int32 DelaySetTime = 6;  //¹Ì¶¨Ê±¼äµã´¥·¢
-    optional int32 TrapLife = 7;    //Ê±³¤
-    optional int32 TrapRate = 8;//´¥·¢¼¸ÂÊ
-    optional uint32 TrapStartEffect = 9;//³õÊ¼ÌØĞ§
-    optional uint32 TrapLoopEffect = 10;//Ñ­»·ÌØĞ§
-    optional uint32 TrapEndEffect = 11;//½áÊøÌØĞ§
-    optional uint32 TrapIntervalEffect = 12;//´¥·¢Ê±ÏÔÊ¾ÌØĞ§
-    optional bool FollowOriginEntity = 13;//¸úËæÀ´Ô´ÕßÒÆ¶¯
-    repeated skillnew_config.EEntityGameEvent TrapEndEvents = 14;//½áÊø´¥·¢µÄÊÂ¼şÀàĞÍÁĞ±í
-    repeated skillnew_config.EOverType TrapEndTypes = 15;//½áÊøÀàĞÍ
-    optional ETrapTriggerType TrapBeTriggerCondition = 16;//´¥·¢µ÷½Ú
+    optional string Name = 3;//åå­—
+    repeated skillnew_config.OutputItem TrapOutputs = 4;//è¾“å‡º
+    optional int32 SuperAttack = 5;  //è¶…çº§ç›”ç”²å€¼
+    optional int32 DelaySetTime = 6;  //å›ºå®šæ—¶é—´ç‚¹è§¦å‘
+    optional int32 TrapLife = 7;    //æ—¶é•¿
+    optional int32 TrapRate = 8;//è§¦å‘å‡ ç‡
+    optional uint32 TrapStartEffect = 9;//åˆå§‹ç‰¹æ•ˆ
+    optional uint32 TrapLoopEffect = 10;//å¾ªç¯ç‰¹æ•ˆ
+    optional uint32 TrapEndEffect = 11;//ç»“æŸç‰¹æ•ˆ
+    optional uint32 TrapIntervalEffect = 12;//è§¦å‘æ—¶æ˜¾ç¤ºç‰¹æ•ˆ
+    optional bool FollowOriginEntity = 13;//è·Ÿéšæ¥æºè€…ç§»åŠ¨
+    repeated skillnew_config.EEntityGameEvent TrapEndEvents = 14;//ç»“æŸè§¦å‘çš„äº‹ä»¶ç±»å‹åˆ—è¡¨
+    repeated skillnew_config.EOverType TrapEndTypes = 15;//ç»“æŸç±»å‹
+    optional ETrapTriggerType TrapBeTriggerCondition = 16;//è§¦å‘è°ƒèŠ‚
     optional bool ForceOnFloor = 17;
-    optional trap_random_data RandomRange = 18;//Ëæ»ú·¶Î§
+    optional trap_random_data RandomRange = 18;//éšæœºèŒƒå›´
 }
 
 

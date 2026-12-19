@@ -68,43 +68,43 @@ namespace ResourceConfig {
   public enum avatar_type {
     [pbr::OriginalName("avatar_begin")] AvatarBegin = 0,
     /// <summary>
-    ///Á³
+    ///è„¸
     /// </summary>
     [pbr::OriginalName("face")] Face = 1,
     /// <summary>
-    ///Í·
+    ///å¤´
     /// </summary>
     [pbr::OriginalName("head")] Head = 2,
     /// <summary>
-    ///ÉÏ°ëÉí
+    ///ä¸ŠåŠèº«
     /// </summary>
     [pbr::OriginalName("upper_body")] UpperBody = 3,
     /// <summary>
-    ///ÏÂ°ëÉí
+    ///ä¸‹åŠèº«
     /// </summary>
     [pbr::OriginalName("under_body")] UnderBody = 4,
     /// <summary>
-    ///ÓÒÊÖÎäÆ÷(Í·)
+    ///å³æ‰‹æ­¦å™¨(å¤´)
     /// </summary>
     [pbr::OriginalName("weapon1")] Weapon1 = 5,
     /// <summary>
-    ///×óÊÖ¶ÜÅÆ
+    ///å·¦æ‰‹ç›¾ç‰Œ
     /// </summary>
     [pbr::OriginalName("shield")] Shield = 6,
     /// <summary>
-    ///×øÆï
+    ///åéª‘
     /// </summary>
     [pbr::OriginalName("rider")] Rider = 7,
     /// <summary>
-    ///³á°ò
+    ///ç¿…è†€
     /// </summary>
     [pbr::OriginalName("wing")] Wing = 8,
     /// <summary>
-    ///ÓÒÊÖÎäÆ÷(±ú)
+    ///å³æ‰‹æ­¦å™¨(æŸ„)
     /// </summary>
     [pbr::OriginalName("weapon2")] Weapon2 = 9,
     /// <summary>
-    ///³èÎï
+    ///å® ç‰©
     /// </summary>
     [pbr::OriginalName("pet")] Pet = 10,
   }
@@ -172,7 +172,7 @@ namespace ResourceConfig {
     public const int DescFieldNumber = 1;
     private string desc_;
     /// <summary>
-    ///×¢ÊÍÓÃ
+    ///æ³¨é‡Šç”¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -199,7 +199,7 @@ namespace ResourceConfig {
     public const int AvatarFieldNumber = 2;
     private global::ResourceConfig.avatar_type avatar_;
     /// <summary>
-    ///ÍâÏÔÀàĞÍ
+    ///å¤–æ˜¾ç±»å‹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -227,7 +227,7 @@ namespace ResourceConfig {
     public const int PathFieldNumber = 3;
     private string path_;
     /// <summary>
-    ///ÍâÏÔÂ·¾¶
+    ///å¤–æ˜¾è·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -254,7 +254,7 @@ namespace ResourceConfig {
     public const int UioffsetFieldNumber = 4;
     private global::ResourceConfig.vec3 uioffset_;
     /// <summary>
-    ///UI½çÃæÆ«ÒÆ
+    ///UIç•Œé¢åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -269,7 +269,7 @@ namespace ResourceConfig {
     public const int UiscaleFieldNumber = 5;
     private float uiscale_;
     /// <summary>
-    ///UI½çÃæ´óĞ¡´¦Àí
+    ///UIç•Œé¢å¤§å°å¤„ç†
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -297,7 +297,7 @@ namespace ResourceConfig {
     public const int SceneoffsetFieldNumber = 6;
     private global::ResourceConfig.vec3 sceneoffset_;
     /// <summary>
-    ///³¡¾°ÖĞÆ«ÒÆ
+    ///åœºæ™¯ä¸­åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -312,7 +312,7 @@ namespace ResourceConfig {
     public const int ScenescaleFieldNumber = 7;
     private float scenescale_;
     /// <summary>
-    ///³¡¾°ÖĞ´óĞ¡´¦Àí
+    ///åœºæ™¯ä¸­å¤§å°å¤„ç†
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -340,7 +340,7 @@ namespace ResourceConfig {
     public const int ScenerotFieldNumber = 8;
     private global::ResourceConfig.vec3 scenerot_;
     /// <summary>
-    ///³¡¾°ÖĞĞı×ª
+    ///åœºæ™¯ä¸­æ—‹è½¬
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -355,7 +355,7 @@ namespace ResourceConfig {
     public const int UisecoffsetFieldNumber = 9;
     private global::ResourceConfig.vec3 uisecoffset_;
     /// <summary>
-    ///UI½çÃæ2Æ«ÒÆ
+    ///UIç•Œé¢2åç§»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -370,7 +370,7 @@ namespace ResourceConfig {
     public const int UisecscaleFieldNumber = 10;
     private float uisecscale_;
     /// <summary>
-    ///UI½çÃæ2´óĞ¡´¦Àí
+    ///UIç•Œé¢2å¤§å°å¤„ç†
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -398,7 +398,7 @@ namespace ResourceConfig {
     public const int IsHideWingFieldNumber = 11;
     private bool isHideWing_;
     /// <summary>
-    ///ÊÇ·ñÒş²Ø³á°ò(²¿·Ö×øÆïÆï×ÅÊ±²»ÏÔÊ¾)
+    ///æ˜¯å¦éšè—ç¿…è†€(éƒ¨åˆ†åéª‘éª‘ç€æ—¶ä¸æ˜¾ç¤º)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1189,7 +1189,7 @@ namespace ResourceConfig {
     public const int MetaIdFieldNumber = 1;
     private int metaId_;
     /// <summary>
-    ///»ñÈ¡Â·¾¶Ö±½Ó¶ÔÓ¦item data±íµÄid
+    ///è·å–è·¯å¾„ç›´æ¥å¯¹åº”item dataè¡¨çš„id
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1217,7 +1217,7 @@ namespace ResourceConfig {
     public const int DescFieldNumber = 2;
     private string desc_;
     /// <summary>
-    ///×¢ÊÍ
+    ///æ³¨é‡Š
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1244,7 +1244,7 @@ namespace ResourceConfig {
     public const int MainPathFieldNumber = 3;
     private string mainPath_;
     /// <summary>
-    ///Ö÷Â·¾¶
+    ///ä¸»è·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1271,7 +1271,7 @@ namespace ResourceConfig {
     public const int SubPathFieldNumber = 4;
     private string subPath_;
     /// <summary>
-    ///Ö§Â·¾¶Ö÷ÒªÎª:Í¼¼¯ÀïµÄspriteName
+    ///æ”¯è·¯å¾„ä¸»è¦ä¸º:å›¾é›†é‡Œçš„spriteName
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1300,7 +1300,7 @@ namespace ResourceConfig {
         = pb::FieldCodec.ForMessage(42, global::ResourceConfig.model_path.Parser);
     private readonly pbc::RepeatedField<global::ResourceConfig.model_path> models_ = new pbc::RepeatedField<global::ResourceConfig.model_path>();
     /// <summary>
-    ///ÍâÏÔÂ·¾¶
+    ///å¤–æ˜¾è·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

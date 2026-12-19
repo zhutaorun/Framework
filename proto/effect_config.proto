@@ -5,25 +5,25 @@ import "skillnew_config.proto";
 
 message effect_data
 {
-    optional uint32 Id = 1;//ÌØĞ§id
-    optional string Name = 2;//ÌØĞ§Ãû
-    optional string Path = 3;//ÌØĞ§Â·¾¶
-    optional float Scale = 4;//ÌØĞ§Ëõ·Å
-    optional float LifeTime = 5;//ÌØĞ§ÉúÃü
-    optional bool OnEntity = 6;//ÊÇ·ñ¸úËæÔË¶¯
-    optional bool NeedHight = 7;//ÊÇ·ñĞèÒª¸úËæ½ÇÉ«¸ß¶È
-    optional string PosName = 8;//¹Òµã
-    optional bool NoRepeatAdd = 9;//²»ÖØ¸´µş¼Ó
-    optional bool AdiustSkillHeight = 10; //µ÷½Ú¼¼ÄÜÊ±¸ß¶È
-    optional bool ScaleWithUnit = 11;//¸ù¾İ½ÇÉ«Ëõ·Å
-    optional bool ShowGroupDiff = 12;//ÕóÓªÑÕÉ«Çø·Ö
-    optional bool HasTrail = 13;//ÊÇ·ñ²éÕÒÍÏÎ²
-    optional uint32 DeadLeftTime = 14;//ÌØĞ§endºó²ĞÁôÊ±¼ä
-    optional bool NotRemoveOnSkillOver = 15; //¼¼ÄÜ½áÊøºó²»ÒÆ³ı
-    optional bool RemoveOnSkillActionOver =16;//¼¼ÄÜ¶¯×÷½áÊøÒÆ³ı
-    optional int32 Priorty = 17;//Í¬Ò»¶ÙÓÅÏÈ¼¶Ô½Ğ¡Ô½¸ß
-    repeated skillnew_config.EOverType EffectOverTypes = 18;//ÌØĞ§½áÊøÀàĞÍ(ÖÁÉÙÒ»¸ö)
-    repeated skillnew_config.EEntityGameEvent EffectEndGameEvents = 19;//ÌØĞ§½áÊøÊÂ¼ş
+    optional uint32 Id = 1;//ç‰¹æ•ˆid
+    optional string Name = 2;//ç‰¹æ•ˆå
+    optional string Path = 3;//ç‰¹æ•ˆè·¯å¾„
+    optional float Scale = 4;//ç‰¹æ•ˆç¼©æ”¾
+    optional float LifeTime = 5;//ç‰¹æ•ˆç”Ÿå‘½
+    optional bool OnEntity = 6;//æ˜¯å¦è·Ÿéšè¿åŠ¨
+    optional bool NeedHight = 7;//æ˜¯å¦éœ€è¦è·Ÿéšè§’è‰²é«˜åº¦
+    optional string PosName = 8;//æŒ‚ç‚¹
+    optional bool NoRepeatAdd = 9;//ä¸é‡å¤å åŠ 
+    optional bool AdiustSkillHeight = 10; //è°ƒèŠ‚æŠ€èƒ½æ—¶é«˜åº¦
+    optional bool ScaleWithUnit = 11;//æ ¹æ®è§’è‰²ç¼©æ”¾
+    optional bool ShowGroupDiff = 12;//é˜µè¥é¢œè‰²åŒºåˆ†
+    optional bool HasTrail = 13;//æ˜¯å¦æŸ¥æ‰¾æ‹–å°¾
+    optional uint32 DeadLeftTime = 14;//ç‰¹æ•ˆendåæ®‹ç•™æ—¶é—´
+    optional bool NotRemoveOnSkillOver = 15; //æŠ€èƒ½ç»“æŸåä¸ç§»é™¤
+    optional bool RemoveOnSkillActionOver =16;//æŠ€èƒ½åŠ¨ä½œç»“æŸç§»é™¤
+    optional int32 Priorty = 17;//åŒä¸€é¡¿ä¼˜å…ˆçº§è¶Šå°è¶Šé«˜
+    repeated skillnew_config.EOverType EffectOverTypes = 18;//ç‰¹æ•ˆç»“æŸç±»å‹(è‡³å°‘ä¸€ä¸ª)
+    repeated skillnew_config.EEntityGameEvent EffectEndGameEvents = 19;//ç‰¹æ•ˆç»“æŸäº‹ä»¶
 }
 
 enum EAttachPos

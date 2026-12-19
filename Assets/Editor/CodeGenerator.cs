@@ -9,7 +9,7 @@ using JetBrains.Annotations;
 
 public class CodeGenerator 
 {
-    const string AddressablePath = "Assets/AssetsPackgae";
+    const string AddressablePath = "Assets/AssetsPackage";
     const string ConfigPath = "Config/TableData/bytes/";
     const string MenuName = EditorGlobal.Menu_Root_Program + "自动生成/生成配置表加载文件";
     [MenuItem(MenuName)]

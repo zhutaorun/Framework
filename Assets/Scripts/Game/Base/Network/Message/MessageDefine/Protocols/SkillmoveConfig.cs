@@ -71,70 +71,70 @@ namespace SkillmoveConfig {
   public enum EMoveRelayType {
     [pbr::OriginalName("MoveRelayType_None")] MoveRelayTypeNone = 0,
     /// <summary>
-    ///Ê©·¨½ÇÉ«Ñ¡¶¨µÄ×ø±ê
+    ///æ–½æ³•è§’è‰²é€‰å®šçš„åæ ‡
     /// </summary>
     [pbr::OriginalName("SkillCmd_Pos")] SkillCmdPos = 1,
     /// <summary>
-    ///Ê©·¨½ÇÉ«Ñ¡¶¨µÄ·½Ïò
+    ///æ–½æ³•è§’è‰²é€‰å®šçš„æ–¹å‘
     /// </summary>
     [pbr::OriginalName("SkillCmd_Dir")] SkillCmdDir = 2,
     /// <summary>
-    ///Ê©·¨½ÇÉ«Ñ¡¶¨µÄÄ¿±ê
+    ///æ–½æ³•è§’è‰²é€‰å®šçš„ç›®æ ‡
     /// </summary>
     [pbr::OriginalName("SkillCmd_Target")] SkillCmdTarget = 3,
     /// <summary>
-    ///Ê©·¨½ÇÉ«Ñ¡¶¨µÄ·½Ïò·´·½Ïò
+    ///æ–½æ³•è§’è‰²é€‰å®šçš„æ–¹å‘åæ–¹å‘
     /// </summary>
     [pbr::OriginalName("SkillCmd_Dir_Opp")] SkillCmdDirOpp = 4,
     /// <summary>
-    ///´¥·¢Ê±Î»ÖÃ·´·½Ïò
+    ///è§¦å‘æ—¶ä½ç½®åæ–¹å‘
     /// </summary>
     [pbr::OriginalName("TriggerPosOp")] TriggerPosOp = 5,
     /// <summary>
-    ///´¥·¢Ê±·½Ïò
+    ///è§¦å‘æ—¶æ–¹å‘
     /// </summary>
     [pbr::OriginalName("TriggerDir")] TriggerDir = 6,
     /// <summary>
-    ///´¥·¢Ê±Î»ÖÃ
+    ///è§¦å‘æ—¶ä½ç½®
     /// </summary>
     [pbr::OriginalName("TriggerPos")] TriggerPos = 7,
     /// <summary>
-    ///´¥·¢ÕßÎ»ÖÃ
+    ///è§¦å‘è€…ä½ç½®
     /// </summary>
     [pbr::OriginalName("TriggerEntity")] TriggerEntity = 8,
     /// <summary>
-    ///´¥·¢·½ÏòµÄ·´Ïò
+    ///è§¦å‘æ–¹å‘çš„åå‘
     /// </summary>
     [pbr::OriginalName("TriggerDirOp")] TriggerDirOp = 9,
     /// <summary>
-    ///ÏİÚåÎ»ÖÃ
+    ///é™·é˜±ä½ç½®
     /// </summary>
     [pbr::OriginalName("TrapPos")] TrapPos = 10,
     /// <summary>
-    ///ÓÃµ±Ç°µÄ²»¿ÆÑ§£¬ÏÈ×¢ÊÍµô
+    ///ç”¨å½“å‰çš„ä¸ç§‘å­¦ï¼Œå…ˆæ³¨é‡Šæ‰
     /// </summary>
     [pbr::OriginalName("TrapPosOp")] TrapPosOp = 11,
     /// <summary>
-    ///µ±Ç°×ø±ê
+    ///å½“å‰åæ ‡
     /// </summary>
     [pbr::OriginalName("CurPos")] CurPos = 12,
     /// <summary>
-    ///µ±Ç°´¥·¢ÕßÎ»ÖÃ
+    ///å½“å‰è§¦å‘è€…ä½ç½®
     /// </summary>
     [pbr::OriginalName("CurTriggerPos")] CurTriggerPos = 13,
     /// <summary>
-    ///µ±Ç°´¥·¢Õß·½Ïò
+    ///å½“å‰è§¦å‘è€…æ–¹å‘
     /// </summary>
     [pbr::OriginalName("CurTriggerDir")] CurTriggerDir = 14,
   }
 
   public enum EMoveSpeedChangeType {
     /// <summary>
-    ///¹´ËÙµÄ
+    ///å‹¾é€Ÿçš„
     /// </summary>
     [pbr::OriginalName("Uniform")] Uniform = 0,
     /// <summary>
-    ///¼ÓËÙµÄ
+    ///åŠ é€Ÿçš„
     /// </summary>
     [pbr::OriginalName("Accelerate")] Accelerate = 1,
   }
@@ -142,11 +142,11 @@ namespace SkillmoveConfig {
   public enum EMoveCheckBlock {
     [pbr::OriginalName("MoveCheckBlock_None")] MoveCheckBlockNone = 0,
     /// <summary>
-    ///-Ö±¼ì²â×èµ²
+    ///-ç›´æ£€æµ‹é˜»æŒ¡
     /// </summary>
     [pbr::OriginalName("Always")] Always = 1,
     /// <summary>
-    ///Ö»¼ì²âÖÕµãÊÇ·ñ×èµ²
+    ///åªæ£€æµ‹ç»ˆç‚¹æ˜¯å¦é˜»æŒ¡
     /// </summary>
     [pbr::OriginalName("OnlyDest")] OnlyDest = 2,
   }
@@ -242,7 +242,7 @@ namespace SkillmoveConfig {
     public const int MoveRelayTypeFieldNumber = 2;
     private global::SkillmoveConfig.EMoveRelayType moveRelayType_;
     /// <summary>
-    ///ÒÆ¶¯ÖÕµã»ò·½ÏòÒÀÀµ²ÎÊı
+    ///ç§»åŠ¨ç»ˆç‚¹æˆ–æ–¹å‘ä¾èµ–å‚æ•°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -270,7 +270,7 @@ namespace SkillmoveConfig {
     public const int MoveSpeedChangeTypeFieldNumber = 3;
     private global::SkillmoveConfig.EMoveSpeedChangeType moveSpeedChangeType_;
     /// <summary>
-    ///ÒÆ¶¯ËÙ¶È±ä»¯
+    ///ç§»åŠ¨é€Ÿåº¦å˜åŒ–
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -298,7 +298,7 @@ namespace SkillmoveConfig {
     public const int KeepDirFieldNumber = 4;
     private bool keepDir_;
     /// <summary>
-    /////±£³Ö·½Ïò²»±ä
+    /////ä¿æŒæ–¹å‘ä¸å˜
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -326,7 +326,7 @@ namespace SkillmoveConfig {
     public const int CheckBlockFieldNumber = 5;
     private global::SkillmoveConfig.EMoveCheckBlock checkBlock_;
     /// <summary>
-    ///¼ì²â×èµ²
+    ///æ£€æµ‹é˜»æŒ¡
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -354,7 +354,7 @@ namespace SkillmoveConfig {
     public const int IsFlyFieldNumber = 6;
     private bool isFly_;
     /// <summary>
-    ///ÊÇ·ñ·ÉĞĞ
+    ///æ˜¯å¦é£è¡Œ
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -382,7 +382,7 @@ namespace SkillmoveConfig {
     public const int IsFlashFieldNumber = 7;
     private bool isFlash_;
     /// <summary>
-    ///ÊÇ·ñÉÁÏÖ
+    ///æ˜¯å¦é—ªç°
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -410,7 +410,7 @@ namespace SkillmoveConfig {
     public const int FlyHeightFieldNumber = 8;
     private int flyHeight_;
     /// <summary>
-    ///·ÉĞĞ¸ß¶È
+    ///é£è¡Œé«˜åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -438,7 +438,7 @@ namespace SkillmoveConfig {
     public const int RangeFieldNumber = 9;
     private global::SkillnewConfig.ESkillRangeType range_;
     /// <summary>
-    ///¾àÀëµ÷ÓÃÖµ
+    ///è·ç¦»è°ƒç”¨å€¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -466,7 +466,7 @@ namespace SkillmoveConfig {
     public const int WithFieldNumber = 10;
     private global::SkillnewConfig.ESkillRangeType with_;
     /// <summary>
-    ///¿í¶Èµ÷ÓÃÖµ
+    ///å®½åº¦è°ƒç”¨å€¼
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -494,7 +494,7 @@ namespace SkillmoveConfig {
     public const int RangeValueFieldNumber = 11;
     private int rangeValue_;
     /// <summary>
-    ///×Ô¶¨Òå¾àÀë
+    ///è‡ªå®šä¹‰è·ç¦»
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -522,7 +522,7 @@ namespace SkillmoveConfig {
     public const int MoveSpeedTypeFieldNumber = 12;
     private global::SkillnewConfig.ESkillMoveSpeedType moveSpeedType_;
     /// <summary>
-    ///optional int32 WidthValue ;//×Ô¶¨Òå¿í¶È
+    ///optional int32 WidthValue ;//è‡ªå®šä¹‰å®½åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -550,7 +550,7 @@ namespace SkillmoveConfig {
     public const int MoveSpeedValueFieldNumber = 13;
     private int moveSpeedValue_;
     /// <summary>
-    ///×Ô¶¨ÒåËÙ¶ÈÀåÃ×Ã¿Ãë
+    ///è‡ªå®šä¹‰é€Ÿåº¦å˜ç±³æ¯ç§’
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -578,7 +578,7 @@ namespace SkillmoveConfig {
     public const int VerticalTimeFieldNumber = 14;
     private int verticalTime_;
     /// <summary>
-    ///´¹Ö±Î»ÒÆ×ÜÊ±¼äºÁÃë
+    ///å‚ç›´ä½ç§»æ€»æ—¶é—´æ¯«ç§’
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

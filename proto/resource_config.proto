@@ -4,31 +4,31 @@ package resource_config;
 enum avatar_type
 {
 	avatar_begin = 0;
-	face = 1;//Á³
-	head = 2;//Í·
-	upper_body = 3;//ÉÏ°ëÉí
-	under_body = 4;//ÏÂ°ëÉí
-	weapon1= 5;//ÓÒÊÖÎäÆ÷(Í·)
-	shield =6;//×óÊÖ¶ÜÅÆ
-	rider = 7;//×øÆï
-	wing = 8;//³á°ò
-	weapon2=9;//ÓÒÊÖÎäÆ÷(±ú)
-	pet = 10;//³èÎï
+	face = 1;//è„¸
+	head = 2;//å¤´
+	upper_body = 3;//ä¸ŠåŠèº«
+	under_body = 4;//ä¸‹åŠèº«
+	weapon1= 5;//å³æ‰‹æ­¦å™¨(å¤´)
+	shield =6;//å·¦æ‰‹ç›¾ç‰Œ
+	rider = 7;//åéª‘
+	wing = 8;//ç¿…è†€
+	weapon2=9;//å³æ‰‹æ­¦å™¨(æŸ„)
+	pet = 10;//å® ç‰©
 }
 
 message model_path
 {
-	optional string desc = 1;//×¢ÊÍÓÃ
-	optional avatar_type avatar = 2;//ÍâÏÔÀàĞÍ
-	optional string path = 3;//ÍâÏÔÂ·¾¶
-	optional vec3 uioffset = 4;//UI½çÃæÆ«ÒÆ
-	optional float uiscale = 5;//UI½çÃæ´óĞ¡´¦Àí
-	optional vec3 sceneoffset = 6;//³¡¾°ÖĞÆ«ÒÆ
-	optional float scenescale = 7;//³¡¾°ÖĞ´óĞ¡´¦Àí
-	optional vec3 scenerot = 8;//³¡¾°ÖĞĞı×ª
-	optional vec3 uisecoffset = 9;//UI½çÃæ2Æ«ÒÆ
-	optional float uisecscale = 10;//UI½çÃæ2´óĞ¡´¦Àí
-	optional bool isHideWing = 11;//ÊÇ·ñÒş²Ø³á°ò(²¿·Ö×øÆïÆï×ÅÊ±²»ÏÔÊ¾)
+	optional string desc = 1;//æ³¨é‡Šç”¨
+	optional avatar_type avatar = 2;//å¤–æ˜¾ç±»å‹
+	optional string path = 3;//å¤–æ˜¾è·¯å¾„
+	optional vec3 uioffset = 4;//UIç•Œé¢åç§»
+	optional float uiscale = 5;//UIç•Œé¢å¤§å°å¤„ç†
+	optional vec3 sceneoffset = 6;//åœºæ™¯ä¸­åç§»
+	optional float scenescale = 7;//åœºæ™¯ä¸­å¤§å°å¤„ç†
+	optional vec3 scenerot = 8;//åœºæ™¯ä¸­æ—‹è½¬
+	optional vec3 uisecoffset = 9;//UIç•Œé¢2åç§»
+	optional float uisecscale = 10;//UIç•Œé¢2å¤§å°å¤„ç†
+	optional bool isHideWing = 11;//æ˜¯å¦éšè—ç¿…è†€(éƒ¨åˆ†åéª‘éª‘ç€æ—¶ä¸æ˜¾ç¤º)
 }
 
 message vec3
@@ -40,11 +40,11 @@ message vec3
 
 message resource_data
 {
-	optional int32 meta_id =1;//»ñÈ¡Â·¾¶Ö±½Ó¶ÔÓ¦item data±íµÄid
-	optional string desc = 2;//×¢ÊÍ
-	optional string main_path = 3;//Ö÷Â·¾¶
-	optional string sub_path = 4;//Ö§Â·¾¶Ö÷ÒªÎª:Í¼¼¯ÀïµÄspriteName
-	repeated model_path models = 5;//ÍâÏÔÂ·¾¶
+	optional int32 meta_id =1;//è·å–è·¯å¾„ç›´æ¥å¯¹åº”item dataè¡¨çš„id
+	optional string desc = 2;//æ³¨é‡Š
+	optional string main_path = 3;//ä¸»è·¯å¾„
+	optional string sub_path = 4;//æ”¯è·¯å¾„ä¸»è¦ä¸º:å›¾é›†é‡Œçš„spriteName
+	repeated model_path models = 5;//å¤–æ˜¾è·¯å¾„
 }
 message container
 {

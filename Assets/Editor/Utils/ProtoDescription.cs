@@ -4,6 +4,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Text;
 using UnityEngine;
 
 public class ProtoDescription : SingletonNew<ProtoDescription>, IDescription
@@ -14,7 +15,7 @@ public class ProtoDescription : SingletonNew<ProtoDescription>, IDescription
         Enum,
     }
 
-    private string m_Folder = UnityEngine.Application.dataPath + "/../../proto";//Proto文件夹
+    private string m_Folder = UnityEngine.Application.dataPath + "/../proto";//Proto文件夹(与Assets同级)
     private string m_Path;
 
     private Dictionary<string, Dictionary<string, string>> Data = new Dictionary<string, Dictionary<string, string>>();
@@ -92,7 +93,8 @@ public class ProtoDescription : SingletonNew<ProtoDescription>, IDescription
         try
         {
             fs = File.Open(path,FileMode.Open);
-            streamReader = new StreamReader(fs);
+            //proto 统一使用 UTF-8 编码，StreamReader 默认编码在部分平台下会按 GBK 解析导致中文描述乱码
+            streamReader = new StreamReader(fs, new UTF8Encoding(false));
             Analysis(streamReader);
         }
         catch (Exception e)

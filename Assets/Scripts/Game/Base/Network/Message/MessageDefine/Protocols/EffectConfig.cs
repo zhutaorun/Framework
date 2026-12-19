@@ -146,7 +146,7 @@ namespace EffectConfig {
     public const int IdFieldNumber = 1;
     private uint id_;
     /// <summary>
-    ///ÌØĞ§id
+    ///ç‰¹æ•ˆid
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -174,7 +174,7 @@ namespace EffectConfig {
     public const int NameFieldNumber = 2;
     private string name_;
     /// <summary>
-    ///ÌØĞ§Ãû
+    ///ç‰¹æ•ˆå
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -201,7 +201,7 @@ namespace EffectConfig {
     public const int PathFieldNumber = 3;
     private string path_;
     /// <summary>
-    ///ÌØĞ§Â·¾¶
+    ///ç‰¹æ•ˆè·¯å¾„
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -228,7 +228,7 @@ namespace EffectConfig {
     public const int ScaleFieldNumber = 4;
     private float scale_;
     /// <summary>
-    ///ÌØĞ§Ëõ·Å
+    ///ç‰¹æ•ˆç¼©æ”¾
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -256,7 +256,7 @@ namespace EffectConfig {
     public const int LifeTimeFieldNumber = 5;
     private float lifeTime_;
     /// <summary>
-    ///ÌØĞ§ÉúÃü
+    ///ç‰¹æ•ˆç”Ÿå‘½
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -284,7 +284,7 @@ namespace EffectConfig {
     public const int OnEntityFieldNumber = 6;
     private bool onEntity_;
     /// <summary>
-    ///ÊÇ·ñ¸úËæÔË¶¯
+    ///æ˜¯å¦è·Ÿéšè¿åŠ¨
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -312,7 +312,7 @@ namespace EffectConfig {
     public const int NeedHightFieldNumber = 7;
     private bool needHight_;
     /// <summary>
-    ///ÊÇ·ñĞèÒª¸úËæ½ÇÉ«¸ß¶È
+    ///æ˜¯å¦éœ€è¦è·Ÿéšè§’è‰²é«˜åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -340,7 +340,7 @@ namespace EffectConfig {
     public const int PosNameFieldNumber = 8;
     private string posName_;
     /// <summary>
-    ///¹Òµã
+    ///æŒ‚ç‚¹
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -367,7 +367,7 @@ namespace EffectConfig {
     public const int NoRepeatAddFieldNumber = 9;
     private bool noRepeatAdd_;
     /// <summary>
-    ///²»ÖØ¸´µş¼Ó
+    ///ä¸é‡å¤å åŠ 
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -395,7 +395,7 @@ namespace EffectConfig {
     public const int AdiustSkillHeightFieldNumber = 10;
     private bool adiustSkillHeight_;
     /// <summary>
-    ///µ÷½Ú¼¼ÄÜÊ±¸ß¶È
+    ///è°ƒèŠ‚æŠ€èƒ½æ—¶é«˜åº¦
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -423,7 +423,7 @@ namespace EffectConfig {
     public const int ScaleWithUnitFieldNumber = 11;
     private bool scaleWithUnit_;
     /// <summary>
-    ///¸ù¾İ½ÇÉ«Ëõ·Å
+    ///æ ¹æ®è§’è‰²ç¼©æ”¾
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -451,7 +451,7 @@ namespace EffectConfig {
     public const int ShowGroupDiffFieldNumber = 12;
     private bool showGroupDiff_;
     /// <summary>
-    ///ÕóÓªÑÕÉ«Çø·Ö
+    ///é˜µè¥é¢œè‰²åŒºåˆ†
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -479,7 +479,7 @@ namespace EffectConfig {
     public const int HasTrailFieldNumber = 13;
     private bool hasTrail_;
     /// <summary>
-    ///ÊÇ·ñ²éÕÒÍÏÎ²
+    ///æ˜¯å¦æŸ¥æ‰¾æ‹–å°¾
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -507,7 +507,7 @@ namespace EffectConfig {
     public const int DeadLeftTimeFieldNumber = 14;
     private uint deadLeftTime_;
     /// <summary>
-    ///ÌØĞ§endºó²ĞÁôÊ±¼ä
+    ///ç‰¹æ•ˆendåæ®‹ç•™æ—¶é—´
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -535,7 +535,7 @@ namespace EffectConfig {
     public const int NotRemoveOnSkillOverFieldNumber = 15;
     private bool notRemoveOnSkillOver_;
     /// <summary>
-    ///¼¼ÄÜ½áÊøºó²»ÒÆ³ı
+    ///æŠ€èƒ½ç»“æŸåä¸ç§»é™¤
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -563,7 +563,7 @@ namespace EffectConfig {
     public const int RemoveOnSkillActionOverFieldNumber = 16;
     private bool removeOnSkillActionOver_;
     /// <summary>
-    ///¼¼ÄÜ¶¯×÷½áÊøÒÆ³ı
+    ///æŠ€èƒ½åŠ¨ä½œç»“æŸç§»é™¤
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -591,7 +591,7 @@ namespace EffectConfig {
     public const int PriortyFieldNumber = 17;
     private int priorty_;
     /// <summary>
-    ///Í¬Ò»¶ÙÓÅÏÈ¼¶Ô½Ğ¡Ô½¸ß
+    ///åŒä¸€é¡¿ä¼˜å…ˆçº§è¶Šå°è¶Šé«˜
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -621,7 +621,7 @@ namespace EffectConfig {
         = pb::FieldCodec.ForEnum(146, x => (int) x, x => (global::SkillnewConfig.EOverType) x);
     private readonly pbc::RepeatedField<global::SkillnewConfig.EOverType> effectOverTypes_ = new pbc::RepeatedField<global::SkillnewConfig.EOverType>();
     /// <summary>
-    ///ÌØĞ§½áÊøÀàĞÍ(ÖÁÉÙÒ»¸ö)
+    ///ç‰¹æ•ˆç»“æŸç±»å‹(è‡³å°‘ä¸€ä¸ª)
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -635,7 +635,7 @@ namespace EffectConfig {
         = pb::FieldCodec.ForEnum(154, x => (int) x, x => (global::SkillnewConfig.EEntityGameEvent) x);
     private readonly pbc::RepeatedField<global::SkillnewConfig.EEntityGameEvent> effectEndGameEvents_ = new pbc::RepeatedField<global::SkillnewConfig.EEntityGameEvent>();
     /// <summary>
-    ///ÌØĞ§½áÊøÊÂ¼ş
+    ///ç‰¹æ•ˆç»“æŸäº‹ä»¶
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
