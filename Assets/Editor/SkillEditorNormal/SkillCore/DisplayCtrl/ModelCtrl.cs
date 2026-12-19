@@ -68,6 +68,11 @@ namespace GameFrame.SkillDisplay
             }
             m_UnitID = (int)unitid;
             unit_data unit = SkillController.SkillCfg.Get<unit_data>(m_UnitID);
+            if (unit == null)
+            {
+                Debug.LogError("ModelCtrl.PrepareModel 找不到角色配置(unit_data), unitid:" + m_UnitID + ", 请确认配置表已加载: Assets/" + SkillDefine.UnitConfigPath);
+                return;
+            }
             SetAnimPath(unit);
             Action<GameObject> callback = delegate (GameObject objModel)
             {

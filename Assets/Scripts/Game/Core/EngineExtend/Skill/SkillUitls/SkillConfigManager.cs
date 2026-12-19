@@ -105,6 +105,7 @@ namespace GameFrame
             TextAsset asset = AssetDatabase.LoadAssetAtPath<TextAsset>(name);
             if(asset == null)
             {
+                Debug.LogError("load file failed,path:"+name);
                 DicTableContainer[typeof(T)] = new Dictionary<int, object>();
                 return;
             }
